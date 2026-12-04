@@ -172,7 +172,7 @@ let onglet = location.hash.slice(1);
 function voir() {   // une rubrique à la fois ; la recherche passe devant
   const actif = norme($("q").value).length >= 3;
   const o = [["manquent", "Manquent", liste.filter(x => x.s !== "Remise").length], ["possibles", "Non déclarés", possibles.length],
-    ["risque", "À risque", nRisque], ["pharmacies", "Pharmacies"], ["patients", "Mes listes"]];
+    ["risque", "À risque", nRisque], ["pharmacies", "Pharmacies"], ["patients", "Patients"]];
   const choisi = o.some(x => x[0] === onglet) ? onglet : "manquent";
   $("resultats").hidden = !actif;
   document.querySelectorAll("[data-o]").forEach(s => s.hidden = actif || s.dataset.o !== choisi);
