@@ -45,7 +45,7 @@ def flux(liste, n=60):
         items.append(f"<item><title>{escape(x['s'] + ' : ' + x['n'])}</title><link>{escape(lien)}</link>"
                      f"<guid isPermaLink=\"false\">{guid}</guid><pubDate>{format_datetime(jour(x))}</pubDate>"
                      f"<description>{escape('Usage : ' + x['u'] if x['u'] else '')}</description></item>")
-    return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Ruptures de médicaments</title>'
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>MedPrev</title>'
             f"<link>{escape(os.environ.get('RUPTURES_URL') or ansm.URL)}</link><description>Ruptures, tensions, arrêts et retours de médicaments en France</description>"
             "<language>fr</language>\n" + "\n".join(items) + "\n</channel></rss>\n")
 

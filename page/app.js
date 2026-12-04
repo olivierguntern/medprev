@@ -201,7 +201,7 @@ Promise.all(["medicaments", "liste", "infos", "possibles"].map(f => fetch(f + ".
     meds = m; possibles = po; liste = l; infos = i[0];
     for (const x of meds) { x.nn = norme(x.n); x.nt = norme(x.n + " " + x.m); if (x.f) famille.set(x.c, x.f) }
     vocabulaire = [...new Set(meds.flatMap(x => x.nt.split(" ")).filter(w => w.length > 4 && !/\d/.test(w)))];
-    $("date").textContent = "Surveillance et prévision des pénuries en France. Dernière vérification le " + infos.releve + ". ";
+    $("date").textContent = "Surveillance et prévision des pénuries de médicaments en France. Dernière vérification le " + infos.releve + ". ";
     const vus = new Set(), haut = meds.filter(x => x.r >= infos.seuil).sort((a, b) => b.r - a.r)
       .filter(x => !vus.has(x.c) && vus.add(x.c));
     $("p-note").textContent = "Prévision pour " + infos.periode + " : " + haut.length + " molécules à " + pct(infos.seuil)

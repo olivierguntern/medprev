@@ -1,4 +1,4 @@
-# Ruptures de médicaments
+# MedPrev
 
 Site public qui montre les médicaments qui manquent en France, repère des pénuries non déclarées et calcule lesquels risquent de manquer dans les 3 mois. Statistiques seulement, sans LLM.
 

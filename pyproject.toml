@@ -1,5 +1,5 @@
 [project]
-name = "ruptures-medicaments"
+name = "medprev"
 version = "0.1.0"
 description = "Prévision et détection des pénuries de médicaments en France"
 requires-python = ">=3.12"
