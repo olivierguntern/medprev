@@ -3,11 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
 <title>MedPrev : ruptures de médicaments</title>
 <meta name="description" content="Médicaments qui manquent en France, pénuries possibles non déclarées et prévisions à 3 mois.">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icone-192.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0b4257">
 <link rel="alternate" type="application/rss+xml" title="Nouvelles pénuries" href="flux.xml">
 </head>
 <body>
@@ -76,6 +79,18 @@
     </form>
     <p class="doux" id="pa-erreur" role="alert"></p>
   </section>
+  <section data-o="alertes" hidden>
+    <h2>Alertes</h2>
+    <p class="doux" id="al-texte"></p>
+    <ul id="al-liste"></ul>
+    <button class="plus" id="al-lu" hidden>Tout marquer comme lu</button>
+    <div class="carte ajout">
+      <h3>Être prévenu</h3>
+      <label class="coche"><input type="checkbox" id="al-tout"><span>Toutes les nouvelles pénuries, en plus de celles de mes patients</span></label>
+      <p class="doux" id="al-etat" role="status"></p>
+      <button id="al-notif" class="principal" type="button">Activer les notifications</button>
+    </div>
+  </section>
 </main>
 <footer class="doux"><div class="dedans">
   <p>N'arrêtez pas et ne changez pas un traitement sans en parler à votre pharmacien ou à votre médecin.</p>
@@ -83,6 +98,7 @@
   <p><a href="methode.html">Méthode et fiabilité</a> · <a href="flux.xml">Suivre les nouvelles pénuries (RSS)</a> · <a href="mentions-legales.html">Mentions légales</a></p>
   <p>Sources : ANSM, base publique des médicaments, Medic'AM, agences du médicament espagnole (AEMPS) et italienne (AIFA), FINESS, © les contributeurs d'OpenStreetMap. Calcul statistique, sans LLM.</p>
 </div></footer>
+<script src="alertes.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

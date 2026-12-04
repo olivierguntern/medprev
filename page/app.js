@@ -41,6 +41,7 @@ function lireListes() {
 }
 function demander(q) {
   patients = modifier(patients, q);
+  suivre();
   try { localStorage.setItem(CLE, JSON.stringify(patients)); $("pa-erreur").textContent = "" }
   catch { $("pa-erreur").textContent = "Ce navigateur refuse d'enregistrer la liste. Elle disparaîtra à la fermeture de la page." }
   afficherPatients();
@@ -172,7 +173,7 @@ let onglet = location.hash.slice(1);
 function voir() {   // une rubrique à la fois ; la recherche passe devant
   const actif = norme($("q").value).length >= 3;
   const o = [["manquent", "Manquent", liste.filter(x => x.s !== "Remise").length], ["possibles", "Non déclarés", possibles.length],
-    ["risque", "À risque", nRisque], ["pharmacies", "Pharmacies"], ["patients", "Patients"]];
+    ["risque", "À risque", nRisque], ["pharmacies", "Pharmacies"], ["patients", "Patients"], ["alertes", "Alertes", new Set(nouvelles.map(a => a.k)).size]];
   const choisi = o.some(x => x[0] === onglet) ? onglet : "manquent";
   $("resultats").hidden = !actif;
   document.querySelectorAll("[data-o]").forEach(s => s.hidden = actif || s.dataset.o !== choisi);
@@ -185,6 +186,68 @@ function voir() {   // une rubrique à la fois ; la recherche passe devant
   }));
   if (place) $("onglets").querySelector(`[data-k="${place}"]`)?.focus();
 }
+/* Alertes : on compare la liste du jour à ce que le visiteur a déjà vu, gardé dans son navigateur. */
+const CLE_ALERTES = "medprev-alertes";
+let nouvelles = [], reglages = { vu: {}, tout: false, notif: false };
+try { reglages = { ...reglages, ...JSON.parse(localStorage.getItem(CLE_ALERTES) || "{}") } } catch {}
+const garder = () => { try { localStorage.setItem(CLE_ALERTES, JSON.stringify(reglages)) } catch {} };
+function suivre() {
+  const suivis = [...new Set(patients.flatMap(p => p.meds.map(m => m.cis)))].map(cis => ({ cis, c: meds.find(m => m.i === cis)?.c || "" }));
+  if (reglages.tout) suivis.push({ cis: "*" });
+  const r = nouveautes(suivis, reglages.vu, liste, possibles);
+  nouvelles = r.alertes; reglages.vu = r.vu; garder();
+  // la tâche de fond ne doit pas répéter ce que la page montre déjà
+  const vu = Object.fromEntries(suivis.map(m => [m.cis, situation(m, liste, possibles).map(x => x.k)]));
+  if (reglages.notif && "caches" in window) caches.open("medprev-suivi").then(c => c.put("suivi", new Response(JSON.stringify({ suivis, vu })))).catch(() => {});
+  afficherAlertes(suivis.length); voir();
+}
+function afficherAlertes(n) {
+  $("al-texte").textContent = nouvelles.length ? "Changements depuis la dernière fois que vous avez tout marqué comme lu."
+    : n ? "Rien de nouveau pour les médicaments suivis." : "Ajoutez un patient et ses médicaments, ou cochez « Toutes les nouvelles pénuries » ci-dessous.";
+  const vues = new Set();
+  $("al-liste").replaceChildren(...nouvelles.filter(a => !vues.has(a.k) && vues.add(a.k)).map(a => {
+    const noms = patients.filter(p => p.meds.some(m => nouvelles.some(b => b.k === a.k && b.cis === m.cis))).map(p => p.nom);
+    return ligne(...(ETATS[a.s] || ["Possible", "ambre"]), a.n, [noms.length && "Concerne : " + noms.join(", ")]);
+  }));
+  $("al-lu").hidden = !nouvelles.length;
+  $("al-tout").checked = reglages.tout;
+}
+$("al-lu").onclick = () => { for (const a of nouvelles) reglages.vu[a.cis].push(a.k); suivre() };
+$("al-tout").onchange = () => { reglages.tout = $("al-tout").checked; suivre() };
+let fond = false;   // vérification possible site fermé
+async function activer(demande) {
+  if (!("Notification" in window) || !("serviceWorker" in navigator)) return;
+  if (demande && await Notification.requestPermission() !== "granted") return afficherEtat();
+  if (Notification.permission !== "granted") return;
+  reglages.notif = true; suivre();
+  try {
+    await navigator.serviceWorker.register("sw.js");
+    const sw = await navigator.serviceWorker.ready;
+    if (demande) sw.showNotification("MedPrev", { body: "Les notifications sont activées.", icon: "icone-192.png" });
+    await sw.periodicSync?.register("alertes", { minInterval: 12 * 3600 * 1000 });
+    fond = !!sw.periodicSync;
+  } catch { fond = false }   // refusé tant que le site n'est pas installé
+  afficherEtat();
+}
+async function desactiver() {
+  reglages.notif = false; garder();
+  const sw = await navigator.serviceWorker.getRegistration();
+  await sw?.unregister(); await caches.delete("medprev-suivi");
+  fond = false; afficherEtat();
+}
+function afficherEtat() {
+  const gere = "Notification" in window && "serviceWorker" in navigator, refus = gere && Notification.permission === "denied";
+  const actif = gere && reglages.notif && Notification.permission === "granted";
+  $("al-notif").hidden = !gere || refus;
+  $("al-notif").textContent = actif ? "Désactiver les notifications" : "Activer les notifications";
+  $("al-notif").onclick = () => actif ? desactiver() : activer(true);
+  $("al-etat").textContent = !gere ? "Ce navigateur ne gère pas les notifications. Vos alertes s'affichent ici à chaque visite."
+    : refus ? "Les notifications sont bloquées pour ce site. Autorisez-les dans les réglages du navigateur."
+    : !actif ? "Sans notification, vos alertes s'affichent ici à chaque visite."
+    : fond ? "Notifications activées. Le navigateur vérifie de temps en temps, même site fermé."
+    : "Notifications activées tant que le site reste ouvert. Pour être prévenu site fermé : ouvrez-le dans Chrome ou Edge et installez-le avec le menu du navigateur.";
+}
+setInterval(() => { if (reglages.notif) navigator.serviceWorker?.controller?.postMessage("verifier") }, 6 * 3600 * 1000);
 const famille = new Map();
 function alertes() {
   const compte = s => liste.filter(x => x.s === s).length;
@@ -211,6 +274,7 @@ Promise.all(["medicaments", "liste", "infos", "possibles"].map(f => fetch(f + ".
     remplir($("po-liste"), $("po-plus"), possibles, lignePossible, 12);
     alertes(); chercher();
     patients = lireListes(); afficherPatients();
+    suivre(); if (reglages.notif) activer(false); afficherEtat();
   })
   .catch(() => { $("date").textContent = "Les données n'ont pas pu être chargées. Rechargez la page." });
 $("q").addEventListener("input", chercher);
