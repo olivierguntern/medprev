@@ -61,3 +61,8 @@ def test_liste_officielle_avant_la_prevision():
     assert exporter.medicaments(d, {"1": "Rupture"})[0]["s"] == "Rupture"
     js = (PAGE / "app.js").read_text(encoding="utf-8")
     assert js.index("if (m.s) return ligne") < js.index("m.r / infos.moyenne")
+
+
+def test_statuts_par_codes_exacts():
+    off = pd.DataFrame([["Arrêt de commercialisation", "1 2*"], ["Rupture de stock", "2"], ["Remise à disposition", "3"], ["Tension", ""]], columns=["statut", "cis"])
+    assert exporter.declares(off) == {"1": "Arrêt", "2": "Rupture"}

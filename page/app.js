@@ -17,8 +17,8 @@ function ligne(etat, couleur, nom, details, lien) {
 const ligneListe = x => ligne(...(ETATS[x.s] || [x.s, "gris"]), x.n, [x.u && "Usage : " + x.u, "Mis à jour le " + x.d], x.l);
 function ligneMed(m) {
   const u = m.u && "Usage : " + m.u;
-  if (m.s) return ligne(...ETATS[m.s], m.n, [u, "Déclaré à l'ANSM."]);
-  if (m.r === null) return ligne("Sans prévision", "gris", m.n, [u, "Sorti depuis peu de la liste de l'ANSM."]);
+  if (m.s) return ligne(...ETATS[m.s.replace("*", "")], m.n, [u, "Déclaré à l'ANSM" + (m.s.endsWith("*") ? ", pour certaines boîtes seulement." : ".")]);
+  if (m.r === null) return ligne("Sans prévision", "gris", m.n, [u, "Pas de calcul pour ce médicament en ce moment."]);
   const meme = liste.find(x => x.s !== "Remise" && x.c && x.c === m.c);
   const s = possibles.find(x => x.t.includes(m.i));
   const x = m.r / infos.moyenne, [mot, c] = x >= 3 ? ["élevé", "ambre"] : x >= 1.2 ? ["moyen", "gris"] : ["faible", "gris"];
@@ -149,26 +149,28 @@ function proche(mot) {
 }
 let vocabulaire = [];
 function chercher() {
-  chercherMeds();
-}
-function chercherMeds() {
-  const q = $("q").value.trim(), mots = norme(q).split(" ").filter(Boolean), actif = norme(q).length >= 3;
+  const q = $("q").value.trim(), actif = norme(q).length >= 3;
   voir();
   if (!actif || !meds.length) return;
-  let r = trouver(mots), corrige = "";
-  if (!r.length) {
-    const c = mots.map(proche);
-    if (c.every(Boolean)) { r = trouver(c); corrige = c.join(" ") }
+  // la liste officielle d'abord : elle contient aussi des médicaments sortis du catalogue
+  const officiels = m => liste.filter(x => m.every(w => (" " + x.nn).includes(" " + w)));
+  let mots = norme(q).split(" ").filter(Boolean), r = trouver(mots), off = officiels(mots), corrige = "";
+  if (!r.length && !off.length) {
+    mots = mots.map(proche);
+    if (mots.every(Boolean)) { r = trouver(mots); off = officiels(mots); corrige = mots.join(" ") }
   }
-  r = r.slice().sort((a, b) => !!b.s - !!a.s || (b.r ?? 0) - (a.r ?? 0));
-  $("r-titre").textContent = r.length ? "Risque de manquer, " + infos.periode : "Aucun médicament trouvé pour « " + q + " »";
-  $("r-note").textContent = !r.length ? "Essayez le nom de la molécule, écrit sur la boîte sous le nom de la marque."
-    : (corrige ? "« " + q + " » n'existe pas, voici « " + corrige + " ». " : "")
-      + "Risque moyen : " + pct(infos.moyenne) + ". « Élevé » veut dire au moins 3 fois ce risque.";
-  remplir($("r-liste"), $("r-plus"), r, ligneMed, 15);
-  const cles = new Set(r.map(m => m.c)), fam = new Set(r.map(m => m.f).filter(f => f.length === 4));
-  const autour = r.length && cles.size <= 5 ? liste.filter(x => x.s !== "Remise" && (cles.has(x.c) || fam.has(famille.get(x.c)))) : [];
-  $("r-autour-titre").hidden = $("r-autour").hidden = !autour.length;
+  $("r-note").textContent = !r.length && !off.length
+    ? "Aucun médicament trouvé pour « " + q + " ». Essayez le nom de la molécule, écrit sur la boîte sous le nom de la marque."
+    : corrige ? "« " + q + " » n'existe pas, voici « " + corrige + " »." : "";
+  $("r-off-titre").hidden = !off.length;
+  remplir($("r-off"), $("r-off-plus"), off, ligneListe, 6);
+  $("r-titre").hidden = $("r-moyenne").hidden = !r.length;
+  $("r-titre").textContent = "Risque de manquer, " + infos.periode;
+  $("r-moyenne").textContent = "Risque moyen : " + pct(infos.moyenne) + ". « Élevé » veut dire au moins 3 fois ce risque.";
+  remplir($("r-liste"), $("r-plus"), r.slice().sort((a, b) => !!b.s - !!a.s || (b.r ?? 0) - (a.r ?? 0)), ligneMed, 15);
+  const cles = new Set(r.map(m => m.c)), fam = new Set(r.map(m => m.f).filter(f => f.length === 4)), deja = new Set(off);
+  const autour = cles.size <= 5 ? liste.filter(x => x.s !== "Remise" && !deja.has(x) && (cles.has(x.c) || fam.has(famille.get(x.c)))) : [];
+  $("r-autour-titre").hidden = !autour.length;
   $("r-autour").replaceChildren(...autour.map(ligneListe));
 }
 let onglet = location.hash.slice(1);
@@ -265,7 +267,8 @@ Promise.all(["medicaments", "liste", "infos", "possibles"].map(f => fetch(f + ".
   .then(([m, l, i, po]) => {
     meds = m; possibles = po; liste = l; infos = i[0];
     for (const x of meds) { x.nn = norme(x.n); x.nt = norme(x.n + " " + x.m); if (x.f) famille.set(x.c, x.f) }
-    vocabulaire = [...new Set(meds.flatMap(x => x.nt.split(" ")).filter(w => w.length > 4 && !/\d/.test(w)))];
+    for (const x of liste) x.nn = norme(x.n + " " + x.c);
+    vocabulaire = [...new Set([...meds.map(x => x.nt), ...liste.map(x => x.nn)].flatMap(t => t.split(" ")).filter(w => w.length > 4 && !/\d/.test(w)))];
     $("date").textContent = "Surveillance et prévision des pénuries de médicaments en France. Dernière vérification le " + infos.releve + ". ";
     const jours = Math.floor((Date.now() - new Date(infos.lu)) / 864e5);
     $("perime").hidden = jours < 2;

@@ -43,6 +43,7 @@ class Reponse:
 def copie(tmp_path, monkeypatch):
     monkeypatch.setattr(ansm, "HISTORIQUE", tmp_path / "historique")
     monkeypatch.setattr(ansm, "LECTURE", tmp_path / "lecture.txt")
+    monkeypatch.setattr(ansm, "CODES", tmp_path / "codes.txt")
     ansm.HISTORIQUE.mkdir()
     ansm.lire_page(page({"n": "Ancien [x]"})).to_csv(ansm.HISTORIQUE / "2026-01-01.csv", index=False)
     ansm.LECTURE.write_text("2026-01-01T09:00:00+01:00")
@@ -76,3 +77,12 @@ def test_date_gardee_dans_les_donnees(copie, monkeypatch):
     ansm.situation_officielle()
     monkeypatch.setattr(ansm.urllib.request, "urlopen", lambda *a, **k: pytest.fail("déjà lue il y a moins de 6 heures"))
     assert ansm.situation_officielle()[1]
+
+
+def test_codes_officiels(tmp_path, monkeypatch):
+    """Seul le médicament cité est marqué, pas les autres marques de la molécule."""
+    monkeypatch.setattr(ansm, "CODES", tmp_path / "codes.txt")
+    base = "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/"
+    ansm.CODES.write_bytes("\r\n".join([f"11111111\t\t2\tTension\t\t\t\t{base}creon-5000", f"22222222\t3400930219850\t1\tRupture\t\t\t\t{base}xarelto",
+                                        "ligne abîmée"]).encode("latin-1"))
+    assert ansm.lire_codes() == {"creon-5000": "11111111", "xarelto": "22222222*"}

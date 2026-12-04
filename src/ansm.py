@@ -12,6 +12,8 @@ from modele6 import cle_mol, norme
 from usages import usage
 
 URL = "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments"
+CODES_URL = "https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_CIP_Dispo_Spec.txt"
+CODES = RACINE / "data" / "ansm" / "codes.txt"   # fichier officiel : page de l'ANSM -> codes exacts des médicaments
 LECTURE = RACINE / "data" / "ansm" / "lecture.txt"
 HISTORIQUE = RACINE / "data" / "ansm" / "historique"
 RISQUES = RACINE / "resultats" / "risques.csv"
@@ -52,7 +54,31 @@ def lue_le():
 
 
 def lire_copie(f):
-    return pd.read_csv(f, keep_default_na=False, dtype=str)
+    t = pd.read_csv(f, keep_default_na=False, dtype=str)
+    return t if "cis" in t else t.assign(cis="")
+
+
+def lire_codes():
+    """{page de l'ANSM: "cis cis*"}. Une étoile : seulement certaines boîtes de ce médicament."""
+    if not CODES.exists():
+        return {}
+    out = {}
+    for l in CODES.read_bytes().decode("latin-1").splitlines():
+        c = l.split("\t")
+        if len(c) >= 8 and re.fullmatch(r"\d{8}", c[0]):
+            out.setdefault(c[7].strip().rsplit("/", 1)[-1], {})[c[0]] = bool(c[1].strip())
+    return {k: " ".join(cis + "*" * boite for cis, boite in sorted(v.items())) for k, v in out.items()}
+
+
+def codes_du_jour():
+    try:
+        q = urllib.request.Request(CODES_URL, headers={"User-Agent": AGENT})
+        brut = urllib.request.urlopen(q, timeout=30).read()
+        if brut.count(b"\n") > 200 and b"ansm.sante.fr" in brut:
+            CODES.write_bytes(brut)
+    except OSError:
+        pass
+    return lire_codes()
 
 
 def situation_officielle(age_max=6 * 3600):
@@ -66,13 +92,15 @@ def situation_officielle(age_max=6 * 3600):
             if len(t) > 100:   # sinon : page d'erreur ou page modifiée
                 # une copie par jour : l'ANSM ne publie l'historique que l'année suivante
                 HISTORIQUE.mkdir(parents=True, exist_ok=True)
+                codes = codes_du_jour()
+                t["cis"] = [codes.get(x.rsplit("/", 1)[-1], "") for x in t["lien"]]
                 t.to_csv(HISTORIQUE / f"{auj:%Y-%m-%d}.csv", index=False)
                 LECTURE.write_text(auj.isoformat(timespec="seconds"))
                 frais = True
         except OSError:
             pass
     copies = sorted(HISTORIQUE.glob("*.csv"))
-    return lire_copie(copies[-1]) if copies else lire_page(""), frais
+    return lire_copie(copies[-1]) if copies else lire_page("").assign(cis=""), frais
 
 
 def avec_usage(d, off, textes):

@@ -11,8 +11,6 @@ import pandas as pd
 
 import ansm
 import detecteur
-import modele6 as m6
-import modele7 as m7
 import pharmacies
 from chemins import PAGE, PUBLIC
 from usages import usage
@@ -26,10 +24,14 @@ def ecrire(nom, lignes):
 
 
 def declares(off):
-    """{médicament: statut du jour}. Les prévisions datent parfois d'un mois : la liste officielle passe toujours devant."""
-    p, e = m6.charger_produits()[0], {}
+    """{médicament: statut du jour}, par les codes officiels seulement : mieux vaut ne rien dire que se tromper de marque.
+
+    Étoile après le statut : seulement certaines boîtes du médicament.
+    """
+    e = {}
     for s in ("Arrêt", "Tension", "Rupture"):   # le plus grave en dernier
-        e |= dict.fromkeys(p["cis"][m7.relier(p, [(None, off)], s)[0][1]], s)
+        for codes in off["cis"][off["statut"].str.startswith(s)]:
+            e |= {c.rstrip("*"): s + "*" * c.endswith("*") for c in codes.split()}
     return e
 
 
