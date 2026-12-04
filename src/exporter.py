@@ -11,6 +11,8 @@ import pandas as pd
 
 import ansm
 import detecteur
+import modele6 as m6
+import modele7 as m7
 import pharmacies
 from chemins import PAGE, PUBLIC
 from usages import usage
@@ -23,14 +25,22 @@ def ecrire(nom, lignes):
     print(nom, len(lignes))
 
 
-def medicaments(d):
+def declares(off):
+    """{médicament: statut du jour}. Les prévisions datent parfois d'un mois : la liste officielle passe toujours devant."""
+    p, e = m6.charger_produits()[0], {}
+    for s in ("Arrêt", "Tension", "Rupture"):   # le plus grave en dernier
+        e |= dict.fromkeys(p["cis"][m7.relier(p, [(None, off)], s)[0][1]], s)
+    return e
+
+
+def medicaments(d, etats):
     """Un enregistrement par médicament ; l'usage est le même pour toute une molécule."""
     fort, u, out = set(d[d["risque"] >= ansm.SEUIL]["cle"]), {}, []
     for r in d.sort_values("risque", ascending=False).itertuples():
         if r.cle not in u:   # notice pour les molécules à risque, famille officielle pour les autres
             u[r.cle] = usage(r.cis if r.cle in fort else "", r.atc)
     for r in d.itertuples():
-        out.append({"i": r.cis, "n": r.nom, "m": r.substance.lower().replace("|", " + "), "c": r.cle, "f": r.atc[:4],
+        out.append({"i": r.cis, "n": r.nom, "m": r.substance.lower().replace("|", " + "), "c": r.cle, "f": r.atc[:4], "s": etats.get(r.cis, ""),
                     "r": None if pd.isna(r.risque) else round(r.risque, 4), "p": r.raisons, "u": u[r.cle]})
     return out
 
@@ -57,11 +67,12 @@ def main():
     liste = [{"s": r.statut.split()[0], "d": r.date, "n": r.nom, "c": r.cle, "u": avec[r.nom].partition("\n   Usage : ")[2], "l": r.lien}
              for r in off.itertuples()]
     ecrire("liste.json", liste)
-    ecrire("medicaments.json", medicaments(d))
+    ecrire("medicaments.json", medicaments(d, declares(off)))
     possibles = detecteur.detecter(d, off, detecteur.lire_chutes(), detecteur.voisins_par_atc())
     ecrire("possibles.json", [{"n": x["nom"], "t": x["tous"], "u": usage(x["cis"], x["atc"]), "r": detecteur.raisons(x), "v": "avant" in x}
                               for x in possibles])
     ecrire("infos.json", [{"periode": d["periode"].iat[0], "moyenne": round(float(d["risque"].mean()), 4), "seuil": ansm.SEUIL,
+                           "lu": ansm.lue_le().isoformat(),
                            "releve": f"{ansm.lue_le():%d/%m/%Y à %H h %M}"}])
     if pharmacies.SORTIE.exists():
         shutil.copy(pharmacies.SORTIE, PUBLIC / "pharmacies.json")

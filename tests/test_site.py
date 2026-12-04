@@ -3,6 +3,8 @@ import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
+import pandas as pd
+
 import construire
 import exporter
 
@@ -44,3 +46,18 @@ def test_mise_en_ligne_refusee_sans_mentions(tmp_path, monkeypatch):
     (tmp_path / "mentions-legales.html").write_text("Éditeur : À COMPLÉTER", encoding="utf-8")
     monkeypatch.setattr(construire, "PAGE", tmp_path)
     assert construire.mentions_manquantes() == ["mentions-legales.html"]
+
+
+def test_avertissement_sur_toutes_les_pages():
+    for f in PAGE.glob("*.html"):
+        t = f.read_text(encoding="utf-8")
+        assert "n'est pas une source officielle" in t and "sans l'avis de votre médecin" in t, f.name
+        assert t.index("source officielle") < t.index("<main"), f.name   # en haut, avant le contenu
+
+
+def test_liste_officielle_avant_la_prevision():
+    """Un médicament déclaré ce matin ne doit pas garder son risque « faible » du mois dernier."""
+    d = pd.DataFrame([{"cis": "1", "nom": "A", "substance": "X", "cle": "x", "atc": "A02BC01", "risque": 0.001, "raisons": ""}])
+    assert exporter.medicaments(d, {"1": "Rupture"})[0]["s"] == "Rupture"
+    js = (PAGE / "app.js").read_text(encoding="utf-8")
+    assert js.index("if (m.s) return ligne") < js.index("m.r / infos.moyenne")

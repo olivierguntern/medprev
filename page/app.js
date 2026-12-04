@@ -17,10 +17,12 @@ function ligne(etat, couleur, nom, details, lien) {
 const ligneListe = x => ligne(...(ETATS[x.s] || [x.s, "gris"]), x.n, [x.u && "Usage : " + x.u, "Mis à jour le " + x.d], x.l);
 function ligneMed(m) {
   const u = m.u && "Usage : " + m.u;
-  if (m.r === null) return ligne("Déjà touché", "rouge", m.n, [u]);
+  if (m.s) return ligne(...ETATS[m.s], m.n, [u, "Déclaré à l'ANSM."]);
+  if (m.r === null) return ligne("Sans prévision", "gris", m.n, [u, "Sorti depuis peu de la liste de l'ANSM."]);
+  const meme = liste.find(x => x.s !== "Remise" && x.c && x.c === m.c);
   const s = possibles.find(x => x.t.includes(m.i));
-  const x = m.r / infos.moyenne, [mot, c] = x >= 3 ? ["élevé", "ambre"] : x >= 1.2 ? ["moyen", "gris"] : ["faible", "vert"];
-  return ligne(pct(m.r) + " " + mot, c, m.n, [u, x >= 1.2 && m.p && "Pourquoi : " + m.p, ...(s ? ["Pénurie possible, non déclarée", ...s.r] : [])]);
+  const x = m.r / infos.moyenne, [mot, c] = x >= 3 ? ["élevé", "ambre"] : x >= 1.2 ? ["moyen", "gris"] : ["faible", "gris"];
+  return ligne(pct(m.r) + " " + mot, c, m.n, [u, meme && "Attention, même molécule sur la liste de l'ANSM (" + ETATS[meme.s][0].toLowerCase() + ") : " + meme.n, x >= 1.2 && m.p && "Pourquoi : " + m.p, ...(s ? ["Pénurie possible, non déclarée", ...s.r] : [])]);
 }
 const lignePossible = x => ligne(x.v ? "Ventes en chute" : "Voisins", x.v ? "rouge" : "ambre", x.n, [x.u && "Usage : " + x.u, ...x.r]);
 function remplir(ul, bouton, lignes, faire, n) {
@@ -158,7 +160,7 @@ function chercherMeds() {
     const c = mots.map(proche);
     if (c.every(Boolean)) { r = trouver(c); corrige = c.join(" ") }
   }
-  r = r.slice().sort((a, b) => (b.r ?? 9) - (a.r ?? 9));
+  r = r.slice().sort((a, b) => !!b.s - !!a.s || (b.r ?? 0) - (a.r ?? 0));
   $("r-titre").textContent = r.length ? "Risque de manquer, " + infos.periode : "Aucun médicament trouvé pour « " + q + " »";
   $("r-note").textContent = !r.length ? "Essayez le nom de la molécule, écrit sur la boîte sous le nom de la marque."
     : (corrige ? "« " + q + " » n'existe pas, voici « " + corrige + " ». " : "")
@@ -265,10 +267,13 @@ Promise.all(["medicaments", "liste", "infos", "possibles"].map(f => fetch(f + ".
     for (const x of meds) { x.nn = norme(x.n); x.nt = norme(x.n + " " + x.m); if (x.f) famille.set(x.c, x.f) }
     vocabulaire = [...new Set(meds.flatMap(x => x.nt.split(" ")).filter(w => w.length > 4 && !/\d/.test(w)))];
     $("date").textContent = "Surveillance et prévision des pénuries de médicaments en France. Dernière vérification le " + infos.releve + ". ";
-    const vus = new Set(), haut = meds.filter(x => x.r >= infos.seuil).sort((a, b) => b.r - a.r)
+    const jours = Math.floor((Date.now() - new Date(infos.lu)) / 864e5);
+    $("perime").hidden = jours < 2;
+    $("perime").textContent = "Attention : les données n'ont pas été mises à jour depuis " + jours + " jours. Vérifiez sur le site de l'ANSM.";
+    const vus = new Set(), haut = meds.filter(x => !x.s && x.r >= infos.seuil).sort((a, b) => b.r - a.r)
       .filter(x => !vus.has(x.c) && vus.add(x.c));
     $("p-note").textContent = "Prévision pour " + infos.periode + " : " + haut.length + " molécules à " + pct(infos.seuil)
-      + " de risque ou plus. La moyenne est de " + pct(infos.moyenne) + ".";
+      + " de risque ou plus. Ce calcul se trompe souvent : sur 200 médicaments jugés à risque, 5 à 12 ont fini par manquer lors de nos tests. Ne faites pas de réserves, cela aggrave les pénuries.";
     nRisque = haut.length;
     remplir($("p-liste"), $("p-plus"), haut, ligneMed, 12);
     remplir($("po-liste"), $("po-plus"), possibles, lignePossible, 12);

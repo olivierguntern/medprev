@@ -14,6 +14,11 @@
 <link rel="alternate" type="application/rss+xml" title="Nouvelles pénuries" href="flux.xml">
 </head>
 <body>
+<aside class="avis" aria-label="Avertissement"><div class="dedans">
+  <p><strong>MedPrev n'est pas une source officielle.</strong> Prévoir les stocks de médicaments est très difficile. Nous analysons de grandes quantités de données publiques pour compléter les informations officielles, parfois incomplètes. Nos résultats peuvent être faux.</p>
+  <p>Ne changez jamais un traitement sans l'avis de votre médecin ou de votre pharmacien. <a href="https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments">Liste officielle de l'ANSM</a></p>
+  <p id="perime" role="alert" hidden></p>
+</div></aside>
 <header class="bande">
   <div class="dedans">
     <div class="marque">
@@ -45,7 +50,7 @@
   </section>
   <section data-o="possibles" hidden>
     <h2>Pénuries possibles, non déclarées</h2>
-    <p class="doux">L'ANSM n'en dit rien, mais les ventes ont chuté en France ou le médicament manque dans des pays voisins. Ce sont des indices, à vérifier auprès de votre pharmacie.</p>
+    <p class="doux">Liste expérimentale, pas encore validée. L'ANSM n'en dit rien, mais les ventes ont chuté en France ou le médicament manque dans des pays voisins. Ce sont des indices, à vérifier auprès de votre pharmacie.</p>
     <ul id="po-liste"></ul>
     <button class="plus" id="po-plus" hidden></button>
   </section>
@@ -93,7 +98,6 @@
   </section>
 </main>
 <footer class="doux"><div class="dedans">
-  <p>N'arrêtez pas et ne changez pas un traitement sans en parler à votre pharmacien ou à votre médecin.</p>
   <p>Les prévisions repèrent à l'avance 5 à 15 % des ruptures selon l'année. Un risque faible ne garantit pas que le médicament sera disponible.</p>
   <p><a href="methode.html">Méthode et fiabilité</a> · <a href="flux.xml">Suivre les nouvelles pénuries (RSS)</a> · <a href="mentions-legales.html">Mentions légales</a></p>
   <p>Sources : ANSM, base publique des médicaments, Medic'AM, agences du médicament espagnole (AEMPS) et italienne (AIFA), FINESS, © les contributeurs d'OpenStreetMap. Calcul statistique, sans LLM.</p>

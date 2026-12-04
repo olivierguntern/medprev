@@ -57,8 +57,8 @@ def affiner(cand, n, noms):
     return cand
 
 
-def relier(p):
-    """(date, matrice binaire médicament en rupture/tension) pour chaque copie."""
+def relier(p, listes=None, motif="Rupture|Tension"):
+    """(date, vecteur binaire : médicament sur la liste avec ce statut) pour chaque copie."""
     noms = [m6.norme(n) for n in p["nom"]]
     prem = np.array([n.split()[0] if n else "" for n in noms])
     dos = [doses(n) for n in noms]
@@ -66,10 +66,10 @@ def relier(p):
     inj = p["injectable"].to_numpy()
     memo, vus, ok = {}, set(), set()
     out = []
-    for date, t in copies():
+    for date, t in listes or copies():
         v = np.zeros(len(p), bool)
         for s, nom, cle in zip(t["statut"], t["nom"], t["cle"]):
-            if not re.match("Rupture|Tension", s):
+            if not re.match(motif, s):
                 continue
             k = (nom, cle)
             vus.add(k)
@@ -87,7 +87,8 @@ def relier(p):
                 ok.add(k)
             v[memo[k]] = True
         out.append((date, v))
-    print(f"Copies lues : {len(out)} ; lignes de la page reliées à un médicament : {len(ok) / len(vus):.0%}")
+    if not listes:
+        print(f"Copies lues : {len(out)} ; lignes de la page reliées à un médicament : {len(ok) / len(vus):.0%}")
     return out
 
 
