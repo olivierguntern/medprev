@@ -25,6 +25,6 @@ uv run --no-project --with playwright==1.50.0 python tests/navigateur.py     ess
 
 `.github/workflows/site.yml` refait le site chaque matin et le publie sur GitHub Pages. Une fois par mois, il refait aussi les prévisions. Les données du jour sont enregistrées dans le dépôt : c'est l'historique qui servira aux prochains apprentissages.
 
-Réglage à faire une fois : Settings, Pages, Source : « GitHub Actions ».
+GitHub Pages publie la branche `gh-pages`, remplacée à chaque passage.
 
 Certains scripts de `recherche/` demandent des données qui ne sont pas dans le dépôt.

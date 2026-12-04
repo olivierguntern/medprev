@@ -1,4 +1,4 @@
-# Refait le site chaque matin et le publie sur GitHub Pages. En cas d'échec, GitHub envoie un e-mail au propriétaire.
+# Refait le site chaque matin et le publie (branche gh-pages). En cas d'échec, GitHub envoie un e-mail au propriétaire.
 name: Site
 on:
   schedule:
@@ -9,42 +9,30 @@ on:
 concurrency:
   group: site
 permissions:
-  contents: read
+  contents: write   # enregistre les données du jour et le site
+  pages: write      # demande la publication
 jobs:
-  construire:
+  site:
     runs-on: ubuntu-24.04
     timeout-minutes: 60
-    permissions:
-      contents: write   # enregistre les données du jour
-      pages: read
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1   # v7.0.1
       - run: pipx install uv==0.13.9
       - run: uv sync --frozen
       - run: uv run pytest -q
-      - id: pages
-        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d   # v6.0.0
-      - run: uv run python src/construire.py --en-ligne
-        env:
-          RUPTURES_URL: ${{ steps.pages.outputs.base_url }}/
+      - name: Construire le site
+        run: RUPTURES_URL="https://$GITHUB_REPOSITORY_OWNER.github.io/${GITHUB_REPOSITORY#*/}/" uv run python src/construire.py --en-ligne
       - name: Enregistrer les données du jour
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data resultats
           git diff --cached --quiet || { git commit -qm "Données du jour" && git push; }
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9   # v5.0.0
-        with:
-          path: public
-  publier:
-    needs: construire
-    runs-on: ubuntu-24.04
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.d.outputs.page_url }}
-    steps:
-      - id: d
-        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346   # v5.0.1
+      - name: Publier
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          touch public/.nojekyll
+          git add -f public
+          git push -f origin "$(git commit-tree "$(git write-tree --prefix=public/)" -m "Site")":refs/heads/gh-pages
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
