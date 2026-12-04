@@ -14,6 +14,7 @@ import pandas as pd
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import roc_auc_score
 
+import liens
 import modele1 as m1
 import modele6 as m6
 from ansm import HISTORIQUE, lire_copie
@@ -40,55 +41,25 @@ def copies():
             yield d, t
 
 
-def doses(n):
-    return set(re.findall(r"\d+(?: \d+)? (?:mg|g|microgrammes|ui|ml|unites|%)", n))
-
-
-FORMES = set("stylo cartouche flacon gelule comprime collyre sirop suppositoire creme pommade sachet buvable patch".split())
-
-
-def affiner(cand, n, noms):
-    """« Apidra Solostar… stylo » ne désigne ni le flacon ni la cartouche d'Apidra."""
-    marque = {w for w in re.split(r"\d", n)[0].split() if len(w) > 2} - FORMES
-    f = set(n.split()) & FORMES
-    for garde in (lambda t: marque <= t, lambda t: not f or not t & FORMES or t & f):
-        reste = [i for i in cand if garde(set(noms[i].split()))]
-        cand = reste or cand
-    return cand
-
-
 def relier(p, listes=None, motif="Rupture|Tension"):
-    """(date, vecteur binaire : médicament sur la liste avec ce statut) pour chaque copie."""
-    noms = [m6.norme(n) for n in p["nom"]]
-    prem = np.array([n.split()[0] if n else "" for n in noms])
-    dos = [doses(n) for n in noms]
-    par_cle, par_prem = p.groupby("cle").indices, pd.Series(range(len(p))).groupby(prem).indices
-    inj = p["injectable"].to_numpy()
-    memo, vus, ok = {}, set(), set()
-    out = []
+    """(date, vecteur binaire : médicament sur la liste avec ce statut) pour chaque copie.
+
+    Par les codes officiels quand la copie les contient (depuis décembre 2026), sinon d'après le nom.
+    """
+    cat, pos = liens.Catalogue(p), {c: i for i, c in enumerate(p["cis"])}
+    memo, out = {}, []
     for date, t in listes or copies():
         v = np.zeros(len(p), bool)
-        for s, nom, cle in zip(t["statut"], t["nom"], t["cle"]):
+        for s, nom, cle, cis in zip(t["statut"], t["nom"], t["cle"], t["cis"]):
             if not re.match(motif, s):
                 continue
-            k = (nom, cle)
-            vus.add(k)
+            k = (nom, cle, cis)
             if k not in memo:
-                n = m6.norme(nom)
-                mot = n.split()[0] if n else ""
-                cand = set(par_prem.get(mot, []))
-                if not cand or re.match("specialites", n):
-                    cand = set(par_cle.get(cle, []))
-                d = doses(n)
-                estinj = int(bool(re.search("inject|perfusion", n)))
-                c = [i for i in cand if (not d or not dos[i] or d & dos[i]) and inj[i] == estinj]
-                memo[k] = c if re.match("specialites", n) else affiner(c, n, noms)
-            if memo[k]:
-                ok.add(k)
+                memo[k] = [pos[c] for x in cis.split() if (c := x.rstrip("*")) in pos] if cis else cat.relier(nom, cle)
             v[memo[k]] = True
         out.append((date, v))
     if not listes:
-        print(f"Copies lues : {len(out)} ; lignes de la page reliées à un médicament : {len(ok) / len(vus):.0%}")
+        print(f"Copies lues : {len(out)} ; lignes de la page reliées à un médicament : {np.mean([bool(x) for x in memo.values()]):.0%}")
     return out
 
 

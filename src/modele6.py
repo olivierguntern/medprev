@@ -39,7 +39,14 @@ def norme(n):
 
 SELS2 = m1.SELS | set("""chlorure bromure carbonate malate iodure oxyde hydroxyde bicarbonate lactate sulfate aspartate
 glycerophosphate decanoate butyrate hemisuccinate hydrogenosuccinate disodique hydrate hydratee heptahydrate pentahydrate
-octahydrate dessechee desseche solution humaine humain""".split())
+octahydrate dessechee desseche solution humaine humain
+hydrogenosulfate hydrogenotartrate hydrogenofumarate hydrogenomalate hydrogenomaleate dihydrogenophosphate hemifumarate hemitartrate
+hemimaleate dimaleate oxalate epolamine pamoate embonate xinafoate besylate tosylate hexacetonide lactobionate metilsulfate
+metasulfobenzoate tromethamine trometamine meglumine dimeglumine resinate catioresine carboxylate polacrilex betadex betacyclodextrine ethanolate
+diethylamine olamine ethanolamine laurilsulfate trifenatate trifluoroacetate benzoate lysinate lysine dl monosodique disodium dipotassique monopotassique
+tetrahydrate pentahydratee hemipentahydrate hexahydrate dodecahydrate digluconate undecanoate enantate cypionate diaspartate zincique
+tetrachlorhydrate concentrat forme pulverulente huileuse synthetique poudre cristal co complexe purifiee micronisee liquide recombinante
+neutre acetonide solvate diisethionate isethionate palmitate""".split())
 FAMILLE = set("""acide insuline facteur immunoglobuline extrait virus polyoside epoetine anatoxine antigene huile vaccin
 interferon follitropine fluorure toxine""".split())
 
@@ -67,6 +74,49 @@ def cle_mol(texte):
     return "+".join(sorted(noyaux)) if noyaux else None
 
 
+MEMES = {}   # rempli par charger_produits : {clé: clé retenue}
+
+
+def retenue(cle):
+    """Clé de molécule après fusion des synonymes ; marche aussi pour les associations."""
+    if not isinstance(cle, str) or not cle:
+        return cle
+    return MEMES.get(cle) or "+".join(sorted({MEMES.get(x, x) for x in cle.split("+")}))
+
+
+def fusionner(cles, atc):
+    """{clé de molécule: clé retenue} pour les médicaments à une seule substance.
+
+    Deux noms désignent la même molécule si le code ATC complet est le même (sauf codes fourre-tout),
+    ou si l'un est le sel de l'acide nommé par l'autre (alendronate, acide alendronique).
+    """
+    n, parent = pd.Series(cles).value_counts().to_dict(), {}
+
+    def tete(x):
+        while parent.get(x, x) != x:
+            x = parent[x]
+        return x
+
+    def unir(a, b):
+        a, b = sorted((tete(a), tete(b)), key=lambda x: (-n.get(x, 0), x))
+        parent[b] = a
+
+    for k in list(n):
+        if k.endswith("ate") and f"acide {k[:-3]}ique" in n:
+            unir(k, f"acide {k[:-3]}ique")
+        if k.startswith("acide ") and k[6:] in n:
+            unir(k, k[6:])
+    for a, l in pd.Series(cles).groupby(np.asarray(atc)):
+        if len(a) == 7 and a[5:] not in FOURRE_TOUT and not a.startswith(MELANGES):
+            for k in l.unique()[1:]:
+                unir(l.iloc[0], k)
+    return {k: tete(k) for k in n if tete(k) != k}
+
+
+FOURRE_TOUT = {"20", "30", "99"} | {str(i) for i in range(50, 100)}
+MELANGES = ("V01", "B05", "V04", "V07", "V08", "V09", "V10", "J07", "A09", "D02", "D08", "S01X", "R07AX", "B06", "J06", "A07FA", "L03AX")
+
+
 def charger_produits():
     cis = m1.lire_bdpm("CIS_bdpm.txt", ["cis", "nom", "forme", "voie", "statut", "procedure", "commerc",
                                         "date_amm", "sb", "eu", "titulaire", "surv"])
@@ -84,12 +134,17 @@ def charger_produits():
     p = cis[cis["commerc"].str.startswith("Commercialis") & ~cis["procedure"].str.contains("homéo")].copy()
     sa = compo[compo["nature"] == "SA"].groupby("cis")["substance"].agg(lambda x: "|".join(sorted(set(x))))
     p["substance"] = p["cis"].map(sa).fillna("")
-    p["cle"] = p["substance"].map(cle_mol).fillna("?" + p["cis"])
+    p["cle"] = p["substance"].map(cle_mol)
     atc = v[v["atc"].astype(str).str.len() == 7].drop_duplicates("cis").set_index("cis")["atc"].to_dict()
     atc.update(mitm[mitm["atc"].str.len() >= 5].drop_duplicates("cis").set_index("cis")["atc"].to_dict())
     p["atc"] = p["cis"].map(atc)
-    par_mol = p.dropna(subset=["atc"]).groupby("cle")["atc"].agg(lambda x: x.mode().iat[0])
+    par_mol = p.dropna(subset=["atc", "cle"]).groupby("cle")["atc"].agg(lambda x: x.mode().iat[0])
     p["atc"] = p["atc"].fillna(p["cle"].map(par_mol)).fillna("")
+    seul = ~p["substance"].str.contains(r"\|") & p["cle"].notna()
+    meme = fusionner(p.loc[seul, "cle"], p.loc[seul, "atc"])
+    MEMES.clear()
+    MEMES.update(meme)
+    p["cle"] = p["cle"].map(retenue).fillna("?" + p["cis"])
     p["lab"] = p["titulaire"].str.strip().str.upper()
     p["injectable"] = p["voie"].str.contains("intraveineuse|intramusculaire|sous-cutanée|injectable", case=False).astype(int)
     p["generique"] = p["cis"].isin(gener["cis"]).astype(int)

@@ -25,6 +25,7 @@ __pycache__/
 /data/etranger/*
 !/data/etranger/atc_espagne.json
 !/data/usages.json
+!/data/notices.jsonl
 !/data/pharmacies.json
 /resultats/*
 !/resultats/risques.csv

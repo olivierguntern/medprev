@@ -23,12 +23,12 @@ def test_noms(nom, attendu, cle):
 
 def test_champs():
     t = ansm.lire_page(page({"n": "A [aztréonam]", "s": "Tension d'approvisionnement", "dom": "Cardiologie", "lien": "/disponibilites/a"}))
-    assert t.iloc[0].to_dict() == {"statut": "Tension d'approvisionnement", "date": "04/12/2026", "nom": "A", "cle": "aztreonam",
+    assert t.iloc[0].to_dict() == {"statut": "Tension d'approvisionnement", "date": "04/12/2026", "nom": "A", "mol": "aztréonam", "cle": "aztreonam",
                                    "domaine": "Cardiologie", "lien": "/disponibilites/a"}
 
 
 def test_page_vide():
-    assert list(ansm.lire_page("<html>maintenance</html>").columns) == ["statut", "date", "nom", "cle", "domaine", "lien"]
+    assert list(ansm.lire_page("<html>maintenance</html>").columns) == ["statut", "date", "nom", "mol", "cle", "domaine", "lien"]
 
 
 class Reponse:
@@ -45,7 +45,7 @@ def copie(tmp_path, monkeypatch):
     monkeypatch.setattr(ansm, "LECTURE", tmp_path / "lecture.txt")
     monkeypatch.setattr(ansm, "CODES", tmp_path / "codes.txt")
     ansm.HISTORIQUE.mkdir()
-    ansm.lire_page(page({"n": "Ancien [x]"})).to_csv(ansm.HISTORIQUE / "2026-01-01.csv", index=False)
+    ansm.lire_page(page({"n": "Ancien [x]"})).drop(columns="cle").to_csv(ansm.HISTORIQUE / "2026-01-01.csv", index=False)
     ansm.LECTURE.write_text("2026-01-01T09:00:00+01:00")
 
 

@@ -1,7 +1,7 @@
 """Deux médicaments différents ne doivent jamais partager la même clé de molécule."""
 import pytest
 
-from modele6 import cle_mol, norme
+from modele6 import cle_mol, fusionner, norme
 
 
 @pytest.mark.parametrize("a, b", [
@@ -31,3 +31,17 @@ def test_vide():
 
 def test_norme():
     assert norme("Lévothyrox 25 µg, comprimé") == "levothyrox 25 microgrammes comprime"
+
+
+@pytest.mark.parametrize("sel, molecule", [
+    ("HYDROGÉNOSULFATE DE CLOPIDOGREL", "CLOPIDOGREL (BÉSILATE DE)"), ("PAMOATE DE TRIPTORÉLINE", "triptoréline"),
+    ("MÉTASULFOBENZOATE SODIQUE DE PREDNISOLONE", "prednisolone"), ("HÉMIFUMARATE DE BISOPROLOL", "bisoprolol"),
+    ("ÉPOLAMINE DE DICLOFÉNAC", "DICLOFÉNAC SODIQUE"), ("XINAFOATE DE SALMÉTÉROL", "salmétérol"),
+])
+def test_le_sel_n_est_pas_la_molecule(sel, molecule):
+    assert cle_mol(sel) == cle_mol(molecule)
+
+
+def test_fusion_des_synonymes():
+    f = fusionner(["alendronate", "acide alendronique", "acide alendronique", "abeille", "guepe"], ["M05BA04"] * 3 + ["V01AA07"] * 2)
+    assert f == {"alendronate": "acide alendronique"}      # venins d'abeille et de guêpe : surtout pas

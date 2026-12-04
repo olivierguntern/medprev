@@ -51,12 +51,3 @@ def test_cible():
     N[0, 5] = 1
     y = [int(m7.cible_page(N, np.array([0]), np.array([t]))[0]) for t in range(7)]
     assert y == [0, 0, 1, 1, 1, 0, 0]
-
-
-def test_doses():
-    assert m7.doses("concerta lp 18 mg comprime") == {"18 mg"}
-
-
-def test_affiner_ne_confond_pas_les_formes():
-    noms = ["apidra 100 unites ml solution injectable en flacon", "apidra solostar 100 unites ml stylo", "apidra 100 unites ml cartouche"]
-    assert m7.affiner([0, 1, 2], "apidra solostar 100 unites ml solution injectable en stylo prerempli", noms) == [1]

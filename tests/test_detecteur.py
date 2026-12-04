@@ -76,3 +76,30 @@ def test_raisons():
 def test_forme():
     assert D.forme("solution injectable", "intraveineuse") == "injectable"
     assert D.forme("comprimé pelliculé", "orale") == D.forme("gélule", "orale") == "oral"
+
+
+def boites(*lignes):
+    return pd.DataFrame(lignes, columns=["cip13", "etat", "date", "taux"])
+
+
+VENDU, ARRET = "Déclaration de commercialisation", "Déclaration d'arrêt de commercialisation"
+FIN = pd.Timestamp("2026-06-30")
+
+
+def test_vraie_chute():
+    """Chibro-Cadron : toujours vendu et remboursé, rien n'explique la chute."""
+    assert D.explication(pd.Series({"1": 900}), boites(["1", VENDU, "19/05/1993", "30%"]), FIN) == ""
+
+
+def test_deremboursement_explique():
+    """Flector : la boîte remboursée est arrêtée, la nouvelle ne l'est pas. Le médicament ne manque pas."""
+    assert D.explication(pd.Series({"1": 900}), boites(["1", ARRET, "30/09/2025", "65%"], ["2", VENDU, "04/11/2025", ""]), FIN)
+    assert D.explication(pd.Series({"1": 900}), boites(["1", VENDU, "19/09/1991", "30%"], ["2", VENDU, "12/01/2026", ""]), FIN)
+
+
+def test_changement_de_code_explique():
+    assert D.explication(pd.Series({"1": 900, "2": 10}), boites(["1", ARRET, "17/12/2025", "30%"], ["2", VENDU, "05/09/2025", "30%"]), FIN)
+
+
+def test_vieille_boite_non_remboursee_sans_effet():
+    assert D.explication(pd.Series({"1": 900}), boites(["1", VENDU, "19/05/1993", "30%"], ["2", VENDU, "01/01/2010", ""]), FIN) == ""

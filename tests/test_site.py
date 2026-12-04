@@ -58,7 +58,7 @@ def test_avertissement_sur_toutes_les_pages():
 def test_liste_officielle_avant_la_prevision():
     """Un médicament déclaré ce matin ne doit pas garder son risque « faible » du mois dernier."""
     d = pd.DataFrame([{"cis": "1", "nom": "A", "substance": "X", "cle": "x", "atc": "A02BC01", "risque": 0.001, "raisons": ""}])
-    assert exporter.medicaments(d, {"1": "Rupture"})[0]["s"] == "Rupture"
+    assert exporter.medicaments(d, {"1": "Rupture"}, {})[0]["s"] == "Rupture"
     js = (PAGE / "app.js").read_text(encoding="utf-8")
     assert js.index("if (m.s) return ligne") < js.index("m.r / infos.moyenne")
 
@@ -66,3 +66,10 @@ def test_liste_officielle_avant_la_prevision():
 def test_statuts_par_codes_exacts():
     off = pd.DataFrame([["Arrêt de commercialisation", "1 2*"], ["Rupture de stock", "2"], ["Remise à disposition", "3"], ["Tension", ""]], columns=["statut", "cis"])
     assert exporter.declares(off) == {"1": "Arrêt", "2": "Rupture"}
+
+
+def test_usage_de_sa_propre_notice():
+    """Méthotrexate : une marque soigne des cancers, une autre la polyarthrite. Ne jamais recopier l'une sur l'autre."""
+    base = {"substance": "METHOTREXATE", "cle": "methotrexate", "atc": "L01BA01", "risque": 0.01, "raisons": ""}
+    d = pd.DataFrame([{"cis": "1", "nom": "A", **base}, {"cis": "2", "nom": "B", **base}])
+    assert [x["u"] for x in exporter.medicaments(d, {}, {"1": "Cancers"})] == ["Cancers", ""]

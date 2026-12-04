@@ -11,9 +11,11 @@ import pandas as pd
 
 import ansm
 import detecteur
+import notices
 import pharmacies
+import usages
+from modele6 import charger_produits, retenue
 from chemins import PAGE, PUBLIC
-from usages import usage
 
 
 def ecrire(nom, lignes):
@@ -35,16 +37,22 @@ def declares(off):
     return e
 
 
-def medicaments(d, etats):
-    """Un enregistrement par médicament ; l'usage est le même pour toute une molécule."""
-    fort, u, out = set(d[d["risque"] >= ansm.SEUIL]["cle"]), {}, []
-    for r in d.sort_values("risque", ascending=False).itertuples():
-        if r.cle not in u:   # notice pour les molécules à risque, famille officielle pour les autres
-            u[r.cle] = usage(r.cis if r.cle in fort else "", r.atc)
-    for r in d.itertuples():
-        out.append({"i": r.cis, "n": r.nom, "m": r.substance.lower().replace("|", " + "), "c": r.cle, "f": r.atc[:4], "s": etats.get(r.cis, ""),
-                    "r": None if pd.isna(r.risque) else round(r.risque, 4), "p": r.raisons, "u": u[r.cle]})
-    return out
+def usages_propres():
+    """{médicament: phrase de SA notice}. Jamais celle d'une autre marque : le même principe actif peut soigner autre chose."""
+    vieux = json.loads(usages.CACHE.read_text(encoding="utf-8")) if usages.CACHE.exists() else {}
+    return vieux | {c: x["usage"] for c, x in notices.lues().items() if x["usage"]}
+
+
+def medicaments(d, etats, u):
+    """Un enregistrement par médicament."""
+    return [{"i": r.cis, "n": r.nom, "m": r.substance.lower().replace("|", " + "), "c": r.cle, "f": r.atc[:4], "s": etats.get(r.cis, ""),
+             "r": None if pd.isna(r.risque) else round(r.risque, 4), "p": r.raisons, "u": u.get(r.cis, "")} for r in d.itertuples()]
+
+
+def officielle(off, u):
+    """Liste de l'ANSM. Usage : notice d'un des médicaments cités, sinon domaine donné par l'ANSM."""
+    return [{"s": r.statut.split()[0], "d": r.date, "n": r.nom, "c": retenue(r.cle), "l": r.lien,
+             "u": next((u[c] for x in r.cis.split() if u.get(c := x.rstrip("*"))), "") or r.domaine.lower()} for r in off.itertuples()]
 
 
 def flux(liste, n=60):
@@ -64,14 +72,16 @@ def flux(liste, n=60):
 
 def main():
     shutil.copytree(PAGE, PUBLIC, dirs_exist_ok=True)
+    p = charger_produits()[0].set_index("cis")
     d, off = ansm.lire_risques(), ansm.situation_officielle()[0]
-    avec = dict(zip(off["nom"], ansm.avec_usage(d, off, off["nom"]), strict=True))
-    liste = [{"s": r.statut.split()[0], "d": r.date, "n": r.nom, "c": r.cle, "u": avec[r.nom].partition("\n   Usage : ")[2], "l": r.lien}
-             for r in off.itertuples()]
+    for c in ("cle", "atc"):   # les prévisions peuvent dater d'un mois : molécules et familles selon les règles du jour
+        d[c] = d["cis"].map(p[c]).fillna(d[c])
+    u = usages_propres()
+    liste = officielle(off, u)
     ecrire("liste.json", liste)
-    ecrire("medicaments.json", medicaments(d, declares(off)))
+    ecrire("medicaments.json", medicaments(d, declares(off), u))
     possibles = detecteur.detecter(d, off, detecteur.lire_chutes(), detecteur.voisins_par_atc())
-    ecrire("possibles.json", [{"n": x["nom"], "t": x["tous"], "u": usage(x["cis"], x["atc"]), "r": detecteur.raisons(x), "v": "avant" in x}
+    ecrire("possibles.json", [{"n": x["nom"], "t": x["tous"], "u": u.get(x["cis"], ""), "r": detecteur.raisons(x), "v": "avant" in x}
                               for x in possibles])
     ecrire("infos.json", [{"periode": d["periode"].iat[0], "moyenne": round(float(d["risque"].mean()), 4), "seuil": ansm.SEUIL,
                            "lu": ansm.lue_le().isoformat(),

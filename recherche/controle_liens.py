@@ -1,45 +1,41 @@
-"""Nos liens « ligne de l'ANSM -> médicament » sont-ils justes ? Corrigé : CIS_CIP_Dispo_Spec.txt (codes CIS officiels)."""
+"""Nos liens « ligne de l'ANSM -> médicament » sont-ils justes ? Corrigé : fichier officiel CIS_CIP_Dispo_Spec (codes exacts).
+
+PYTHONPATH=src:recherche python recherche/controle_liens.py [0|1]   une moitié des lignes pour mettre au point, l'autre pour juger
+"""
 import sys
-from pathlib import Path
+import zlib
 
 import pandas as pd
 
 import ansm
+import liens
 import modele6 as m6
-import modele7 as m7
-
-RACINE = Path(__file__).resolve().parents[1]
 
 
 def officiel():
-    b = (RACINE / "data/controle/dispo.txt").read_bytes()
-    r = [l.split("\t") for l in b.decode("latin-1").splitlines() if l.strip()]
+    r = [l.split("\t") for l in ansm.CODES.read_bytes().decode("latin-1").splitlines() if l.strip()]
     d = pd.DataFrame([x[:8] for x in r], columns=["cis", "cip", "code", "statut", "debut", "maj", "remise", "lien"])
-    d["page"] = d["lien"].str.rsplit("/", n=1).str[-1]
+    d["page"] = d["lien"].str.strip().str.rsplit("/", n=1).str[-1]
     return d
 
 
 def main():
-    off = ansm.situation_officielle(age_max=10**9)[0]
-    d, p = officiel(), m6.charger_produits()[0]
-    off["page"] = off["lien"].str.rsplit("/", n=1).str[-1]
-    vrai = d.groupby("page")["cis"].agg(set)
-    connus = set(p["cis"])
-    print("statuts du fichier officiel :", d["statut"].value_counts().to_dict())
-    print("lignes ANSM :", len(off), "; trouvées dans le fichier officiel :", off["page"].isin(vrai.index).sum())
-    r = m7.relier(p, [(i, off.iloc[[i]]) for i in range(len(off))], ".")
-    tp = fp = fn = 0
+    off, p = ansm.situation_officielle(age_max=10**9)[0], m6.charger_produits()[0]
+    connus, c = set(p["cis"]), liens.Catalogue(p)
+    moitie = sys.argv[1] if len(sys.argv) > 1 else ""
+    tp = fp = fn = n = 0
     cas = []
-    for i, v in r:
-        if off["page"].iat[i] not in vrai.index:
+    for r in off[off["cis"] != ""].itertuples():
+        if moitie and str(zlib.crc32(r.nom.encode()) % 2) != moitie:
             continue
-        a, b = set(p["cis"][v]), vrai[off["page"].iat[i]] & connus
+        n += 1
+        a, b = {p["cis"].iat[i] for i in c.relier(r.nom, r.cle)}, {x.rstrip("*") for x in r.cis.split()} & connus
         tp, fp, fn = tp + len(a & b), fp + len(a - b), fn + len(b - a)
         if a != b:
-            cas.append((len(a - b) + len(b - a), off["statut"].iat[i][:8], off["nom"].iat[i][:60], len(a), len(b), len(a & b)))
-    print(f"justesse {tp / (tp + fp):.1%} (faux liens : {fp}) ; couverture {tp / (tp + fn):.1%} (oubliés : {fn}) ; lignes parfaites {1 - len(cas) / len(r):.0%}")
-    for c in sorted(cas, reverse=True)[:int(sys.argv[1]) if len(sys.argv) > 1 else 25]:
-        print(c)
+            cas.append((len(a - b) + len(b - a), r.statut[:8], r.nom[:75], f"trouvés {len(a)}", f"officiels {len(b)}", f"communs {len(a & b)}"))
+    print(f"lignes {n} ; justesse {tp / (tp + fp):.1%} (faux liens : {fp}) ; couverture {tp / (tp + fn):.1%} (oubliés : {fn}) ; lignes parfaites {1 - len(cas) / n:.0%}")
+    for x in sorted(cas, reverse=True)[:28]:
+        print(x)
 
 
 if __name__ == "__main__":

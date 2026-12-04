@@ -47,24 +47,43 @@ def effondrements(ventes, groupe):
     return t[(normal >= 3 * BOITES) & (r < CHUTE)]
 
 
+def explication(boites, cip, fin):
+    """Pourquoi les ventes d'un groupe ont chuté, si ce n'est pas une pénurie. Chaîne vide si rien ne l'explique.
+
+    boites : ventes de l'année d'avant par boîte (code CIP13) ; cip : lignes de CIS_CIP_bdpm du groupe ; fin : dernier mois connu.
+    """
+    actif = cip["etat"].eq("Déclaration de commercialisation")
+    rembourse = cip["taux"].fillna("").str.contains(r"\d")
+    recent = (fin - pd.to_datetime(cip["date"], format="%d/%m/%Y", errors="coerce")).dt.days.between(-180, 550)
+    if not (actif & rembourse).any():
+        return "plus remboursé"
+    if (actif & ~rembourse & recent).any():
+        return "nouvelle boîte non remboursée"   # les boîtes sortent du comptage, sans manquer pour autant
+    if boites.reindex(cip.loc[~actif, "cip13"]).sum() > 0.5 * boites.sum():
+        return "boîte remplacée ou arrêtée"
+    return ""
+
+
 def chutes():
     """Écrit les groupes (molécule + forme) dont les ventes se sont effondrées sur les 3 derniers mois connus."""
     p, tous, _, v = m6.charger_produits()
     compo = m1.lire_bdpm("CIS_COMPO_bdpm.txt", ["cis", "element", "code", "substance", "dosage", "ref", "nature", "lien"])
     sa = compo[compo["nature"] == "SA"].groupby("cis")["substance"].agg(lambda x: "|".join(sorted(set(x))))
-    cle = tous["cis"].map(sa).fillna("").map(m6.cle_mol).fillna("?" + tous["cis"])
+    cle = tous["cis"].map(sa).fillna("").map(m6.cle_mol).map(m6.retenue).fillna("?" + tous["cis"])
     g = dict(zip(tous["cis"], cle + "/" + [forme(a, b) for a, b in zip(tous["forme"], tous["voie"])]))
     cip = m1.lire_bdpm("CIS_CIP_bdpm.txt", ["cis", "cip7", "lib", "st", "etat", "date", "cip13", "agr", "taux"] + list("abcd"))
-    rembourse = set(cip[cip["taux"].fillna("").str.contains(r"\d")]["cis"])
+    cip["g"] = cip["cis"].map(g)
 
     mois = pd.period_range(v["mois"].min(), v["mois"].max(), freq="M").astype(str)
     w = v.groupby(["cis", "mois"])["boites"].sum().unstack().reindex(columns=mois).fillna(0).clip(lower=0)
-    bas = effondrements(w, g)
+    bas, fin = effondrements(w, g), pd.Period(mois[-1], "M").end_time
     p["g"], av = p["cis"].map(g), w.iloc[:, -15:-3].sum(axis=1)
+    par_boite = v[v["mois"].isin(mois[-15:-3])].groupby("cip13")["boites"].sum()
     out = []
     for k, l in p[p["g"].isin(bas.index)].groupby("g"):
-        if not set(l["cis"]) & rembourse or l["atc"].str.startswith(EPIDEMIES).any():
-            continue   # plus remboursé : les boîtes sortent du comptage, sans manquer pour autant
+        c = cip[cip["g"] == k]
+        if l["atc"].str.startswith(EPIDEMIES).any() or explication(par_boite.reindex(c["cip13"]).dropna(), c, fin):
+            continue
         tete = l.loc[l["cis"].map(av).fillna(0).idxmax()]
         out.append({"cis": tete["cis"], "nom": tete["nom"], "cle": tete["cle"], "atc": tete["atc"], "tous": list(l["cis"]),
                     "avant": int(bas.loc[k, "avant"]), "apres": int(bas.loc[k, "apres"])})
@@ -83,7 +102,7 @@ def lire_chutes():
 
 def detecter(d, off, c, v):
     """d : lire_risques(), off : liste de l'ANSM, c : lire_chutes(), v : voisins_par_atc(). Indices les plus forts d'abord."""
-    declare = set(off["cle"]) | set(d[d["risque"].isna()]["cle"])
+    declare = set(off["cle"].map(m6.retenue)) | set(d[d["risque"].isna()]["cle"])
     out = {}
     for x in c["liste"]:
         if x["cle"] not in declare:
