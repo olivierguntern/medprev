@@ -1,0 +1,216 @@
+const $ = id => document.getElementById(id);
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e };
+const norme = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9%]+/g, " ").trim();
+const pct = r => (r * 100).toLocaleString("fr-FR", { maximumFractionDigits: r < .1 ? 1 : 0 }) + " %";
+const ETATS = { Rupture: ["Rupture", "rouge"], Tension: ["Tension", "ambre"], "Arrêt": ["Arrêt", "gris"], Remise: ["De retour", "vert"] };
+let possibles = [], meds = [], liste = [], infos = {}, filtre = "", nRisque = 0;
+
+function ligne(etat, couleur, nom, details, lien) {
+  const li = el("li"), corps = el("div", "corps"), n = el("div", "nom");
+  if (lien && lien.startsWith("/disponibilites")) {
+    const a = el("a", "", nom); a.href = "https://ansm.sante.fr" + lien; n.append(a);
+  } else n.textContent = nom;
+  corps.append(n, ...details.filter(Boolean).map(d => el("div", "doux", d)));
+  li.append(el("span", "etat " + couleur, etat), corps);
+  return li;
+}
+const ligneListe = x => ligne(...(ETATS[x.s] || [x.s, "gris"]), x.n, [x.u && "Usage : " + x.u, "Mis à jour le " + x.d], x.l);
+function ligneMed(m) {
+  const u = m.u && "Usage : " + m.u;
+  if (m.r === null) return ligne("Déjà touché", "rouge", m.n, [u]);
+  const s = possibles.find(x => x.t.includes(m.i));
+  const x = m.r / infos.moyenne, [mot, c] = x >= 3 ? ["élevé", "ambre"] : x >= 1.2 ? ["moyen", "gris"] : ["faible", "vert"];
+  return ligne(pct(m.r) + " " + mot, c, m.n, [u, x >= 1.2 && m.p && "Pourquoi : " + m.p, ...(s ? ["Pénurie possible, non déclarée", ...s.r] : [])]);
+}
+const lignePossible = x => ligne(x.v ? "Ventes en chute" : "Voisins", x.v ? "rouge" : "ambre", x.n, [x.u && "Usage : " + x.u, ...x.r]);
+function remplir(ul, bouton, lignes, faire, n) {
+  ul.replaceChildren(...lignes.slice(0, n).map(faire));
+  bouton.hidden = lignes.length <= n;
+  bouton.textContent = "Afficher les " + (lignes.length - n) + " autres";
+  bouton.onclick = () => remplir(ul, bouton, lignes, faire, lignes.length);
+}
+
+/* Les listes de médicaments sont des données de santé : elles restent dans le navigateur du visiteur. */
+const CLE = "ruptures-listes";
+let patients = [];
+function lireListes() {
+  try {
+    const l = JSON.parse(localStorage.getItem(CLE) || "[]");
+    return Array.isArray(l) ? l.filter(p => p && typeof p.nom === "string" && Array.isArray(p.meds)) : [];
+  } catch { return [] }
+}
+function demander(q) {
+  patients = modifier(patients, q);
+  try { localStorage.setItem(CLE, JSON.stringify(patients)); $("pa-erreur").textContent = "" }
+  catch { $("pa-erreur").textContent = "Ce navigateur refuse d'enregistrer la liste. Elle disparaîtra à la fermeture de la page." }
+  afficherPatients();
+}
+function modifier(listes, q) {
+  if (q.action === "ajouter_patient") return [...listes, { id: String(Date.now()), nom: q.nom.slice(0, 60), meds: [] }];
+  if (q.action === "supprimer_patient") return listes.filter(p => p.id !== q.id);
+  return listes.map(p => p.id !== q.id ? p : { ...p, meds: q.action === "retirer_med" ? p.meds.filter(m => m.cis !== q.cis)
+    : p.meds.some(m => m.cis === q.cis) ? p.meds : [...p.meds, { cis: q.cis, nom: q.nom }] });
+}
+function proposer(inp, choix, choisir) {   // médicaments proposés pendant la frappe
+  inp.oninput = () => {
+    const mots = norme(inp.value).split(" ").filter(Boolean);
+    let r = norme(inp.value).length < 3 ? [] : trouver(mots);
+    if (!r.length && norme(inp.value).length >= 5) { const c = mots.map(proche); if (c.every(Boolean)) r = trouver(c) }
+    choix.replaceChildren(...r.slice().sort((a, b) => a.n.localeCompare(b.n, "fr", { numeric: true })).slice(0, 12).map(m => {
+      const b = el("button", "", m.n); b.type = "button"; b.onclick = () => choisir(m); return b;
+    }));
+  };
+}
+function afficherPatients() {
+  $("pa-liste").replaceChildren(...patients.map(p => {
+    const carte = el("div", "patient"), tete = el("div", "tete"), ul = el("ul"), sup = el("button", "", "Supprimer");
+    sup.onclick = () => sup.dataset.sur ? demander({ action: "supprimer_patient", id: p.id })
+      : (sup.dataset.sur = 1, sup.textContent = "Confirmer la suppression");
+    tete.append(el("h3", "", p.nom), sup);
+    for (const x of p.meds) {
+      const m = meds.find(m => m.i === x.cis), li = m ? ligneMed(m) : ligne("Inconnu", "gris", x.nom, ["Ce médicament n'est plus dans le catalogue."]);
+      const corps = li.querySelector(".corps"), b = el("button", "", "Retirer");
+      if (m) liste.filter(l => l.c === m.c).forEach(l => corps.append(el("div", "doux", "Liste de l'ANSM, " + (ETATS[l.s] || [l.s])[0].toLowerCase() + " : " + l.n)));
+      b.onclick = () => demander({ action: "retirer_med", id: p.id, cis: x.cis });
+      corps.append(b); ul.append(li);
+    }
+    const aj = el("div", "ajout"), lab = el("label", "", "Ajouter un médicament"), inp = el("input"), choix = el("div", "choix");
+    inp.id = lab.htmlFor = "med-" + p.id; inp.autocomplete = "off"; inp.placeholder = "Thyrozol 10";
+    proposer(inp, choix, m => demander({ action: "ajouter_med", id: p.id, cis: m.i, nom: m.n }));
+    aj.append(lab, inp, choix);
+    carte.append(tete, ...(p.meds.length ? [ul] : []), aj);
+    return carte;
+  }));
+}
+let pharmacies = null;
+const ville = s => norme(s).replace(/\bsaint(e?)\b/g, "st$1");
+function lignePharmacie(p) {
+  const tel = p.t.length === 10 ? p.t.replace(/(..)(?=.)/g, "$1 ") : p.t;
+  const li = ligne(p.km === undefined ? "Sur place" : "à " + p.km + " km", p.km === undefined ? "vert" : "gris", p.n, [p.a + ", " + p.v, p.h && "Horaires : " + p.h]);
+  const corps = li.querySelector(".corps"), liens = el("div", "filtres");
+  if (tel) { const a = el("a", "", tel); a.href = "tel:" + p.t; liens.append(a) }
+  if (/^https?:\/\//.test(p.w)) { const a = el("a", "", "Site web"); a.href = p.w; a.target = "_blank"; a.rel = "noopener noreferrer"; liens.append(a) }
+  corps.append(liens);
+  return li;
+}
+async function chercherPharmacies() {
+  const mots = ville($("ph-q").value).split(" ").filter(Boolean), court = mots.join("").length < 3;
+  if (!court && !pharmacies) {
+    $("ph-note").textContent = "Chargement de la liste…";
+    try {
+      pharmacies = await (await fetch("pharmacies.json")).json();
+      for (const p of pharmacies) p.nv = " " + ville(p.v);
+    } catch { pharmacies = null; $("ph-note").textContent = "La liste n'a pas pu être chargée. Rechargez la page."; return }
+    return chercherPharmacies();
+  }
+  let r = court ? [] : pharmacies.filter(p => mots.every(m => p.nv.includes(" " + m)));
+  // « Nantes » avant « Nantes-en-Ratier »
+  const exact = r.filter(p => p.nv.replace(/^ \d+/, "").trim() === mots.join(" "));
+  if (exact.length) r = exact;
+  const g = r.filter(p => p.x), trouvees = r.length;
+  if (g.length && r.length < 15) {
+    const cx = g.reduce((s, p) => s + p.x, 0) / g.length, cy = g.reduce((s, p) => s + p.y, 0) / g.length, dep = r[0].v.slice(0, 2);
+    const outre = v => v.startsWith("97") || v.startsWith("98"), ici = new Set(r);
+    r = r.concat(pharmacies.filter(p => p.x && !ici.has(p) && (outre(dep) ? p.v.slice(0, 3) === r[0].v.slice(0, 3) : !outre(p.v)))
+      .map(p => ({ ...p, km: Math.round(Math.hypot(p.x - cx, p.y - cy)) })).filter(p => p.km <= 30).sort((a, b) => a.km - b.km).slice(0, 15 - r.length));
+  }
+  $("ph-note").textContent = court ? "" : trouvees ? trouvees + (trouvees > 1 ? " pharmacies trouvées" : " pharmacie trouvée") + (r.length > trouvees ? ", puis les plus proches." : ".")
+    : "Aucune pharmacie trouvée. Essayez le code postal, ou la ville voisine.";
+  $("ph-liste").hidden = !r.length;
+  remplir($("ph-liste"), $("ph-plus"), r, lignePharmacie, 15);
+}
+$("ph-q").addEventListener("input", chercherPharmacies);
+$("pa-form").addEventListener("submit", e => {
+  e.preventDefault();
+  const nom = $("pa-nom").value.trim();
+  if (nom) { $("pa-nom").value = ""; demander({ action: "ajouter_patient", nom }) }
+});
+
+function trouver(mots) {
+  for (const [champ, fin] of [["nn", " "], ["nt", " "], ["nt", ""]]) {
+    const r = meds.filter(m => mots.every(w => (" " + m[champ] + " ").includes(" " + w + fin)));
+    if (r.length) return r;
+  }
+  return [];
+}
+const paires = w => new Set([...w].slice(1).map((c, i) => w[i] + c));
+function proche(mot) {
+  if (mot.length < 5) return mot;
+  const a = paires(mot); let best = "", score = .5;
+  for (const v of vocabulaire) {
+    const b = paires(v); let k = 0; for (const p of a) if (b.has(p)) k++;
+    const s = 2 * k / (a.size + b.size);
+    if (s > score) { score = s; best = v }
+  }
+  return best;
+}
+let vocabulaire = [];
+function chercher() {
+  chercherMeds();
+}
+function chercherMeds() {
+  const q = $("q").value.trim(), mots = norme(q).split(" ").filter(Boolean), actif = norme(q).length >= 3;
+  voir();
+  if (!actif || !meds.length) return;
+  let r = trouver(mots), corrige = "";
+  if (!r.length) {
+    const c = mots.map(proche);
+    if (c.every(Boolean)) { r = trouver(c); corrige = c.join(" ") }
+  }
+  r = r.slice().sort((a, b) => (b.r ?? 9) - (a.r ?? 9));
+  $("r-titre").textContent = r.length ? "Risque de manquer, " + infos.periode : "Aucun médicament trouvé pour « " + q + " »";
+  $("r-note").textContent = !r.length ? "Essayez le nom de la molécule, écrit sur la boîte sous le nom de la marque."
+    : (corrige ? "« " + q + " » n'existe pas, voici « " + corrige + " ». " : "")
+      + "Risque moyen : " + pct(infos.moyenne) + ". « Élevé » veut dire au moins 3 fois ce risque.";
+  remplir($("r-liste"), $("r-plus"), r, ligneMed, 15);
+  const cles = new Set(r.map(m => m.c)), fam = new Set(r.map(m => m.f).filter(f => f.length === 4));
+  const autour = r.length && cles.size <= 5 ? liste.filter(x => x.s !== "Remise" && (cles.has(x.c) || fam.has(famille.get(x.c)))) : [];
+  $("r-autour-titre").hidden = $("r-autour").hidden = !autour.length;
+  $("r-autour").replaceChildren(...autour.map(ligneListe));
+}
+let onglet = location.hash.slice(1);
+function voir() {   // une rubrique à la fois ; la recherche passe devant
+  const actif = norme($("q").value).length >= 3;
+  const o = [["manquent", "Manquent", liste.filter(x => x.s !== "Remise").length], ["possibles", "Non déclarés", possibles.length],
+    ["risque", "À risque", nRisque], ["pharmacies", "Pharmacies"], ["patients", "Mes listes"]];
+  const choisi = o.some(x => x[0] === onglet) ? onglet : "manquent";
+  $("resultats").hidden = !actif;
+  document.querySelectorAll("[data-o]").forEach(s => s.hidden = actif || s.dataset.o !== choisi);
+  const place = document.activeElement?.dataset.k;
+  $("onglets").replaceChildren(...o.map(([k, nom, n]) => {
+    const b = el("button", "", nom); b.type = "button"; b.dataset.k = k; b.setAttribute("aria-pressed", !actif && k === choisi);
+    if (n) b.append(el("span", "", n));
+    b.onclick = () => { onglet = k; try { history.replaceState(null, "", "#" + k) } catch {} $("q").value = ""; voir() };
+    return b;
+  }));
+  if (place) $("onglets").querySelector(`[data-k="${place}"]`)?.focus();
+}
+const famille = new Map();
+function alertes() {
+  const compte = s => liste.filter(x => x.s === s).length;
+  $("filtres").replaceChildren(...[["", "Tout", liste.filter(x => x.s !== "Remise").length],
+    ...Object.entries(ETATS).map(([k, v]) => [k, v[0], compte(k)])].map(([k, nom, n]) => {
+      const b = el("button", "", nom + " (" + n + ")"); b.setAttribute("aria-pressed", k === filtre);
+      b.onclick = () => { filtre = k; alertes() }; return b;
+    }));
+  remplir($("a-liste"), $("a-plus"), liste.filter(x => filtre ? x.s === filtre : x.s !== "Remise"), ligneListe, 12);
+}
+
+Promise.all(["medicaments", "liste", "infos", "possibles"].map(f => fetch(f + ".json").then(r => { if (!r.ok) throw 0; return r.json() })))
+  .then(([m, l, i, po]) => {
+    meds = m; possibles = po; liste = l; infos = i[0];
+    for (const x of meds) { x.nn = norme(x.n); x.nt = norme(x.n + " " + x.m); if (x.f) famille.set(x.c, x.f) }
+    vocabulaire = [...new Set(meds.flatMap(x => x.nt.split(" ")).filter(w => w.length > 4 && !/\d/.test(w)))];
+    $("date").textContent = "Surveillance et prévision des pénuries en France. Dernière vérification le " + infos.releve + ". ";
+    const vus = new Set(), haut = meds.filter(x => x.r >= infos.seuil).sort((a, b) => b.r - a.r)
+      .filter(x => !vus.has(x.c) && vus.add(x.c));
+    $("p-note").textContent = "Prévision pour " + infos.periode + " : " + haut.length + " molécules à " + pct(infos.seuil)
+      + " de risque ou plus. La moyenne est de " + pct(infos.moyenne) + ".";
+    nRisque = haut.length;
+    remplir($("p-liste"), $("p-plus"), haut, ligneMed, 12);
+    remplir($("po-liste"), $("po-plus"), possibles, lignePossible, 12);
+    alertes(); chercher();
+    patients = lireListes(); afficherPatients();
+  })
+  .catch(() => { $("date").textContent = "Les données n'ont pas pu être chargées. Rechargez la page." });
+$("q").addEventListener("input", chercher);

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Ruptures de médicaments</title>
+<meta name="description" content="Médicaments qui manquent en France, pénuries possibles non déclarées et prévisions à 3 mois.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Nouvelles pénuries" href="flux.xml">
+</head>
+<body>
+<header class="bande">
+  <div class="dedans">
+    <div class="marque">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#ffffff" fill-opacity=".14"/><g transform="rotate(-45 32 32)"><rect x="10" y="21" width="44" height="22" rx="11" fill="#ffffff"/><path d="M32 21h11a11 11 0 0 1 0 22H32z" fill="#f2b84b"/></g></svg>
+      <div><h1>Ruptures de médicaments</h1><p id="date">Chargement des données…</p></div>
+    </div>
+    <div class="recherche">
+      <label for="q">Quel médicament cherchez-vous ?</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Thyrozol, propranolol, Concerta 18…">
+    </div>
+    <nav class="onglets" id="onglets" aria-label="Rubriques"></nav>
+  </div>
+</header>
+<main class="dedans">
+  <section id="resultats" aria-live="polite" hidden>
+    <h2 id="r-titre"></h2>
+    <p class="doux" id="r-note"></p>
+    <ul id="r-liste"></ul>
+    <button class="plus" id="r-plus" hidden></button>
+    <h2 id="r-autour-titre" hidden>Sur la liste de l'ANSM, même molécule ou même famille</h2>
+    <ul id="r-autour" hidden></ul>
+  </section>
+  <section data-o="manquent">
+    <h2>Médicaments qui manquent</h2>
+    <p class="doux">Ruptures, tensions et arrêts déjà déclarés. Source : ANSM, l'agence du médicament.</p>
+    <div class="filtres" id="filtres"></div>
+    <ul id="a-liste"></ul>
+    <button class="plus" id="a-plus" hidden></button>
+  </section>
+  <section data-o="possibles" hidden>
+    <h2>Pénuries possibles, non déclarées</h2>
+    <p class="doux">L'ANSM n'en dit rien, mais les ventes ont chuté en France ou le médicament manque dans des pays voisins. Ce sont des indices, à vérifier auprès de votre pharmacie.</p>
+    <ul id="po-liste"></ul>
+    <button class="plus" id="po-plus" hidden></button>
+  </section>
+  <section data-o="risque" hidden>
+    <h2>Médicaments qui pourraient manquer</h2>
+    <p class="doux" id="p-note"></p>
+    <ul id="p-liste"></ul>
+    <button class="plus" id="p-plus" hidden></button>
+  </section>
+  <section data-o="pharmacies" id="pharmacies" hidden>
+    <h2>Trouver une pharmacie</h2>
+    <p class="doux">Appelez avant de vous déplacer : cette liste ne dit pas si le médicament est en stock.</p>
+    <div class="carte">
+      <div class="ajout">
+        <label for="ph-q">Ville ou code postal</label>
+        <input id="ph-q" type="search" autocomplete="off" placeholder="Nantes, 44000…">
+        <p class="doux" id="ph-note" aria-live="polite"></p>
+      </div>
+    </div>
+    <ul id="ph-liste" hidden></ul>
+    <button class="plus" id="ph-plus" hidden></button>
+  </section>
+  <section data-o="patients" id="patients" hidden>
+    <h2>Mes listes</h2>
+    <p class="doux">Ajoutez une personne puis ses médicaments : la page montre lesquels manquent ou risquent de manquer. Ces listes restent dans ce navigateur. Le site ne les reçoit jamais.</p>
+    <div id="pa-liste"></div>
+    <form id="pa-form" class="ajout carte">
+      <label for="pa-nom">Nouvelle liste</label>
+      <input id="pa-nom" maxlength="60" autocomplete="off" placeholder="Prénom ou initiales">
+      <button class="principal">Ajouter la liste</button>
+    </form>
+    <p class="doux" id="pa-erreur" role="alert"></p>
+  </section>
+</main>
+<footer class="doux"><div class="dedans">
+  <p>N'arrêtez pas et ne changez pas un traitement sans en parler à votre pharmacien ou à votre médecin.</p>
+  <p>Les prévisions repèrent à l'avance 5 à 15 % des ruptures selon l'année. Un risque faible ne garantit pas que le médicament sera disponible.</p>
+  <p><a href="methode.html">Méthode et fiabilité</a> · <a href="flux.xml">Suivre les nouvelles pénuries (RSS)</a> · <a href="mentions-legales.html">Mentions légales</a></p>
+  <p>Sources : ANSM, base publique des médicaments, Medic'AM, agences du médicament espagnole (AEMPS) et italienne (AIFA), FINESS, © les contributeurs d'OpenStreetMap. Calcul statistique, sans LLM.</p>
+</div></footer>
+<script src="app.js"></script>
+</body>
+</html>
