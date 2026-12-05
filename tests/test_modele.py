@@ -51,3 +51,13 @@ def test_cible():
     N[0, 5] = 1
     y = [int(m7.cible_page(N, np.array([0]), np.array([t]))[0]) for t in range(7)]
     assert y == [0, 0, 1, 1, 1, 0, 0]
+
+
+def test_calage_plafonne():
+    """Le vrai risque monte avec la note puis reste à 5 % : le calage retrouve ce plafond sans changer l'ordre."""
+    rng = np.random.default_rng(0)
+    s = rng.uniform(0.001, 0.5, 200_000)
+    y = rng.random(len(s)) < 0.05 * np.minimum(s / 0.1, 1)
+    r = m7.caler(s, y)(np.sort(s))
+    assert np.all(np.diff(r) >= 0)
+    assert 0.04 < r[-1] < 0.06

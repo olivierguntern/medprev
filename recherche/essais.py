@@ -143,7 +143,7 @@ def arrets(b):
             "arret_effectif_mol_12": E["arret"], "lancement_mol_12": E["lancement"]}
 
 
-SIMPLE = [v for v in m7.TOUT if not re.match("s_|mol_|sub|lab_|marche", v)]
+SIMPLE = m7.RETENUES   # le modèle publié sert de référence
 FORT = {"num_leaves": 8, "min_child_samples": 400, "n_estimators": 400}
 
 

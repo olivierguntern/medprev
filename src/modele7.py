@@ -13,6 +13,8 @@ import sys
 import numpy as np
 import lightgbm as lgb
 import pandas as pd
+from scipy.optimize import minimize
+from scipy.special import expit
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import roc_auc_score
 
@@ -135,15 +137,39 @@ FAM["autres produits du laboratoire en rupture"] = ["pg_lab"]
 TOUT = m6.VARIABLES + VAR_PAGE
 
 
+# variables tirées du catalogue d'aujourd'hui (marques, laboratoires, générique, MITM, date d'autorisation, équivalents) :
+# sur une année passée, elles connaissent déjà une partie de la suite, et leur apport fond quand l'année de test
+# se rapproche de nous ; sans elles, le classement reste aussi bon (essai du 5 décembre 2026)
+CATALOGUE = ["n_produits", "n_labos", "generique", "mitm", "homologue5", "amm"]
+
 # choix validés par recherche/essais.py (trois années de test) : les signalements annuels arrivent avec un an de retard
 # et n'apportent rien ; un modèle plus petit et plus régulier se trompe moins d'une année sur l'autre
-RETENUES = [v for v in TOUT if not re.match("s_|mol_|sub|lab_|marche", v)]
+RETENUES = [v for v in TOUT if not re.match("s_|mol_|sub|lab_|marche", v) and v not in CATALOGUE]
 REGLAGES = {"num_leaves": 8, "min_child_samples": 400, "n_estimators": 400}
 
 
 def apprendre(X, y):
     return lgb.LGBMClassifier(**({"learning_rate": 0.04, "subsample": 0.8, "subsample_freq": 1, "colsample_bytree": 0.7, "reg_lambda": 5,
                                   "verbose": -1, "random_state": 0, "n_jobs": 4} | REGLAGES)).fit(X, y)
+
+
+def caler(s, y):
+    """Pourcentages calés sur les années de test : risque = c × sigmoïde(a × logit(note) + b).
+
+    Une régression logistique, avec un plafond c en plus : dans les tests, même les médicaments les mieux notés
+    n'entraient sur la liste qu'environ une fois sur vingt, alors que la régression seule leur donnait jusqu'à 20 %.
+    """
+    x, y = m6.logit(s)[:, 0], np.asarray(y, float)
+
+    def perte(q):
+        r = np.clip(expit(q[2]) * expit(q[0] * x + q[1]), 1e-9, 1 - 1e-9)
+        return -np.mean(y * np.log(r) + (1 - y) * np.log(1 - r))
+
+    d = LogisticRegression(C=1e6).fit(x[:, None], y)   # point de départ : la régression sans plafond
+    q = minimize(perte, [d.coef_[0][0], d.intercept_[0], -1.0], method="Nelder-Mead",
+                 options={"maxiter": 4000, "xatol": 1e-6, "fatol": 1e-10}).x
+    print(f"Calage : les risques plafonnent à {expit(q[2]):.1%}")
+    return lambda s2: expit(q[2]) * expit(q[0] * m6.logit(s2)[:, 0] + q[1])
 
 
 def qualite(s, y, t, cle, k=200):
@@ -184,12 +210,12 @@ def main():
         print(notes[-1])
     if "--ecrire" not in sys.argv:
         return
-    cal = LogisticRegression(C=1e6).fit(m6.logit(np.concatenate(sc)), np.concatenate(yc))
+    cal = caler(np.concatenate(sc), np.concatenate(yc))
     i, t, X = tableau(p, x, xp, O, DEBUT, dernier - 3, L)
     mod = apprendre(X[RETENUES], cible_page(N, i, t))
     i, t, X = tableau(p, x, xp, O, dernier, dernier, L)
     out = p.loc[i, ["cis", "nom", "substance", "lab", "cle", "atc"]].reset_index(drop=True)
-    out["risque"] = cal.predict_proba(m6.logit(mod.predict_proba(X[RETENUES])[:, 1]))[:, 1]
+    out["risque"] = cal(mod.predict_proba(X[RETENUES])[:, 1])
     c = pd.DataFrame(mod.booster_.predict(X[RETENUES], pred_contrib=True)[:, :-1], columns=RETENUES)
     cf = pd.DataFrame({f: c[[v for v in l if v in RETENUES]].sum(axis=1) for f, l in FAM.items() if set(l) & set(RETENUES)})
     out["raisons"] = [" ; ".join(r[r > 0.15].nlargest(2).index) for _, r in cf.iterrows()]

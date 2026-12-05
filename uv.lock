@@ -86,6 +86,7 @@ dependencies = [
     { name = "openpyxl" },
     { name = "pandas" },
     { name = "scikit-learn" },
+    { name = "scipy" },
     { name = "xlrd" },
 ]
 
@@ -102,6 +103,7 @@ requires-dist = [
     { name = "openpyxl", specifier = ">=3.1" },
     { name = "pandas", specifier = ">=2.2" },
     { name = "scikit-learn", specifier = ">=1.5" },
+    { name = "scipy", specifier = ">=1.13" },
     { name = "xlrd", specifier = ">=2.0" },
 ]
 

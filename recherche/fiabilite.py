@@ -12,7 +12,7 @@ from sklearn.metrics import roc_auc_score
 import modele6 as m6
 import modele7 as m7
 
-PHOTO = ["n_produits", "n_labos", "generique", "mitm", "homologue5", "amm"]   # tirées du catalogue d'aujourd'hui
+PHOTO = m7.CATALOGUE   # tirées du catalogue d'aujourd'hui
 
 
 def mesures(s, y, t, poids, k=200):

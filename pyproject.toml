@@ -3,7 +3,7 @@ name = "medprev"
 version = "0.1.0"
 description = "Prévision et détection des pénuries de médicaments en France"
 requires-python = ">=3.12"
-dependencies = ["lightgbm>=4.5", "numpy>=2", "openpyxl>=3.1", "pandas>=2.2", "scikit-learn>=1.5", "xlrd>=2.0"]
+dependencies = ["lightgbm>=4.5", "numpy>=2", "openpyxl>=3.1", "pandas>=2.2", "scikit-learn>=1.5", "scipy>=1.13", "xlrd>=2.0"]
 
 [dependency-groups]
 dev = ["pytest>=8", "ruff>=0.9"]

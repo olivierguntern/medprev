@@ -8,22 +8,24 @@ Un médicament absent de la liste publique de l'ANSM (ruptures et tensions) y ap
 
 ## Fiabilité
 
-Trois années de test. Le modèle n'apprend que sur ce qui était connu avant, avec les vrais retards de publication. Modèle publié le 5 décembre 2026 (`resultats/qualite.json`, recalculé chaque mois et affiché sur le site) :
+Trois années de test. Le modèle n'apprend que sur ce qui était connu avant, avec les vrais retards de publication. Modèle publié le 5 décembre 2026 au soir (`resultats/qualite.json`, recalculé chaque mois et affiché sur le site) :
 
 | Année testée | AUC | Justes parmi les 200 premiers | Au hasard | Ruptures vues à l'avance |
 |---|---|---|---|---|
-| 2023-09 à 2024-08 | 0,78 | 7,3 % | 0,9 % | 13 % |
-| 2024-09 à 2025-08 | 0,81 | 2,2 % | 0,8 % | 6 % |
-| 2025-09 à 2026-08 | 0,78 | 3,0 % | 0,7 % | 7 % |
+| 2023-09 à 2024-08 | 0,76 | 4,4 % | 0,9 % | 8 % |
+| 2024-09 à 2025-08 | 0,74 | 3,6 % | 0,8 % | 9 % |
+| 2025-09 à 2026-08 | 0,73 | 4,9 % | 0,7 % | 13 % |
 
 Changements du 5 décembre (`recherche/essais.py`, mêmes trois années pour chaque idée) :
 - les signalements annuels des laboratoires arrivent avec un an de retard et n'apportaient rien : retirés. Le modèle est aussi plus petit et plus régulier (8 feuilles par arbre). Parmi les 30 molécules les plus à risque, 15 % de justes au lieu de 11 % ;
-- les pourcentages de risque sont calés sur les trois années de test, et plus seulement sur la meilleure.
+- les pourcentages de risque sont calés sur les trois années de test, et plus seulement sur la meilleure ;
+- six variables venaient du catalogue de 2026 (nombre de marques, de laboratoires, générique, intérêt thérapeutique majeur, médicaments homologues, date d'autorisation) : retirées le soir. Sur une année passée, elles connaissent déjà une partie de la suite. Avec elles, la première année testée montait à 7,3 % de justes et la dernière tombait à 3,0 % : leur apport fondait à mesure que l'année testée se rapprochait de 2026. Sans elles, la moyenne des trois années ne bouge pas (4,3 % de justes contre 4,2 %), l'AUC baisse (0,74 contre 0,79) et la dernière année, la plus proche du présent, passe de 3,0 % à 4,9 %. Sur le site, 19 des 30 premières molécules restent les mêmes ;
+- les pourcentages plafonnent. La régression logistique qui les calait donnait jusqu'à 19 % aux médicaments les mieux notés, alors que dans les tests ils n'entraient sur la liste qu'une fois sur vingt. L'ancien modèle avait le même défaut : 21 % affichés en moyenne au-delà de 14 %, pour 4,5 % d'entrées. Le calage a maintenant un plafond, appris lui aussi sur les trois années (6,2 % en décembre). Mesuré sur une année mise de côté à tour de rôle, il colle aux entrées observées à tous les niveaux de risque, et fait un peu mieux que la régression seule et que la régression isotone. Le classement ne change pas. Sur le site, 10 molécules dépassent 5 % de risque, contre 13 avec l'ancien modèle.
 
 À retenir :
-- le modèle fait mieux que le hasard chaque année, 3 à 8 fois selon l'année ;
+- le modèle fait mieux que le hasard chaque année, 5 à 7 fois selon l'année ;
 - il rate la grande majorité des ruptures ;
-- six variables viennent du catalogue de 2026 (nombre de marques, de laboratoires, générique, intérêt thérapeutique majeur, médicaments homologues, date d'autorisation). Sans elles, l'AUC moyenne tombe de 0,79 à 0,74, mais la part de justes parmi les 200 premiers ne bouge pas (4,2 % contre 4,3 %), et elle monte la dernière année (4,5 % contre 2,8 %). L'AUC des essais sur le passé est donc sans doute un peu flatteuse, pas le classement. Garder une copie du catalogue chaque mois réglera la question ;
+- garder une copie du catalogue chaque mois permettra de réessayer honnêtement les six variables retirées ;
 - les médicaments retirés de la vente avant 2026 manquent dans l'apprentissage.
 
 ## Sources essayées
