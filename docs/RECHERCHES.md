@@ -53,6 +53,10 @@ Non testées : EudraGMDP, usines non conformes en Europe (le site ne répondait 
   Sur tout l'historique, le lien est faible : 18 % des chutes correspondent à une rupture ou une tension de l'ANSM, contre 13 % pour des molécules prises au hasard (`chutes_de_ventes.py`, avant de retirer les médicaments déremboursés et ceux des épidémies). Ce détecteur n'est donc pas encore validé.
 - Molécule absente chez les voisins, avec 5 médicaments ou moins en France : le 4 décembre 2026, 21 % étaient en rupture ou tension en France quand elle manquait dans 2 pays sur 4, contre 5 % quand elle ne manquait nulle part. C'est un indice du moment, pas une prévision. Mesuré avec 4 pays ; le site public n'en utilise que 2.
 
+## Autres marques de la même molécule
+
+Quand une marque entre sur la liste de l'ANSM, une autre marque de la même molécule y entre dans les 3 mois une fois sur 24 (4,2 %), contre une fois sur 130 en temps normal (0,77 %) : 5 fois plus. Pour les molécules de 2 à 5 médicaments : 5,5 % contre 0,83 %, 7 fois plus. Copies de la liste de mai 2021 à novembre 2026, `recherche/meme_molecule.py`. C'est la raison de l'alerte « même molécule » du site.
+
 ## Journal des signaux (depuis le 6 décembre 2026)
 
 Chaque passage sur GitHub note dans `data/journal/AAAA-MM.csv` ce que chaque source signale, avec la date : nouvelles lignes de la liste de l'ANSM (avec ses dates de début et de publication), chutes de ventes, listes de l'Espagne et de l'Italie, molécules au-dessus du seuil de risque. Une ligne par changement (début, fin, changement de statut pour l'ANSM). L'historique git date chaque ligne : on peut prouver qu'un signal a été vu avant la publication de l'ANSM.
