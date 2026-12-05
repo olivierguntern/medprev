@@ -16,6 +16,8 @@ Trois années de test. Le modèle n'apprend que sur ce qui était connu avant, a
 | 2024-09 à 2025-08 | 0,74 | 3,6 % | 0,8 % | 9 % |
 | 2025-09 à 2026-08 | 0,73 | 4,9 % | 0,7 % | 13 % |
 
+Marges d'erreur à 95 % (`recherche/fiabilite.py`, `resultats/fiabilite.csv`), en tirant au sort les molécules : justes parmi les 200 premiers entre 2,4 et 6,2 % la première année, 1,6 et 5,2 % la deuxième, 2,9 et 6,5 % la troisième ; ruptures vues à l'avance entre 5 et 12 %, 5 et 14 %, 7 et 17 %. Même au bas de ces marges, le modèle fait 2 à 4 fois mieux que le hasard.
+
 Changements du 5 décembre (`recherche/essais.py`, mêmes trois années pour chaque idée) :
 - les signalements annuels des laboratoires arrivent avec un an de retard et n'apportaient rien : retirés. Le modèle est aussi plus petit et plus régulier (8 feuilles par arbre). Parmi les 30 molécules les plus à risque, 15 % de justes au lieu de 11 % ;
 - les pourcentages de risque sont calés sur les trois années de test, et plus seulement sur la meilleure ;
@@ -24,7 +26,7 @@ Changements du 5 décembre (`recherche/essais.py`, mêmes trois années pour cha
 - les pourcentages plafonnent. La régression logistique qui les calait donnait jusqu'à 19 % aux médicaments les mieux notés, alors que dans les tests ils n'entraient sur la liste qu'une fois sur vingt. L'ancien modèle avait le même défaut : 21 % affichés en moyenne au-delà de 14 %, pour 4,5 % d'entrées. Le calage a maintenant un plafond, appris lui aussi sur les trois années (6,2 % en décembre). Mesuré sur une année mise de côté à tour de rôle, il colle aux entrées observées à tous les niveaux de risque, et fait un peu mieux que la régression seule et que la régression isotone. Le classement ne change pas. Sur le site, 10 molécules dépassent 5 % de risque, contre 13 avec l'ancien modèle.
 
 À retenir :
-- le modèle fait mieux que le hasard chaque année, 5 à 7 fois selon l'année ;
+- le modèle fait mieux que le hasard chaque année, 5 à 7 fois selon l'année, et encore 2 à 4 fois au bas des marges d'erreur ;
 - il rate la grande majorité des ruptures ;
 - garder une copie du catalogue chaque mois permettra de réessayer honnêtement les six variables retirées ;
 - les médicaments retirés de la vente avant 2026 manquent dans l'apprentissage.
