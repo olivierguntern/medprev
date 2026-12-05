@@ -33,6 +33,7 @@ __pycache__/
 !/resultats/risques.csv
 !/resultats/chutes.json
 !/resultats/voisins.json
+!/resultats/presse.json
 !/resultats/previsions_le.txt
 !/resultats/qualite.json
 !/resultats/modele7.txt

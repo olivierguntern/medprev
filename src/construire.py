@@ -18,6 +18,7 @@ import fiches
 import journal
 import maj_donnees
 import pharmacies
+import presse
 import voisins
 from chemins import CODE, PAGE, PUBLIC
 
@@ -63,6 +64,11 @@ def main():
             print("Problème : liste des pharmacies,", e)
     exporter.main()
     if "--journal" in sys.argv:   # seulement le passage officiel (GitHub) : un seul journal, daté par git
+        try:
+            for p in presse.mettre_a_jour():
+                print("Problème : presse,", p)
+        except (OSError, ValueError) as e:
+            print("Problème : presse,", e)
         try:
             print("Journal :", journal.noter(), "lignes ajoutées")
         except (OSError, ValueError) as e:

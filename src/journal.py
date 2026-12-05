@@ -14,12 +14,15 @@ Sources :
   regle-voisins      molécule qui manque dans 2 pays voisins ou plus, avec peu de remplaçants en France (détecteur)
   voisins:<pays>     au moins une boîte de la molécule (code ATC) sur la liste de ce pays (valeur = nombre de boîtes)
   modele             risque de la molécule au-dessus du seuil affiché (valeur = risque le plus haut de ses médicaments)
+  presse:<site>      article qui cite le médicament près des mots rupture, pénurie, tension (valeur = titre ; debut = date de
+                     l'article). Un article ne « finit » pas : il est gardé 120 jours dans l'état, sans ligne « fin ».
 """
 import csv
 import json
-from datetime import datetime
+from datetime import datetime, timedelta
 
 import ansm
+import presse
 import voisins
 from chemins import PUBLIC, RACINE
 
@@ -27,6 +30,7 @@ DOSSIER = RACINE / "data" / "journal"
 ETAT = DOSSIER / "etat.json"
 COLONNES = ["vu_le", "source", "evenement", "id", "cle", "nom", "valeur", "debut", "publie", "lien"]
 PRUDENCE = 20   # une source qui passe de 20 signaux ou plus à zéro n'a sans doute pas été lue : on ne note rien pour elle
+ARTICLES = timedelta(days=120)
 
 
 def lire_json(f, defaut):
@@ -69,6 +73,10 @@ def signaux():
         for p, n in pays.items():
             if n:
                 out.setdefault("voisins:" + p, {})[atc] = {"cle": cle_atc.get(atc, ""), "nom": atc, "valeur": str(n)}
+    for lien, a in lire_json(presse.SORTIE, {}).items():
+        x = {"valeur": a["titre"], "debut": a["date"], "lien": lien}
+        for cle, nom in a["cles"] or [("", "")]:   # article sans médicament reconnu : gardé pour améliorer la recherche
+            out.setdefault("presse:" + a["site"], {})[lien + ("#" + cle if cle else "")] = {"cle": cle, "nom": nom, **x}
     return out
 
 
@@ -77,7 +85,11 @@ def comparer(avant, maintenant, vu_le, premier):
     lignes = []
     for source in sorted(set(avant) | set(maintenant)):
         a, m = avant.get(source, {}), maintenant.get(source, {})
-        if len(a) >= PRUDENCE and not m:
+        if source.startswith("presse:"):   # un article reste vrai : pas de « fin », on l'oublie au bout de 120 jours
+            limite = datetime.fromisoformat(vu_le) - ARTICLES
+            a = {i: x for i, x in a.items() if not x.get("debut") or datetime.fromisoformat(x["debut"]) >= limite}
+            maintenant[source] = m = {**a, **m}
+        elif len(a) >= PRUDENCE and not m:
             print(f"Journal : source « {source} » vide ce passage, rien n'est noté pour elle")
             maintenant[source] = a
             continue

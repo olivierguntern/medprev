@@ -1,7 +1,8 @@
 """Comparer les sources d'après le journal des signaux (data/journal) : laquelle annonce le plus tôt, et le plus juste ?
 
 Pour chaque nouvelle entrée de la liste de l'ANSM (rupture ou tension), on cherche, source par source, le premier signal
-noté pour la même molécule dans les 180 jours avant. Avance = jours entre ce signal et le passage où l'ANSM l'a publiée.
+noté pour la même molécule dans les 180 jours avant. Avance = jours entre ce signal et la date de publication donnée par
+l'ANSM (à défaut, le passage où on l'a vue). Pour la presse, le signal est daté du jour de l'article.
 Justesse : parmi les signaux d'une source qui ont plus de 90 jours, part suivie d'une entrée de l'ANSM dans les 90 jours.
 Les lignes « deja » (premier passage du journal) ne comptent pas : on ne sait pas depuis quand ces signaux existaient.
 
@@ -29,6 +30,11 @@ def main():
         return print("Journal vide : il se remplit à chaque passage sur GitHub.")
     debut, fin = j["vu_le"].min(), j["vu_le"].max()
     print(f"Journal du {debut:%d/%m/%Y} au {fin:%d/%m/%Y} : {len(j)} lignes")
+    # date de l'information : publication par l'ANSM pour elle, date de l'article pour la presse, sinon notre passage
+    publie = pd.to_datetime(j["publie"], format="%d/%m/%Y", errors="coerce").dt.tz_localize("Europe/Paris")
+    article = pd.to_datetime(j["debut"].where(j["source"].str.startswith("presse:")), errors="coerce", utc=True)
+    j["vu_le"] = publie.where(j["source"] == "ansm").fillna(article).fillna(j["vu_le"])
+    j["vu_le"] = pd.to_datetime(j["vu_le"], utc=True)
     neufs = j[(j["evenement"] == "debut") & (j["cle"] != "")]
     entrees = neufs[(neufs["source"] == "ansm") & neufs["valeur"].isin(["Rupture", "Tension"])]
     autres = neufs[neufs["source"] != "ansm"]
