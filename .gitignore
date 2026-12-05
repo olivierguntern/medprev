@@ -34,5 +34,7 @@ __pycache__/
 !/resultats/voisins.json
 !/resultats/previsions_le.txt
 !/resultats/qualite.json
+!/resultats/modele7.txt
+!/resultats/modele7.json
 !/resultats/fiabilite.csv
 !/resultats/sources_industrie.csv

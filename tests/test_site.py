@@ -2,9 +2,11 @@
 import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
+from types import SimpleNamespace
 
 import pandas as pd
 
+import ansm
 import construire
 import exporter
 
@@ -95,3 +97,25 @@ def test_effacement_complet():
     for x in ("removeItem(CLE)", "removeItem(CLE_ALERTES)", "unregister()", 'caches?.delete("medprev-suivi")'):
         assert x in corps, x
     assert len(re.findall(r'localStorage\.setItem\("([^"]+)"|localStorage\.setItem\((\w+)', js)) == 2
+
+
+def test_risques_recalcules_a_chaque_passage(tmp_path, monkeypatch):
+    """Le modèle réapprend une fois par mois ; entre deux, chaque passage recalcule les risques avec la liste du jour."""
+    appels = []
+    monkeypatch.setattr(construire.subprocess, "run", lambda a, check: appels.append(a[-1]) or SimpleNamespace(returncode=0))
+    monkeypatch.setattr(construire.maj_donnees, "mettre_a_jour", lambda: [])
+    monkeypatch.setattr(construire.detecteur, "chutes", lambda: None)
+    monkeypatch.setattr(construire, "FAITES", tmp_path / "previsions_le.txt")
+    monkeypatch.setattr(ansm, "RISQUES_DU_JOUR", tmp_path / "risques_du_jour.csv")
+    assert construire.previsions() == [] and construire.previsions() == []
+    assert appels == ["--ecrire", "--prevoir"]
+
+
+def test_risques_du_jour_d_abord(tmp_path, monkeypatch):
+    for nom, r in (("risques.csv", 0.01), ("risques_du_jour.csv", 0.02)):
+        pd.DataFrame([{"cis": "1", "nom": "A", "substance": "a", "risque": r}]).to_csv(tmp_path / nom, index=False)
+    monkeypatch.setattr(ansm, "RISQUES", tmp_path / "risques.csv")
+    monkeypatch.setattr(ansm, "RISQUES_DU_JOUR", tmp_path / "risques_du_jour.csv")
+    assert ansm.lire_risques()["risque"].iat[0] == 0.02
+    (tmp_path / "risques_du_jour.csv").unlink()
+    assert ansm.lire_risques()["risque"].iat[0] == 0.01

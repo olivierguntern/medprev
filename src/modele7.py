@@ -21,7 +21,7 @@ from sklearn.metrics import roc_auc_score
 import liens
 import modele1 as m1
 import modele6 as m6
-from ansm import HISTORIQUE, lire_copie
+from ansm import HISTORIQUE, RISQUES_DU_JOUR, lire_copie
 
 T, MOIS = m6.T, m6.MOIS
 MP = pd.period_range("2019-01", f"{pd.Timestamp.now().year + 1}-12", freq="M")   # mois de la page
@@ -146,6 +146,8 @@ CATALOGUE = ["n_produits", "n_labos", "generique", "mitm", "homologue5", "amm"]
 # et n'apportent rien ; un modèle plus petit et plus régulier se trompe moins d'une année sur l'autre
 RETENUES = [v for v in TOUT if not re.match("s_|mol_|sub|lab_|marche", v) and v not in CATALOGUE]
 REGLAGES = {"num_leaves": 8, "min_child_samples": 400, "n_estimators": 400}
+# appris une fois par mois (--ecrire), quand un mois de plus est complet ; servent à chaque passage (--prevoir)
+MODELE, REGLAGE = m1.SORTIE / "modele7.txt", m1.SORTIE / "modele7.json"
 
 
 def apprendre(X, y):
@@ -154,7 +156,7 @@ def apprendre(X, y):
 
 
 def caler(s, y):
-    """Pourcentages calés sur les années de test : risque = c × sigmoïde(a × logit(note) + b).
+    """Pourcentages calés sur les années de test : risque = c × sigmoïde(a × logit(note) + b). Renvoie (a, b, logit(c)).
 
     Une régression logistique, avec un plafond c en plus : dans les tests, même les médicaments les mieux notés
     n'entraient sur la liste qu'environ une fois sur vingt, alors que la régression seule leur donnait jusqu'à 20 %.
@@ -169,7 +171,11 @@ def caler(s, y):
     q = minimize(perte, [d.coef_[0][0], d.intercept_[0], -1.0], method="Nelder-Mead",
                  options={"maxiter": 4000, "xatol": 1e-6, "fatol": 1e-10}).x
     print(f"Calage : les risques plafonnent à {expit(q[2]):.1%}")
-    return lambda s2: expit(q[2]) * expit(q[0] * m6.logit(s2)[:, 0] + q[1])
+    return [float(v) for v in q]
+
+
+def calibrer(q, s):
+    return expit(q[2]) * expit(q[0] * m6.logit(s)[:, 0] + q[1])
 
 
 def qualite(s, y, t, cle, k=200):
@@ -184,17 +190,50 @@ def qualite(s, y, t, cle, k=200):
             "hasard": round(h / len(mois), 4)}
 
 
-def main():
+def situation():
+    """Tout ce que le modèle sait au mois « maintenant », celui de la dernière copie de la liste de l'ANSM."""
     p, tous, cip2cis, ventes = m6.charger_produits()
     M = m6.matrice_signalements(p, tous, cip2cis)
     O, N = matrices_page(p)
-    dernier = int(np.where(~np.isnan(O).all(0))[0].max())   # « maintenant »
+    dernier = int(np.where(~np.isnan(O).all(0))[0].max())
     L = max(11, dernier - (T - 1))
     S = max(5, dernier - (pd.Period(ventes["mois"].max(), "M") - MP[0]).n)
     print(f"Retards : signalements {L} mois, ventes {S} mois")
     x, xp = m6.construire(p, M, ventes, 12, L - S), variables_page(p, O, N)
     print("Mois courant :", MP[dernier], "; médicaments en rupture/tension :", int(np.nansum(O[:, dernier])))
+    return p, O, N, dernier, L, x, xp
 
+
+def ecrire_risques(sortie, arbres, q, p, O, dernier, L, x, xp):
+    """Risque de chaque médicament absent de la liste, avec ses deux raisons principales."""
+    i, t, X = tableau(p, x, xp, O, dernier, dernier, L)
+    out = p.loc[i, ["cis", "nom", "substance", "lab", "cle", "atc"]].reset_index(drop=True)
+    out["risque"] = calibrer(q, arbres.predict(X[RETENUES]))
+    c = pd.DataFrame(arbres.predict(X[RETENUES], pred_contrib=True)[:, :-1], columns=RETENUES)
+    cf = pd.DataFrame({f: c[[v for v in l if v in RETENUES]].sum(axis=1) for f, l in FAM.items() if set(l) & set(RETENUES)})
+    out["raisons"] = [" ; ".join(r[r > 0.15].nlargest(2).index) for _, r in cf.iterrows()]
+    # déjà en rupture : pas de prévision, on le dit
+    deja = p[O[:, dernier] == 1][["cis", "nom", "substance", "lab", "cle", "atc"]].assign(risque=np.nan, raisons="")
+    out = pd.concat([out.sort_values("risque", ascending=False), deja])
+    out["periode"] = f"{MP[dernier + 1].strftime('%m/%Y')} à {MP[dernier + 3].strftime('%m/%Y')}"
+    out.to_csv(sortie, index=False)
+    print(f"{len(out)} médicaments, dont {len(deja)} déjà en rupture ou tension")
+
+
+def prevoir():
+    """À chaque passage : les arbres appris dans le mois, appliqués à la liste du jour."""
+    reglage = json.loads(REGLAGE.read_text())
+    arbres = lgb.Booster(model_file=str(MODELE))
+    if arbres.feature_name() != RETENUES or reglage["variables"] != RETENUES:
+        sys.exit("Le modèle enregistré ne correspond plus au code : relancer avec --ecrire.")
+    p, O, _, dernier, L, x, xp = situation()
+    ecrire_risques(RISQUES_DU_JOUR, arbres, reglage["calage"], p, O, dernier, L, x, xp)
+
+
+def main():
+    if "--prevoir" in sys.argv:
+        return prevoir()
+    p, O, N, dernier, L, x, xp = situation()
     # trois années de test, chacune apprise sur ce qui était connu avant elle ; elles servent aussi à caler les pourcentages
     notes, sc, yc = [], [], []
     for recul in (24, 12, 0):
@@ -210,22 +249,13 @@ def main():
         print(notes[-1])
     if "--ecrire" not in sys.argv:
         return
-    cal = caler(np.concatenate(sc), np.concatenate(yc))
+    q = caler(np.concatenate(sc), np.concatenate(yc))
     i, t, X = tableau(p, x, xp, O, DEBUT, dernier - 3, L)
-    mod = apprendre(X[RETENUES], cible_page(N, i, t))
-    i, t, X = tableau(p, x, xp, O, dernier, dernier, L)
-    out = p.loc[i, ["cis", "nom", "substance", "lab", "cle", "atc"]].reset_index(drop=True)
-    out["risque"] = cal(mod.predict_proba(X[RETENUES])[:, 1])
-    c = pd.DataFrame(mod.booster_.predict(X[RETENUES], pred_contrib=True)[:, :-1], columns=RETENUES)
-    cf = pd.DataFrame({f: c[[v for v in l if v in RETENUES]].sum(axis=1) for f, l in FAM.items() if set(l) & set(RETENUES)})
-    out["raisons"] = [" ; ".join(r[r > 0.15].nlargest(2).index) for _, r in cf.iterrows()]
-    # déjà en rupture : pas de prévision, on le dit
-    deja = p[O[:, dernier] == 1][["cis", "nom", "substance", "lab", "cle", "atc"]].assign(risque=np.nan, raisons="")
-    out = pd.concat([out.sort_values("risque", ascending=False), deja])
-    out["periode"] = f"{MP[dernier + 1].strftime('%m/%Y')} à {MP[dernier + 3].strftime('%m/%Y')}"
-    out.to_csv(m1.SORTIE / "risques.csv", index=False)
+    arbres = apprendre(X[RETENUES], cible_page(N, i, t)).booster_
+    arbres.save_model(str(MODELE))
+    REGLAGE.write_text(json.dumps({"variables": RETENUES, "calage": q, "appris_le": f"{pd.Timestamp.now():%Y-%m-%d}"}, indent=1))
+    ecrire_risques(m1.SORTIE / "risques.csv", arbres, q, p, O, dernier, L, x, xp)
     (m1.SORTIE / "qualite.json").write_text(json.dumps(notes, ensure_ascii=False, indent=1))
-    print(f"{len(out)} médicaments, dont {len(deja)} déjà en rupture ou tension")
 
 
 if __name__ == "__main__":

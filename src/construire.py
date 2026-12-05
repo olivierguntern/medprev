@@ -3,7 +3,7 @@
   python src/construire.py              lit les listes du jour et refait public/
   python src/construire.py --en-ligne   pareil, mais refuse si les mentions légales ne sont pas remplies
 
-Une fois par mois, télécharge aussi les données de fond et refait les prévisions (environ 5 minutes).
+Recalcule les risques avec la liste du jour. Une fois par mois, télécharge aussi les données de fond et réapprend (environ 5 minutes).
 Code de sortie 1 si la liste de l'ANSM n'a pas pu être lue depuis 3 jours : le site ne serait plus fiable.
 """
 import subprocess
@@ -27,14 +27,19 @@ def mentions_manquantes():
 
 
 def previsions():
-    """Données de fond et prévisions, si elles ont plus d'un mois."""
-    if FAITES.exists() and (datetime.now(ansm.PARIS) - datetime.fromisoformat(FAITES.read_text().strip())).days < 30:
-        return []
-    pb = maj_donnees.mettre_a_jour()
-    if subprocess.run([sys.executable, str(CODE / "modele7.py"), "--ecrire"], check=False).returncode:
-        return [*pb, "les prévisions du mois n'ont pas pu être refaites"]
-    detecteur.chutes()
-    FAITES.write_text(datetime.now(ansm.PARIS).isoformat(timespec="seconds"))
+    """Une fois par mois : données de fond et nouvel apprentissage. À chaque passage : risques recalculés avec la liste du jour."""
+    ansm.RISQUES_DU_JOUR.unlink(missing_ok=True)
+    pb = []
+    if not FAITES.exists() or (datetime.now(ansm.PARIS) - datetime.fromisoformat(FAITES.read_text().strip())).days >= 30:
+        pb = maj_donnees.mettre_a_jour()
+        if subprocess.run([sys.executable, str(CODE / "modele7.py"), "--ecrire"], check=False).returncode:
+            pb.append("les prévisions du mois n'ont pas pu être refaites")
+        else:
+            detecteur.chutes()
+            FAITES.write_text(datetime.now(ansm.PARIS).isoformat(timespec="seconds"))
+            return pb   # les risques viennent d'être calculés avec la liste du jour
+    if subprocess.run([sys.executable, str(CODE / "modele7.py"), "--prevoir"], check=False).returncode:
+        pb.append("les risques n'ont pas pu être recalculés avec la liste du jour")
     return pb
 
 

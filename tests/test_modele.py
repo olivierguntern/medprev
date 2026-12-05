@@ -58,6 +58,6 @@ def test_calage_plafonne():
     rng = np.random.default_rng(0)
     s = rng.uniform(0.001, 0.5, 200_000)
     y = rng.random(len(s)) < 0.05 * np.minimum(s / 0.1, 1)
-    r = m7.caler(s, y)(np.sort(s))
+    r = m7.calibrer(m7.caler(s, y), np.sort(s))
     assert np.all(np.diff(r) >= 0)
     assert 0.04 < r[-1] < 0.06

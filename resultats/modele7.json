@@ -1,0 +1,27 @@
+{
+ "variables": [
+  "v_niveau",
+  "v_an",
+  "v_recent",
+  "v_part",
+  "injectable",
+  "atc1",
+  "mois_cible",
+  "pg_passe",
+  "pg_depuis",
+  "pg_nouv_3",
+  "pg_nouv_12",
+  "pg_mol",
+  "pg_mol_nouv_3",
+  "pg_fam",
+  "pg_fam_nouv_3",
+  "pg_lab",
+  "pg_total"
+ ],
+ "calage": [
+  1.13258704469013,
+  3.2439108462572914,
+  -2.7188506967833197
+ ],
+ "appris_le": "2026-12-05"
+}

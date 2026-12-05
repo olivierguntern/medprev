@@ -23,7 +23,7 @@ uv run --no-project --with playwright==1.50.0 python tests/navigateur.py     ess
 
 ## Mise en ligne
 
-`.github/workflows/site.yml` refait le site chaque matin et le publie sur GitHub Pages. Une fois par mois, il refait aussi les prévisions. Les données du jour sont enregistrées dans le dépôt : c'est l'historique qui servira aux prochains apprentissages.
+`.github/workflows/site.yml` refait le site trois fois par jour et le publie sur GitHub Pages. À chaque passage, il recalcule les risques avec la liste du jour (`modele7.py --prevoir`, arbres enregistrés dans `resultats/modele7.txt`). Une fois par mois, il réapprend (`--ecrire`). Les données du jour sont enregistrées dans le dépôt : c'est l'historique qui servira aux prochains apprentissages.
 
 GitHub Pages publie la branche `gh-pages`, remplacée à chaque passage.
 

@@ -301,7 +301,7 @@ Promise.all(["medicaments", "liste", "infos", "possibles"].map(f => fetch(f + ".
     $("perime").textContent = "Attention : les données n'ont pas été mises à jour depuis " + jours + " jours. Vérifiez sur le site de l'ANSM.";
     const vus = new Set(), haut = meds.filter(x => !x.s && x.r >= infos.seuil).sort((a, b) => b.r - a.r)
       .filter(x => !vus.has(x.c) && vus.add(x.c));
-    $("p-note").textContent = "Prévision pour " + infos.periode + " : " + haut.length + " molécules à " + pct(infos.seuil)
+    $("p-note").textContent = "Prévision pour " + infos.periode + (infos.calcul ? ", calculée le " + infos.calcul : "") + " : " + haut.length + " molécules à " + pct(infos.seuil)
       + " de risque ou plus. Ce calcul se trompe souvent" + (infos.q ? " : sur 200 médicaments jugés à risque, " + infos.q[0] + " à " + infos.q[1]
       + " sont entrés sur la liste de l'ANSM lors de nos tests, contre 1 à 2 au hasard" : "") + ". Ne faites pas de réserves, cela aggrave les pénuries.";
     nRisque = haut.length;

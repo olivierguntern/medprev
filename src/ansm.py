@@ -17,13 +17,14 @@ CODES = RACINE / "data" / "ansm" / "codes.txt"   # fichier officiel : page de l'
 LECTURE = RACINE / "data" / "ansm" / "lecture.txt"
 HISTORIQUE = RACINE / "data" / "ansm" / "historique"
 RISQUES = RACINE / "resultats" / "risques.csv"
+RISQUES_DU_JOUR = RISQUES.with_name("risques_du_jour.csv")   # recalculé à chaque passage avec la liste du jour (non suivi par git)
 PARIS = ZoneInfo("Europe/Paris")
 AGENT = "ruptures-medicaments/1.0"
 SEUIL = 0.05   # risque à partir duquel une molécule est affichée « à risque » (environ 10 fois la moyenne)
 
 
 def lire_risques():
-    d = pd.read_csv(RISQUES, dtype={"cis": str}, keep_default_na=False)
+    d = pd.read_csv(RISQUES_DU_JOUR if RISQUES_DU_JOUR.exists() else RISQUES, dtype={"cis": str}, keep_default_na=False)
     d["risque"] = pd.to_numeric(d["risque"])   # vide = déjà en rupture ou tension
     d["nom_n"] = d["nom"].map(norme)
     d["texte"] = (d["nom"] + " " + d["substance"]).map(norme)

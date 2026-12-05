@@ -77,6 +77,17 @@ def flux(liste, n=60):
             "<language>fr</language>\n" + "\n".join(items) + "\n</channel></rss>\n")
 
 
+def calcul_le():
+    """Date du calcul des risques affichés : ce passage, ou à défaut le dernier apprentissage du mois."""
+    if ansm.RISQUES_DU_JOUR.exists():
+        d = datetime.fromtimestamp(ansm.RISQUES_DU_JOUR.stat().st_mtime, ansm.PARIS)
+    elif (f := ansm.RISQUES.with_name("previsions_le.txt")).exists():
+        d = datetime.fromisoformat(f.read_text().strip())
+    else:
+        return None
+    return f"{d:%d/%m/%Y à %H h %M}"
+
+
 def main():
     shutil.copytree(PAGE, PUBLIC, dirs_exist_ok=True)
     p = charger_produits()[0].set_index("cis")
@@ -94,7 +105,7 @@ def main():
     ecrire("infos.json", [{"q": [min(round(200 * x["justes"]) for x in q), max(round(200 * x["justes"]) for x in q),
                                  min(round(100 * x["vues"]) for x in q), max(round(100 * x["vues"]) for x in q)] if q else None,
                            "periode": d["periode"].iat[0], "moyenne": round(float(d["risque"].mean()), 4), "seuil": ansm.SEUIL,
-                           "lu": ansm.lue_le().isoformat(),
+                           "lu": ansm.lue_le().isoformat(), "calcul": calcul_le(),
                            "releve": f"{ansm.lue_le():%d/%m/%Y à %H h %M}"}])
     if (ansm.RISQUES.parent / "qualite.json").exists():
         shutil.copy(ansm.RISQUES.parent / "qualite.json", PUBLIC / "qualite.json")
