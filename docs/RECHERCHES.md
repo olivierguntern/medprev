@@ -44,8 +44,17 @@ Changements du 5 décembre (`recherche/essais.py`, mêmes trois années pour cha
 | Laboratoire déjà en difficulté, autre marque de la molécule touchée | x1,7 | oui, dans le modèle |
 | Arrêts de vente des concurrents (annoncés sur la liste ou dans la base) | non mesuré seul | aucun |
 | Usines communes (notices officielles : 10 063 médicaments sur 12 352 ont une usine connue) | x1,6 quand l'usine fabrique un médicament déjà sur la liste | aucun |
+| Épidémies en France (Sentinelles), pour 696 médicaments respiratoires : antibiotiques, oseltamivir, paracétamol, ibuprofène, salbutamol, toux, corticoïdes | grippe en hausse de moitié en un mois : x3,9 (marge 2,0 à 6,9), 1 médicament sur 20 entre sur la liste dans les 3 mois, contre 1 sur 89 le reste du temps ; infections respiratoires en hausse : x3,2 | aucun net sur les 200 premiers |
+| Grippe en Chine (OMS FluNet) | aucun (x0,7 à x0,8) | aucun net |
+| Grippe aux États-Unis (OMS FluNet) | en hausse : x2,9, mais même saison qu'en France | aucun net |
+| Gastro en France (Sentinelles), médicaments digestifs | trop peu d'entrées pour conclure (17) | aucun net |
+| Commerce extérieur de l'Union (Comext), 15 principes actifs : importations en baisse de 30 %, exportations vers les États-Unis en hausse de 50 % | aucun (x0,6 et x0,8) | aucun net |
+| Même source : prix au kilo des importations en hausse de 30 % | x1,7 à x1,9, dans la marge | aucun net |
+| Même source : importations de Chine en hausse de 30 % (idée venue après avoir vu les chiffres) | x4,3 (marge 1,9 à 7,2) ; en baisse : x0,2 | à confirmer sur les mois à venir |
 
 Non testées : EudraGMDP, usines non conformes en Europe (le site ne répondait pas) ; stocks des grossistes et des pharmacies (DP-Ruptures, Vigirupture : réservés aux professionnels) ; consultations Wikipédia (accès limité). Les ruptures américaines n'ont pas d'historique. Les faillites de laboratoires sont trop rares pour un test.
+
+Méthode des sources en amont (`recherche/amont.py`, `epidemies.py`, `commerce.py`, 6 décembre 2026) : la liste de l'ANSM sert seulement de juge. Effet seul : à mois égal, les médicaments concernés entrent-ils plus souvent sur la liste dans les 3 mois quand le signal est allumé ? On compare au reste des médicaments le même mois, ce qui neutralise l'hiver et les grandes mises à jour de la liste. Marge à 95 % en tirant au sort les molécules ; seulement 5 hivers, donc prudence. Gain dans le modèle : les trois années de test, avec et sans la source. Lecture : les épidémies annoncent bien une hausse des ruptures de médicaments respiratoires, mais le modèle n'en tire pas de meilleurs 200 premiers. Les importations semblent suivre la demande : quand un produit manque, l'Europe en commande davantage en Chine.
 
 ## Détecteur de pénuries non déclarées
 
