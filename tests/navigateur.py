@@ -110,7 +110,9 @@ def main():
         g.screenshot(path=str(RACINE / "resultats" / "mode-d-emploi-telephone.png"))
         g.set_viewport_size({"width": 1100, "height": 900})
         g.goto(base)
-        g.click('#onglets button:has-text("Pharmacies")')
+        g.click("#a-liste .appel")   # depuis une rupture de la liste du jour
+        r.append(verifier("lien vers les pharmacies depuis une pénurie",
+                          g.is_visible("#ph-q") and g.evaluate("document.activeElement.id") == "ph-q" and g.url.endswith("#pharmacies")))
         g.fill("#ph-q", "32130")
         g.wait_for_selector("#ph-liste li")
         r.append(verifier("pharmacies de Samatan", "SAMATAN" in g.inner_text("#ph-liste")))

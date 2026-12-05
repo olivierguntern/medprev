@@ -59,4 +59,4 @@ Non testées : EudraGMDP, usines non conformes en Europe (le site ne répondait 
 
 ## Ce qui ferait vraiment avancer
 
-Les données que personne ne publie : stocks des grossistes et des pharmacies. Pistes : l'Ordre des pharmaciens (DP-Ruptures), les grossistes-répartiteurs, les éditeurs de sites de pharmacies, l'ANSM.
+Les données que personne ne publie : stocks des grossistes. Pistes : les grossistes-répartiteurs, l'ANSM. Connaître le stock de chaque pharmacie ne fait pas partie du projet (décision du 5 décembre 2026) : la rubrique Pharmacies sert seulement à trouver qui appeler.

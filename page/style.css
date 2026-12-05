@@ -111,3 +111,4 @@ th, td { text-align: left; vertical-align: top; padding: .5rem .9rem .5rem 0; bo
   counter-increment: etape }
 .titre-etape { font: 700 1.05rem var(--titre) } .titre-etape::before { content: counter(etape) ". "; color: var(--accent) }
 td .etat { display: inline-block }
+.corps .appel { justify-self: start; font-weight: 700 }

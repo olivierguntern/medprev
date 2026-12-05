@@ -10,9 +10,19 @@ function ligne(etat, couleur, nom, details, lien) {
   if (lien && lien.startsWith("/disponibilites")) {
     const a = el("a", "", nom); a.href = "https://ansm.sante.fr" + lien; n.append(a);
   } else n.textContent = nom;
-  corps.append(n, ...details.filter(Boolean).map(d => el("div", "doux", d)));
+  corps.append(n, ...details.filter(Boolean).map(d => typeof d === "string" ? el("div", "doux", d) : d));
   li.append(el("span", "etat " + couleur, etat), corps);
   return li;
+}
+/* Quand un médicament manque, le geste utile est d'appeler les pharmacies proches. */
+function versPharmacies(s) {
+  if (!/^(Rupture|Tension)/.test(s || "")) return "";
+  const a = el("a", "appel", "Appeler une pharmacie près de chez moi"); a.href = "#pharmacies";
+  a.onclick = e => {
+    e.preventDefault(); onglet = "pharmacies"; try { history.replaceState(null, "", "#pharmacies") } catch {}
+    $("q").value = ""; voir(); $("pharmacies").scrollIntoView(); $("ph-q").focus();
+  };
+  return a;
 }
 const jours = (a, b) => { const d = s => new Date(s.split("/").reverse().join("-")); return Math.round((d(b) - d(a)) / 864e5) };
 function ligneListe(x) {
@@ -23,11 +33,11 @@ function ligneListe(x) {
   const retard = x.dd && x.dp ? jours(x.dd, x.dp) : 0;
   const dates = x.dd ? "Début : " + x.dd + (x.dp ? ". Publié par l'ANSM le " + x.dp + (retard > 7 ? ", " + retard + " jours plus tard" : "") : "") + "." : "";
   return ligne(...(ETATS[x.s] || [x.s, "gris"]), x.n, [x.u && "Usage : " + x.u, retour, lieux && lieux[0].toUpperCase() + lieux.slice(1) + ".",
-    x.ca && "Cause : " + x.ca + ".", dates || "Mis à jour le " + x.d + "."], x.l);
+    x.ca && "Cause : " + x.ca + ".", dates || "Mis à jour le " + x.d + ".", versPharmacies(x.s)], x.l);
 }
 function ligneMed(m) {
   const u = m.u && "Usage : " + m.u;
-  if (m.s) return ligne(...ETATS[m.s.replace("*", "")], m.n, [u, "Déclaré à l'ANSM" + (m.s.endsWith("*") ? ", pour certaines boîtes seulement." : ".")]);
+  if (m.s) return ligne(...ETATS[m.s.replace("*", "")], m.n, [u, "Déclaré à l'ANSM" + (m.s.endsWith("*") ? ", pour certaines boîtes seulement." : "."), versPharmacies(m.s)]);
   if (m.r === null) return ligne("Sans prévision", "gris", m.n, [u, "Pas de calcul pour ce médicament en ce moment."]);
   const meme = liste.find(x => x.s !== "Remise" && x.c && x.c === m.c);
   const s = possibles.find(x => x.t.includes(m.i));
@@ -236,7 +246,7 @@ function afficherAlertes(n) {
   const vues = new Set();
   $("al-liste").replaceChildren(...nouvelles.filter(a => !vues.has(a.k) && vues.add(a.k)).map(a => {
     const noms = patients.filter(p => p.meds.some(m => nouvelles.some(b => b.k === a.k && b.cis === m.cis))).map(p => p.nom);
-    return ligne(...(ETATS[a.s] || ["Possible", "ambre"]), a.n, [noms.length && "Concerne : " + noms.join(", ")]);
+    return ligne(...(ETATS[a.s] || ["Possible", "ambre"]), a.n, [noms.length && "Concerne : " + noms.join(", "), versPharmacies(a.s)]);
   }));
   $("al-lu").hidden = !nouvelles.length;
   $("al-tout").checked = reglages.tout;
