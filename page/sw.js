@@ -1,6 +1,6 @@
 /* Tâche de fond : lit la liste du jour et la compare, sur l'appareil, aux médicaments suivis. N'envoie rien. */
 importScripts("alertes.js");
-const MOTS = { Rupture: "Rupture", Tension: "Tension", "Arrêt": "Arrêt de vente", Remise: "De retour", Possible: "Pénurie possible" };
+const MOTS = { Rupture: "En rupture", Tension: "Difficile à trouver", "Arrêt": "Arrêt de vente", Remise: "De nouveau disponible", Possible: "Peut-être difficile à trouver" };
 async function verifier() {
   const cache = await caches.open("medprev-suivi"), r = await cache.match("suivi");
   if (!r) return;

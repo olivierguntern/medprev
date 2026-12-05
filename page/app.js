@@ -9,7 +9,11 @@ const APPLI = (() => {
     return !!sessionStorage.getItem("medprev-appli") || matchMedia("(display-mode: standalone)").matches;
   } catch { return false }
 })();
-const ETATS = { Rupture: ["Rupture", "rouge"], Tension: ["Tension", "ambre"], "Arrêt": ["Arrêt", "gris"], Remise: ["De retour", "vert"] };
+/* Étiquette, couleur, mot court (dans une phrase), nom du filtre */
+const ETATS = { Rupture: ["Rupture : introuvable ou presque", "rouge", "en rupture", "Ruptures"], Tension: ["Difficile à trouver", "ambre", "difficile à trouver", "Difficiles à trouver"],
+  "Arrêt": ["Arrêt de vente", "gris", "arrêt de vente", "Arrêts de vente"], Remise: ["De nouveau disponible", "vert", "de nouveau disponible", "De retour"] };
+const POSSIBLE = "Peut-être difficile à trouver";
+const surN = r => "environ 1 chance sur " + Math.max(2, Math.round(1 / r)).toLocaleString("fr-FR");
 let possibles = [], meds = [], liste = [], infos = {}, filtre = "", nRisque = 0;
 
 function ligne(etat, couleur, nom, details, lien) {
@@ -34,24 +38,27 @@ function versPharmacies(s) {
 const jours = (a, b) => { const d = s => new Date(s.split("/").reverse().join("-")); return Math.round((d(b) - d(a)) / 864e5) };
 function ligneListe(x) {
   const inconnu = /^(indéterminée|non prévue|non connue|inconnue)$/.test(x.rt);
-  const retour = !x.rt ? "" : x.s === "Remise" ? (x.rt.startsWith("depuis") ? "De nouveau disponible " + x.rt + "." : "")
+  const retour = !x.rt ? "" : x.s === "Remise" ? (x.rt.startsWith("depuis") ? "D" + x.rt.slice(1) + "." : "")
     : inconnu ? "Date de retour inconnue." : "Retour prévu par le laboratoire : " + x.rt + ".";
   const lieux = [x.vi && "en pharmacie : " + x.vi, x.ho && "à l'hôpital : " + x.ho].filter(Boolean).join(" ; ");
   const retard = x.dd && x.dp ? jours(x.dd, x.dp) : 0;
   const dates = x.dd ? "Début : " + x.dd + (x.dp ? ". Publié par l'ANSM le " + x.dp + (retard > 7 ? ", " + retard + " jours plus tard" : "") : "") + "." : "";
-  return ligne(...(ETATS[x.s] || [x.s, "gris"]), x.n, [x.u && "Usage : " + x.u, retour, lieux && lieux[0].toUpperCase() + lieux.slice(1) + ".",
+  return ligne(...(ETATS[x.s] || [x.s, "gris"]).slice(0, 2), x.n, [x.u && "Usage : " + x.u, retour, lieux && lieux[0].toUpperCase() + lieux.slice(1) + ".",
     x.ca && "Cause : " + x.ca + ".", dates || "Mis à jour le " + x.d + ".", versPharmacies(x.s)], x.l);
 }
 function ligneMed(m) {
   const u = m.u && "Usage : " + m.u;
-  if (m.s) return ligne(...ETATS[m.s.replace("*", "")], m.n, [u, "Déclaré à l'ANSM" + (m.s.endsWith("*") ? ", pour certaines boîtes seulement." : "."), versPharmacies(m.s)]);
-  if (m.r === null) return ligne("Sans prévision", "gris", m.n, [u, "Pas de calcul pour ce médicament en ce moment."]);
-  const meme = liste.find(x => x.s !== "Remise" && x.c && x.c === m.c);
+  if (m.s) return ligne(...ETATS[m.s.replace("*", "")].slice(0, 2), m.n, [u, "Déclaré à l'ANSM" + (m.s.endsWith("*") ? ", pour certaines boîtes seulement." : "."), versPharmacies(m.s)]);
   const s = possibles.find(x => x.t.includes(m.i));
-  const x = m.r / infos.moyenne, [mot, c] = x >= 3 ? ["élevé", "ambre"] : x >= 1.2 ? ["moyen", "gris"] : ["faible", "gris"];
-  return ligne(pct(m.r) + " " + mot, c, m.n, [u, meme && "Attention, même molécule sur la liste de l'ANSM (" + ETATS[meme.s][0].toLowerCase() + ") : " + meme.n, x >= 1.2 && m.p && "Pourquoi : " + m.p, ...(s ? ["Pénurie possible, non déclarée", ...s.r] : [])]);
+  if (m.r === null && !s) return ligne("Sans prévision", "gris", m.n, [u, "Pas de calcul pour ce médicament en ce moment."]);
+  const meme = liste.find(x => x.s !== "Remise" && x.c && x.c === m.c);
+  // un indice d'aujourd'hui passe avant la prévision ; « aucun problème » seulement s'il n'y a vraiment rien
+  const x = m.r / infos.moyenne, [mot, c] = s ? [POSSIBLE, "ambre"] : x >= 3 ? ["Risque de manquer dans les 3 mois", "ambre"]
+    : x >= 1.2 || meme ? ["À surveiller", "gris"] : ["Aucun problème connu", "gris"];
+  const chance = x >= 1.2 && "Calcul : " + surN(m.r) + " d'être déclaré en rupture ou difficile à trouver d'ici " + infos.fin + ".";
+  return ligne(mot, c, m.n, [u, meme && "Attention, même molécule sur la liste de l'ANSM (" + ETATS[meme.s][2] + ") : " + meme.n, chance, x >= 1.2 && m.p && "Pourquoi : " + m.p, ...(s ? ["Non déclaré à l'ANSM.", ...s.r] : [])]);
 }
-const lignePossible = x => ligne(x.v ? "Ventes en chute" : "Voisins", x.v ? "rouge" : "ambre", x.n, [x.u && "Usage : " + x.u, ...x.r]);
+const lignePossible = x => ligne(POSSIBLE, x.v ? "rouge" : "ambre", x.n, ["Non déclaré à l'ANSM.", x.u && "Usage : " + x.u, ...x.r]);
 function remplir(ul, bouton, lignes, faire, n) {
   ul.replaceChildren(...lignes.slice(0, n).map(faire));
   bouton.hidden = lignes.length <= n;
@@ -103,7 +110,7 @@ function afficherPatients() {
     for (const x of [...p.meds].sort((a, b) => rang(a) - rang(b))) {
       const m = meds.find(m => m.i === x.cis), li = m ? ligneMed(m) : ligne("Inconnu", "gris", x.nom, ["Ce médicament n'est plus dans le catalogue."]);
       const corps = li.querySelector(".corps"), b = el("button", "", "Retirer");
-      if (m) liste.filter(l => l.c === m.c).forEach(l => corps.append(el("div", "doux", "Liste de l'ANSM, " + (ETATS[l.s] || [l.s])[0].toLowerCase() + " : " + l.n)));
+      if (m) liste.filter(l => l.c === m.c).forEach(l => corps.append(el("div", "doux", "Liste de l'ANSM, " + (ETATS[l.s] || [, , l.s])[2] + " : " + l.n)));
       b.onclick = () => demander({ action: "retirer_med", id: p.id, cis: x.cis });
       corps.append(b); ul.append(li);
     }
@@ -211,7 +218,7 @@ function chercher() {
   remplir($("r-off"), $("r-off-plus"), off, ligneListe, 6);
   $("r-titre").hidden = $("r-moyenne").hidden = !r.length;
   $("r-titre").textContent = "Risque de manquer, " + infos.periode;
-  $("r-moyenne").textContent = "Risque moyen : " + pct(infos.moyenne) + ". « Élevé » veut dire au moins 3 fois ce risque.";
+  $("r-moyenne").textContent = "« Risque de manquer » : au moins 3 fois plus de risque que la moyenne des médicaments. « À surveiller » : au moins 1,2 fois plus.";
   remplir($("r-liste"), $("r-plus"), r.slice().sort((a, b) => !!b.s - !!a.s || (b.r ?? 0) - (a.r ?? 0)), ligneMed, 15);
   const cles = new Set(r.map(m => m.c)), fam = new Set(r.map(m => m.f).filter(f => f.length === 4)), deja = new Set(off);
   const autour = cles.size <= 5 ? liste.filter(x => x.s !== "Remise" && !deja.has(x) && (cles.has(x.c) || fam.has(famille.get(x.c)))) : [];
@@ -258,7 +265,7 @@ function afficherAlertes(n) {
   const vues = new Set();
   $("al-liste").replaceChildren(...nouvelles.filter(a => !vues.has(a.k) && vues.add(a.k)).map(a => {
     const noms = patients.filter(p => p.meds.some(m => nouvelles.some(b => b.k === a.k && b.cis === m.cis))).map(p => p.nom);
-    return ligne(...(ETATS[a.s] || ["Possible", "ambre"]), a.n, [noms.length && "Concerne : " + noms.join(", "), versPharmacies(a.s)]);
+    return ligne(...(ETATS[a.s] || [POSSIBLE, "ambre"]).slice(0, 2), a.n, [noms.length && "Concerne : " + noms.join(", "), versPharmacies(a.s)]);
   }));
   $("al-lu").hidden = !nouvelles.length;
   $("al-tout").checked = reglages.tout;
@@ -309,7 +316,7 @@ const famille = new Map();
 function alertes() {
   const compte = s => liste.filter(x => x.s === s).length;
   $("filtres").replaceChildren(...[["", "Tout", liste.filter(x => x.s !== "Remise").length],
-    ...Object.entries(ETATS).map(([k, v]) => [k, v[0], compte(k)])].map(([k, nom, n]) => {
+    ...Object.entries(ETATS).map(([k, v]) => [k, v[3], compte(k)])].map(([k, nom, n]) => {
       const b = el("button", "", nom + " (" + n + ")"); b.setAttribute("aria-pressed", k === filtre);
       b.onclick = () => { filtre = k; alertes() }; return b;
     }));
@@ -319,6 +326,9 @@ function alertes() {
 Promise.all(["medicaments", "liste", "infos", "possibles"].map(f => fetch(f + ".json").then(r => { if (!r.ok) throw 0; return r.json() })))
   .then(([m, l, i, po]) => {
     meds = m; possibles = po; liste = l; infos = i[0];
+    const MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+    const f = (infos.periode || "").match(/(\d\d)\/(\d{4})$/);
+    infos.fin = f ? "fin " + MOIS[f[1] - 1] + " " + f[2] : "trois mois";
     for (const x of meds) { x.nn = norme(x.n); x.nt = norme(x.n + " " + x.m); if (x.f) famille.set(x.c, x.f) }
     for (const x of liste) x.nn = norme(x.n + " " + x.c);
     vocabulaire = [...new Set([...meds.map(x => x.nt), ...liste.map(x => x.nn)].flatMap(t => t.split(" ")).filter(w => w.length > 4 && !/\d/.test(w)))];
@@ -331,8 +341,8 @@ Promise.all(["medicaments", "liste", "infos", "possibles"].map(f => fetch(f + ".
       : "Attention : les données n'ont pas été mises à jour depuis " + jours + " jours. Vérifiez sur le site de l'ANSM.";
     const vus = new Set(), haut = meds.filter(x => !x.s && x.r >= infos.seuil).sort((a, b) => b.r - a.r)
       .filter(x => !vus.has(x.c) && vus.add(x.c));
-    $("p-note").textContent = "Prévision pour " + infos.periode + (infos.calcul ? ", calculée le " + infos.calcul : "") + " : " + haut.length + " molécules à " + pct(infos.seuil)
-      + " de risque ou plus. Ce calcul se trompe souvent" + (infos.q ? " : sur 200 médicaments jugés à risque, " + infos.q[0] + " à " + infos.q[1]
+    $("p-note").textContent = "Prévision pour " + infos.periode + (infos.calcul ? ", calculée le " + infos.calcul : "") + " : " + haut.length + " molécules ont au moins 1 chance sur " + Math.round(1 / infos.seuil)
+      + " d'être déclarées en rupture ou difficiles à trouver. Ce calcul se trompe souvent" + (infos.q ? " : sur 200 médicaments jugés à risque, " + infos.q[0] + " à " + infos.q[1]
       + " sont entrés sur la liste de l'ANSM lors de nos tests, contre 1 à 2 au hasard" : "") + ". Ne faites pas de réserves, cela aggrave les pénuries.";
     nRisque = haut.length;
     remplir($("p-liste"), $("p-plus"), haut, ligneMed, 12);

@@ -58,11 +58,11 @@ main > *, section > *, li > *, .ajout > *, .duo > *, .patient > * { min-width: 0
 section { display: grid; gap: .9rem }
 ul { list-style: none; margin: 0; padding: 0; background: var(--carte); border: 1px solid var(--trait); border-radius: 10px }
 ul:empty { display: none }
-li { display: grid; grid-template-columns: 8.5rem 1fr; gap: .3rem 1rem; padding: .95rem 1.1rem } li + li { border-top: 1px solid var(--trait) }
+li { display: grid; grid-template-columns: 10rem 1fr; gap: .3rem 1rem; padding: .95rem 1.1rem } li + li { border-top: 1px solid var(--trait) }
 li .nom { font-weight: 700; overflow-wrap: anywhere } li .nom a { color: inherit; text-decoration-color: var(--accent) }
 li .corps { display: grid; gap: .2rem }
-.etat { justify-self: start; align-self: start; padding: .12rem .6rem; border-radius: 99px; font-size: .86rem; font-weight: 700;
-  font-variant-numeric: tabular-nums; white-space: nowrap }
+.etat { justify-self: start; align-self: start; padding: .12rem .6rem; border-radius: 10px; font-size: .86rem; font-weight: 700;
+  font-variant-numeric: tabular-nums }
 .rouge { color: var(--rouge); background: var(--rouge-f) } .ambre { color: var(--ambre); background: var(--ambre-f) }
 .gris { color: var(--gris); background: var(--gris-f) } .vert { color: var(--vert); background: var(--vert-f) }
 .filtres { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center }

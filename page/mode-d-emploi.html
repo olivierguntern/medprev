@@ -63,13 +63,14 @@
 <div class="large"><table>
 <thead><tr><th>Étiquette</th><th>Ce qu'elle veut dire</th></tr></thead>
 <tbody>
-  <tr><td><span class="etat rouge">Rupture</span></td><td>Le médicament ne peut plus être livré normalement. Votre pharmacie risque de ne pas pouvoir vous le donner.</td></tr>
-  <tr><td><span class="etat ambre">Tension</span></td><td>Le laboratoire livre moins que d'habitude. On le trouve encore, mais pas partout.</td></tr>
-  <tr><td><span class="etat gris">Arrêt</span></td><td>Le laboratoire arrête, ou a arrêté, de vendre ce médicament en France.</td></tr>
-  <tr><td><span class="etat vert">De retour</span></td><td>Le médicament est de nouveau disponible.</td></tr>
-  <tr><td><span class="etat rouge">Ventes en chute</span></td><td>Les ventes remboursées ont été divisées par deux ou plus, sans explication officielle.</td></tr>
-  <tr><td><span class="etat ambre">Voisins</span></td><td>Le médicament manque en Espagne et en Italie, et peu de médicaments peuvent le remplacer en France.</td></tr>
-  <tr><td><span class="etat ambre">4,2 % élevé</span></td><td>Risque d'entrer sur la liste de l'ANSM dans les trois mois. « Élevé » veut dire au moins 3 fois le risque moyen, « moyen » au moins 1,2 fois, « faible » en dessous.</td></tr>
+  <tr><td><span class="etat rouge">Rupture : introuvable ou presque</span></td><td>Déclaré en rupture à l'ANSM : le médicament ne peut plus être livré normalement. Votre pharmacie risque de ne pas pouvoir vous le donner.</td></tr>
+  <tr><td><span class="etat ambre">Difficile à trouver</span></td><td>Déclaré en tension à l'ANSM : le laboratoire livre moins que d'habitude. On le trouve encore, mais pas partout.</td></tr>
+  <tr><td><span class="etat gris">Arrêt de vente</span></td><td>Le laboratoire arrête, ou a arrêté, de vendre ce médicament en France.</td></tr>
+  <tr><td><span class="etat vert">De nouveau disponible</span></td><td>L'ANSM a levé la rupture ou la tension.</td></tr>
+  <tr><td><span class="etat rouge">Peut-être difficile à trouver</span></td><td>Rien n'est déclaré à l'ANSM, mais un indice fait penser à une pénurie : les ventes remboursées ont été divisées par deux ou plus (étiquette rouge), ou le médicament manque en Espagne et en Italie et peu de médicaments peuvent le remplacer en France (étiquette orange).</td></tr>
+  <tr><td><span class="etat ambre">Risque de manquer dans les 3 mois</span></td><td>Le calcul donne à ce médicament au moins 3 fois plus de risque que la moyenne d'entrer sur la liste de l'ANSM dans les trois mois. La ligne « Calcul » donne ce risque en clair, par exemple « environ 1 chance sur 17 ».</td></tr>
+  <tr><td><span class="etat gris">À surveiller</span></td><td>Entre 1,2 et 3 fois le risque moyen.</td></tr>
+  <tr><td><span class="etat gris">Aucun problème connu</span></td><td>Rien sur la liste de l'ANSM, aucun indice de pénurie, et un risque proche ou en dessous de la moyenne. Cela ne garantit pas que votre pharmacie l'a en stock.</td></tr>
   <tr><td><span class="etat gris">Sans prévision</span></td><td>Pas de calcul pour ce médicament en ce moment.</td></tr>
 </tbody>
 </table></div>
@@ -78,13 +79,13 @@
 <p>Les onglets sous le champ de recherche ouvrent une rubrique à la fois. Le chiffre à côté du nom donne le nombre de cas.</p>
 
 <h4>Manquent</h4>
-<p>La liste officielle de l'ANSM : ruptures, tensions et arrêts. Les boutons Tout, Rupture, Tension, Arrêt et De retour filtrent la liste. Chaque fiche donne, quand l'ANSM les publie, l'usage du médicament, la date de retour prévue par le laboratoire, l'endroit où il manque (en pharmacie, à l'hôpital), la cause, la date de début et la date de publication. Quand l'ANSM a publié une pénurie plus d'une semaine après son début, le retard s'affiche, par exemple « 112 jours plus tard ».</p>
+<p>La liste officielle de l'ANSM : ruptures, tensions et arrêts. Les boutons Tout, Ruptures, Difficiles à trouver, Arrêts de vente et De retour filtrent la liste. Chaque fiche donne, quand l'ANSM les publie, l'usage du médicament, la date de retour prévue par le laboratoire, l'endroit où il manque (en pharmacie, à l'hôpital), la cause, la date de début et la date de publication. Quand l'ANSM a publié une pénurie plus d'une semaine après son début, le retard s'affiche, par exemple « 112 jours plus tard ».</p>
 
 <h4>Non déclarés</h4>
-<p>Des indices de pénurie que l'ANSM n'a pas publiés : les étiquettes « Ventes en chute » et « Voisins » décrites plus haut. Cette liste est expérimentale. Demandez à votre pharmacie avant d'en tirer une conclusion.</p>
+<p>Des indices de pénurie que l'ANSM n'a pas publiés : l'étiquette « Peut-être difficile à trouver » décrite plus haut. Cette liste est expérimentale. Demandez à votre pharmacie avant d'en tirer une conclusion.</p>
 
 <h4>À risque</h4>
-<p>Les molécules dont le risque d'entrer sur la liste de l'ANSM dans les trois mois dépasse un seuil, indiqué en tête de la rubrique (5 % en décembre 2026). Le risque est recalculé à chaque mise à jour de la liste, à l'heure indiquée en tête de la rubrique. La ligne « Pourquoi » donne les raisons principales, par exemple d'autres marques de la même molécule déjà en rupture. Ce calcul se trompe souvent. Un risque élevé reste le plus souvent sans suite, et un risque faible ne garantit rien. Ne faites pas de réserves : elles aggravent les pénuries.</p>
+<p>Les molécules dont le risque d'entrer sur la liste de l'ANSM dans les trois mois dépasse un seuil, indiqué en tête de la rubrique (1 chance sur 20 en décembre 2026). Le risque est recalculé à chaque mise à jour de la liste, à l'heure indiquée en tête de la rubrique. La ligne « Pourquoi » donne les raisons principales, par exemple d'autres marques de la même molécule déjà en rupture. Ce calcul se trompe souvent. Un risque élevé reste le plus souvent sans suite, et un risque faible ne garantit rien. Ne faites pas de réserves : elles aggravent les pénuries.</p>
 
 <h4>Pharmacies</h4>
 <p>Tapez une ville ou un code postal. Si la ville compte moins de 15 pharmacies, le site ajoute les plus proches dans un rayon de 30 km, avec leur distance à vol d'oiseau. Chaque fiche donne l'adresse, le téléphone, les horaires et le site web quand ils sont connus. Sur un téléphone, touchez le numéro pour appeler. Appelez avant de vous déplacer. Sous chaque médicament en rupture ou en tension, le lien « Appeler une pharmacie près de chez moi » mène directement à cette rubrique.</p>
@@ -181,7 +182,7 @@
   <li>le mois de l'année.</li>
 </ul>
 <p>Le nombre de laboratoires qui vendent la molécule, le statut de générique ou de médicament d'intérêt thérapeutique majeur et l'ancienneté de l'autorisation ne servent pas. Nous ne les connaissons qu'à la date d'aujourd'hui. Pour tester l'année 2023, le programme aurait vu le marché de 2026, où manquent déjà les laboratoires partis entre-temps, et les résultats étaient trop flatteurs.</p>
-<p>Les pourcentages sont calés sur trois années de test. Exemple : parmi les médicaments notés entre 3 et 5 %, environ 4 sur 100 sont bien entrés sur la liste dans les trois mois. Le risque plafonne vers 6 % : lors de ces tests, même les médicaments les mieux notés ne sont entrés sur la liste qu'environ une fois sur vingt.</p>
+<p>Les pourcentages sont calés sur trois années de test. Exemple : parmi les médicaments notés entre 3 et 5 %, environ 4 sur 100 sont bien entrés sur la liste dans les trois mois. Sur le site, ce risque s'écrit « environ 1 chance sur N » : 5 % donne 1 chance sur 20. Le risque plafonne vers 6 % : lors de ces tests, même les médicaments les mieux notés ne sont entrés sur la liste qu'environ une fois sur vingt.</p>
 
 <h3 id="fiabilite">5. Fiabilité mesurée</h3>
 <p>Pour chaque année de test, le programme n'apprend que sur ce qui était connu avant. Il classe ensuite les médicaments du plus au moins risqué, et on regarde combien des 200 premiers sont vraiment entrés sur la liste dans les trois mois.</p>

@@ -17,7 +17,7 @@ def test_flux_valide():
     x = {"s": "Rupture", "n": "A & B <b>", "u": "douleur", "l": "/disponibilites/a"}
     r = ET.fromstring(exporter.flux([{**x, "d": "02/12/2026"}, {**x, "d": "04/12/2026", "l": ""}, {**x, "d": ""}]))
     t = [i.findtext("pubDate")[:16] for i in r.iter("item")]
-    assert t == ["Fri, 04 Dec 2026", "Wed, 02 Dec 2026"] and r.find(".//item/title").text == "Rupture : A & B <b>"
+    assert t == ["Fri, 04 Dec 2026", "Wed, 02 Dec 2026"] and r.find(".//item/title").text == "En rupture : A & B <b>"
 
 
 def test_aucun_appel_exterieur():

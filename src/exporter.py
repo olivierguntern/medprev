@@ -62,6 +62,10 @@ def officielle(off, u, fi):
     return out
 
 
+# mots du site, compris par tout le monde
+MOTS = {"Rupture": "En rupture", "Tension": "Difficile à trouver", "Arrêt": "Arrêt de vente", "Remise": "De nouveau disponible"}
+
+
 def flux(liste, n=60):
     """Flux RSS des derniers changements de la liste officielle."""
     jour = lambda x: datetime.strptime(x["d"], "%d/%m/%Y").astimezone()
@@ -69,7 +73,7 @@ def flux(liste, n=60):
     for x in sorted((x for x in liste if x["d"]), key=jour, reverse=True)[:n]:
         guid = hashlib.sha256(f"{x['s']}|{x['n']}|{x['d']}".encode()).hexdigest()[:20]
         lien = "https://ansm.sante.fr" + x["l"] if x["l"].startswith("/") else ansm.URL
-        items.append(f"<item><title>{escape(x['s'] + ' : ' + x['n'])}</title><link>{escape(lien)}</link>"
+        items.append(f"<item><title>{escape(MOTS.get(x['s'], x['s']) + ' : ' + x['n'])}</title><link>{escape(lien)}</link>"
                      f"<guid isPermaLink=\"false\">{guid}</guid><pubDate>{format_datetime(jour(x))}</pubDate>"
                      f"<description>{escape('Usage : ' + x['u'] if x['u'] else '')}</description></item>")
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>MedPrev</title>'

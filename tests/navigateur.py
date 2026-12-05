@@ -71,7 +71,7 @@ def alertes(b, base, r):
         g.evaluate("navigator.serviceWorker.controller.postMessage('verifier')")
         g.wait_for_timeout(1500)
     n = g.evaluate(lire)
-    r.append(verifier(f"notification reçue {n}", "Rupture : Thyrozol essai" in n))
+    r.append(verifier(f"notification reçue {n}", "En rupture : Thyrozol essai" in n))
     g.reload()
     g.wait_for_selector("#al-liste li")
     r.append(verifier("alerte sur la page, avec le patient", "M. D." in g.inner_text("#al-liste") and "1" in g.inner_text('#onglets button:has-text("Alertes")')))
