@@ -1,0 +1,507 @@
+{
+"http://www.lequotidiendupharmacien.fr/exercice-pro/une-reforme-de-la-legislation-pharmaceutique-et-des-mesures-de-lutte-contre-les-penuries": {
+"cles": [],
+"date": "2026-11-27T15:23:37+01:00",
+"lu": true,
+"site": "lequotidiendupharmacien.fr",
+"titre": "Une réforme de la législation pharmaceutique et des mesures de lutte contre les pénuries définitivement adoptées",
+"vu": "2026-12-05T23:15:30+01:00"
+},
+"http://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/furosemide-en-tension-la-dispensation-lunite-autorisee": {
+"cles": [
+[
+"furosemide",
+"furosemide"
+]
+],
+"date": "2026-11-30T14:47:25+01:00",
+"lu": true,
+"site": "lequotidiendupharmacien.fr",
+"titre": "Furosémide en tension : la dispensation à l'unité autorisée",
+"vu": "2026-12-05T23:15:30+01:00"
+},
+"http://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/grippe-reservez-tamiflu-en-suspension-buvable-aux-plus-jeunes-enfants": {
+"cles": [
+[
+"oseltamivir",
+"tamiflu"
+]
+],
+"date": "2026-11-27T14:23:30+01:00",
+"lu": true,
+"site": "lequotidiendupharmacien.fr",
+"titre": "Grippe : réservez Tamiflu en suspension buvable aux plus jeunes enfants",
+"vu": "2026-12-05T23:15:30+01:00"
+},
+"http://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/paludisme-lariam-250-mg-en-rupture-de-stock": {
+"cles": [
+[
+"mefloquine",
+"lariam"
+]
+],
+"date": "2026-11-06T12:52:15+01:00",
+"lu": true,
+"site": "lequotidiendupharmacien.fr",
+"titre": "Paludisme : Lariam 250 mg en rupture de stock",
+"vu": "2026-12-05T23:15:30+01:00"
+},
+"https://www.vidal.fr/actualites/38549-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-45.html": {
+"cles": [
+[
+"alprostadil",
+"edex"
+],
+[
+"diazepam",
+"diazepam"
+],
+[
+"furosemide",
+"furosemide"
+],
+[
+"granisetron",
+"kytril"
+],
+[
+"lipegfilgrastim",
+"lonquex"
+],
+[
+"sulfamethoxazole+trimethoprime",
+"sulfamethoxazole + trimethoprime"
+],
+[
+"tropicamide",
+"mydriaticum"
+]
+],
+"date": "2026-11-05T00:00:00+01:00",
+"lu": true,
+"site": "vidal.fr",
+"titre": "Disponibilité des médicaments en ville et à l'hôpital (semaine 45)",
+"vu": "2026-12-05T23:15:30+01:00"
+},
+"https://www.vidal.fr/actualites/38573-disponibilite-des-medicaments-en-ville-et-en-hopital-semaines-45-et-46.html": {
+"cles": [
+[
+"mefloquine",
+"lariam"
+],
+[
+"ondansetron",
+"zophren"
+],
+[
+"paliperidone",
+"xeplion"
+],
+[
+"propranolol",
+"propranolol"
+]
+],
+"date": "2026-11-10T00:00:00+01:00",
+"lu": true,
+"site": "vidal.fr",
+"titre": "Disponibilité des médicaments en ville et en hôpital (semaines 45 et 46)",
+"vu": "2026-12-05T23:15:30+01:00"
+},
+"https://www.vidal.fr/actualites/38574-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-45-et-46.html": {
+"cles": [
+[
+"epirubicine",
+"farmorubicine"
+],
+[
+"mitoxantrone",
+"mitoxantrone"
+],
+[
+"piperacilline",
+"piperacilline"
+]
+],
+"date": "2026-11-10T00:00:00+01:00",
+"lu": true,
+"site": "vidal.fr",
+"titre": "Hôpital : état de disponibilité de plusieurs spécialités hospitalières (semaines 45 et 46)",
+"vu": "2026-12-05T23:15:30+01:00"
+},
+"https://www.vidal.fr/actualites/38602-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-46-et-47.html": {
+"cles": [
+[
+"acebutolol",
+"sectral"
+],
+[
+"acide ascorbique+acide folique+alpha+biotine+cholecalciferol+cocarboxylase+cyanocobalamine+dexpanthenol+forme huileuse+vitamine+nicotinamide+pyridoxine+riboflavine",
+"cernevit"
+],
+[
+"adrenaline",
+"jext"
+],
+[
+"certolizumab",
+"cimzia"
+],
+[
+"charbon",
+"toxicarb"
+],
+[
+"duloxetine",
+"duloxetine"
+],
+[
+"mesalazine",
+"mesalazine"
+],
+[
+"methylergometrine",
+"methergin"
+],
+[
+"mitomycine",
+"mitomycine"
+],
+[
+"olsalazine",
+"dipentum"
+],
+[
+"pancreatine",
+"creon"
+],
+[
+"sulfasalazine",
+"sulfasalazine"
+],
+[
+"trifluridine",
+"virophta"
+]
+],
+"date": "2026-11-17T00:00:00+01:00",
+"lu": true,
+"site": "vidal.fr",
+"titre": "Disponibilité des médicaments en ville et à l'hôpital (semaines 46 et 47)",
+"vu": "2026-12-05T23:15:30+01:00"
+},
+"https://www.vidal.fr/actualites/38604-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-46-et-47.html": {
+"cles": [
+[
+"olanzapine",
+"zypadhera"
+],
+[
+"ornidazole",
+"tiberal"
+],
+[
+"plerixafor",
+"plerixafor"
+]
+],
+"date": "2026-11-17T00:00:00+01:00",
+"lu": true,
+"site": "vidal.fr",
+"titre": "Hôpital : état de disponibilité de plusieurs spécialités hospitalières (semaines 46 et 47)",
+"vu": "2026-12-05T23:15:30+01:00"
+},
+"https://www.vidal.fr/actualites/38609-tension-en-furosemide-l-ansm-autorise-le-recours-aux-preparations-magistrales.html": {
+"cles": [
+[
+"furosemide",
+"furosemide"
+]
+],
+"date": "2026-11-19T00:00:00+01:00",
+"lu": true,
+"site": "vidal.fr",
+"titre": "Tension en furosémide : l'ANSM autorise le recours aux préparations magistrales",
+"vu": "2026-12-05T23:15:30+01:00"
+},
+"https://www.vidal.fr/actualites/38616-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-47.html": {
+"cles": [
+[
+"aciclovir",
+"zovirax"
+],
+[
+"furosemide",
+"furosemide"
+],
+[
+"landiolol",
+"rapibloc"
+],
+[
+"lithium",
+"teralithe"
+],
+[
+"mecasermine",
+"increlex"
+]
+],
+"date": "2026-11-19T00:00:00+01:00",
+"lu": true,
+"site": "vidal.fr",
+"titre": "Disponibilité des médicaments en ville et à l'hôpital (semaine 47)",
+"vu": "2026-12-05T23:15:30+01:00"
+},
+"https://www.vidal.fr/actualites/38647-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-47-et-48.html": {
+"cles": [
+[
+"acetazolamide",
+"diamox"
+],
+[
+"acide valproique+valproate",
+"micropakine"
+],
+[
+"adrenaline",
+"jext"
+],
+[
+"betamethasone",
+"betneval"
+],
+[
+"bromfenac",
+"yellox"
+],
+[
+"clobazam",
+"likozam"
+],
+[
+"clomifene",
+"clomid"
+],
+[
+"insuline glargine",
+"insuline glargine"
+],
+[
+"iomeprol",
+"iomeron"
+],
+[
+"isoniazide+rifampicine",
+"isoniazide + rifampicine"
+],
+[
+"levomepromazine",
+"nozinan"
+],
+[
+"medroxyprogesterone",
+"depo"
+],
+[
+"methylprednisolone",
+"depo"
+],
+[
+"olipudase",
+"xenpozyme"
+],
+[
+"riociguat",
+"adempas"
+],
+[
+"sirolimus",
+"rapamune"
+],
+[
+"valproate",
+"valproate"
+]
+],
+"date": "2026-11-26T00:00:00+01:00",
+"lu": true,
+"site": "vidal.fr",
+"titre": "Disponibilité des médicaments en ville et à l'hôpital (semaines 47 et 48)",
+"vu": "2026-12-05T23:15:30+01:00"
+},
+"https://www.vidal.fr/actualites/38648-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-47-et-48.html": {
+"cles": [
+[
+"ambrisentan",
+"ambrisentan"
+],
+[
+"cyclophosphamide",
+"endoxan"
+],
+[
+"fluorouracile",
+"fluorouracile"
+],
+[
+"nifedipine",
+"mapakna"
+],
+[
+"vinorelbine",
+"vinorelbine"
+]
+],
+"date": "2026-11-26T00:00:00+01:00",
+"lu": true,
+"site": "vidal.fr",
+"titre": "Hôpital : état de disponibilité de plusieurs spécialités hospitalières (semaines 47 et 48)",
+"vu": "2026-12-05T23:15:30+01:00"
+},
+"https://www.vidal.fr/actualites/38657-tension-en-tamiflu-buvable-recours-a-un-contingentement-qualitatif.html": {
+"cles": [
+[
+"oseltamivir",
+"tamiflu"
+]
+],
+"date": "2026-12-01T00:00:00+01:00",
+"lu": true,
+"site": "vidal.fr",
+"titre": "Tension en TAMIFLU buvable : recours à un contingentement qualitatif",
+"vu": "2026-12-05T23:15:30+01:00"
+},
+"https://www.vidal.fr/actualites/38659-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-48-et-49.html": {
+"cles": [
+[
+"bromfenac",
+"yellox"
+],
+[
+"clobazam",
+"likozam"
+],
+[
+"clopidogrel",
+"clopidogrel"
+],
+[
+"clorazepate",
+"tranxene"
+],
+[
+"cyclophosphamide",
+"endoxan"
+],
+[
+"famciclovir",
+"oravir"
+],
+[
+"flupentixol",
+"fluanxol"
+],
+[
+"furosemide",
+"furosemide"
+],
+[
+"nifedipine",
+"nifedipine"
+],
+[
+"oseltamivir",
+"tamiflu"
+],
+[
+"propafenone",
+"rythmol"
+],
+[
+"rivaroxaban",
+"xarelto"
+],
+[
+"tetracaine",
+"tetracaine"
+]
+],
+"date": "2026-12-01T00:00:00+01:00",
+"lu": true,
+"site": "vidal.fr",
+"titre": "Disponibilité des médicaments en ville et à l’hôpital (Semaines 48 et 49)",
+"vu": "2026-12-05T23:15:30+01:00"
+},
+"https://www.vidal.fr/actualites/38661-furosemide-deux-nouvelles-mesures-pour-pallier-les-tensions-d-approvisionnement.html": {
+"cles": [
+[
+"furosemide",
+"furosemide"
+]
+],
+"date": "2026-12-01T00:00:00+01:00",
+"lu": true,
+"site": "vidal.fr",
+"titre": "Furosémide : deux nouvelles mesures pour pallier les tensions d'approvisionnement",
+"vu": "2026-12-05T23:15:30+01:00"
+},
+"https://www.vidal.fr/actualites/38662-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-48-et-49.html": {
+"cles": [
+[
+"icatibant",
+"icatibant"
+],
+[
+"piperacilline",
+"piperacilline"
+]
+],
+"date": "2026-12-01T00:00:00+01:00",
+"lu": true,
+"site": "vidal.fr",
+"titre": "Hôpital : état de disponibilité de plusieurs spécialités hospitalières (semaines 48 et 49)",
+"vu": "2026-12-05T23:15:30+01:00"
+},
+"https://www.vidal.fr/actualites/38670-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-49.html": {
+"cles": [
+[
+"acetazolamide",
+"diamox"
+],
+[
+"acide glutamique+acide lactobionique+calcium chlorure+chlorure magnesium+chlorure potassium+glutathion+histidine+hydroxyde sodium+mannitol",
+"celsior"
+],
+[
+"furosemide",
+"furosemide"
+],
+[
+"hydroxychloroquine",
+"plaquenil"
+],
+[
+"piperacilline",
+"piperacilline"
+],
+[
+"primidone",
+"mysoline"
+],
+[
+"trandolapril",
+"odrik"
+],
+[
+"trandolapril+verapamil",
+"trandolapril + verapamil"
+]
+],
+"date": "2026-12-03T00:00:00+01:00",
+"lu": true,
+"site": "vidal.fr",
+"titre": "Disponibilité des médicaments en ville et à l’hôpital (Semaine 49)",
+"vu": "2026-12-05T23:15:30+01:00"
+}
+}
