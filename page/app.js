@@ -133,6 +133,21 @@ async function chercherPharmacies() {
   remplir($("ph-liste"), $("ph-plus"), r, lignePharmacie, 15);
 }
 $("ph-q").addEventListener("input", chercherPharmacies);
+/* Droit à l'effacement : tout ce que le site a gardé dans ce navigateur disparaît en un geste. */
+async function effacerTout() {
+  patients = []; reglages = { vu: {}, tout: false, notif: false };
+  afficherPatients(); suivre();
+  try { localStorage.removeItem(CLE); localStorage.removeItem(CLE_ALERTES) } catch {}
+  try { await (await navigator.serviceWorker?.getRegistration())?.unregister() } catch {}
+  try { await caches?.delete("medprev-suivi") } catch {}
+  fond = false; afficherEtat();
+  $("pa-efface").textContent = "Vos données ont été effacées de ce navigateur.";
+}
+$("pa-effacer").onclick = () => {
+  const b = $("pa-effacer");
+  if (!b.dataset.sur) { b.dataset.sur = 1; b.textContent = "Confirmer : tout effacer"; return }
+  delete b.dataset.sur; b.textContent = "Effacer mes données"; effacerTout();
+};
 $("pa-form").addEventListener("submit", e => {
   e.preventDefault();
   const nom = $("pa-nom").value.trim();

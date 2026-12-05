@@ -73,3 +73,25 @@ def test_usage_de_sa_propre_notice():
     base = {"substance": "METHOTREXATE", "cle": "methotrexate", "atc": "L01BA01", "risque": 0.01, "raisons": ""}
     d = pd.DataFrame([{"cis": "1", "nom": "A", **base}, {"cis": "2", "nom": "B", **base}])
     assert [x["u"] for x in exporter.medicaments(d, {}, {"1": "Cancers"})] == ["Cancers", ""]
+
+
+def test_mode_d_emploi_en_haut_de_chaque_page():
+    for f in PAGE.glob("*.html"):
+        t = f.read_text(encoding="utf-8")
+        assert re.search(r'<header.*?class="guide" href="mode-d-emploi.html".*?</header>', t, re.DOTALL), f.name
+
+
+def test_mode_d_emploi_en_deux_parties():
+    t = (PAGE / "mode-d-emploi.html").read_text(encoding="utf-8")
+    assert t.index('id="partie-1"') < t.index('id="partie-2"')
+    for ancre in re.findall(r'href="#([\w-]+)"', t):
+        assert f'id="{ancre}"' in t, ancre
+
+
+def test_effacement_complet():
+    """Droit à l'effacement : le bouton retire les deux enregistrements du navigateur et la copie de la tâche de fond."""
+    js = (PAGE / "app.js").read_text(encoding="utf-8")
+    corps = js[js.index("async function effacerTout"):js.index('$("pa-effacer").onclick')]
+    for x in ("removeItem(CLE)", "removeItem(CLE_ALERTES)", "unregister()", 'caches?.delete("medprev-suivi")'):
+        assert x in corps, x
+    assert len(re.findall(r'localStorage\.setItem\("([^"]+)"|localStorage\.setItem\((\w+)', js)) == 2

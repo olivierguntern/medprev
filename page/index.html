@@ -21,9 +21,12 @@
 </div></aside>
 <header class="bande">
   <div class="dedans">
+    <div class="haut">
     <div class="marque">
       <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#ffffff" fill-opacity=".14"/><g transform="rotate(-45 32 32)"><rect x="10" y="21" width="44" height="22" rx="11" fill="#ffffff"/><path d="M32 21h11a11 11 0 0 1 0 22H32z" fill="#f2b84b"/></g></svg>
       <div><h1>MedPrev</h1><p id="date">Chargement des données…</p></div>
+    </div>
+    <a class="guide" href="mode-d-emploi.html">Mode d'emploi</a>
     </div>
     <div class="recherche">
       <label for="q">Quel médicament cherchez-vous ?</label>
@@ -79,14 +82,18 @@
   </section>
   <section data-o="patients" id="patients" hidden>
     <h2>Patients</h2>
-    <p class="doux">Ajoutez un patient puis ses médicaments : la page montre lesquels manquent ou risquent de manquer. Ces listes restent dans ce navigateur. Le site ne les reçoit jamais.</p>
+    <p class="doux">Ajoutez un patient puis ses médicaments : la page montre lesquels manquent ou risquent de manquer. Ces listes restent dans ce navigateur. Le site ne les reçoit jamais. Préférez des initiales ou un surnom à un nom complet.</p>
     <div id="pa-liste"></div>
     <form id="pa-form" class="ajout carte">
       <label for="pa-nom">Nouveau patient</label>
-      <input id="pa-nom" maxlength="60" autocomplete="off" placeholder="Prénom ou initiales">
+      <input id="pa-nom" maxlength="60" autocomplete="off" placeholder="Initiales ou surnom">
       <button class="principal">Ajouter le patient</button>
     </form>
     <p class="doux" id="pa-erreur" role="alert"></p>
+    <div class="effacer">
+      <button type="button" id="pa-effacer">Effacer mes données</button>
+      <p class="doux" id="pa-efface" role="status">Efface de ce navigateur les patients, leurs médicaments et vos réglages d'alertes.</p>
+    </div>
   </section>
   <section data-o="alertes" hidden>
     <h2>Alertes</h2>
@@ -103,7 +110,7 @@
 </main>
 <footer class="doux"><div class="dedans">
   <p><span id="fiabilite"></span> Un risque faible ne garantit pas que le médicament sera disponible.</p>
-  <p><a href="methode.html">Méthode et fiabilité</a> · <a href="flux.xml">Suivre les nouvelles pénuries (RSS)</a> · <a href="mentions-legales.html">Mentions légales</a></p>
+  <p><a href="mode-d-emploi.html">Mode d'emploi</a> · <a href="methode.html">Méthode et fiabilité</a> · <a href="flux.xml">Suivre les nouvelles pénuries (RSS)</a> · <a href="mentions-legales.html">Mentions légales</a></p>
   <p>Sources : ANSM, base publique des médicaments, Medic'AM, agences du médicament espagnole (AEMPS) et italienne (AIFA), FINESS, © les contributeurs d'OpenStreetMap. Calcul statistique, sans LLM.</p>
 </div></footer>
 <script src="alertes.js"></script>
