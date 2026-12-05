@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Méthode et fiabilité - MedPrev</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+</head>
+<body>
+<aside class="avis" aria-label="Avertissement"><div class="dedans">
+  <p><strong>MedPrev n'est pas une source officielle.</strong> Prévoir les stocks de médicaments est très difficile. Nous analysons de grandes quantités de données publiques pour compléter les informations officielles, parfois incomplètes. Nos résultats peuvent être faux.</p>
+  <p>Ne changez jamais un traitement sans l'avis de votre médecin ou de votre pharmacien. <a href="https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments">Liste officielle de l'ANSM</a></p>
+</div></aside>
+<header class="bande simple"><div class="dedans haut"><a href="index.html">MedPrev</a><a class="guide" href="mode-d-emploi.html">Mode d'emploi</a></div></header>
+<main class="dedans texte">
+<h1>Méthode et fiabilité</h1>
+<h2>Les trois listes</h2>
+<ul>
+<li><strong>Manquent :</strong> ruptures, tensions et arrêts publiés par l'ANSM. Pour chacun : date de début, date de publication, retour prévu par le laboratoire et cause, quand la fiche de l'ANSM les donne.</li>
+<li><strong>Non déclarés :</strong> les ventes remboursées ont été divisées par deux ou plus en France, sans arrêt de vente ni changement de remboursement pour l'expliquer, ou le médicament manque en Espagne et en Italie et peu de marques peuvent le remplacer. Ce sont des indices, pas des certitudes.</li>
+<li><strong>À risque :</strong> un calcul statistique estime la probabilité qu'un médicament entre sur la liste de l'ANSM dans les 3 mois. Il s'appuie sur les ruptures passées, les autres marques de la molécule, les médicaments proches et les difficultés du laboratoire. Il est recalculé à chaque mise à jour de la liste.</li>
+</ul>
+<h2>Quelle confiance accorder aux prévisions ?</h2>
+<p>Nous les avons testées sur trois années, en n'utilisant que les informations connues à l'époque.</p>
+<div class="large"><table>
+<thead><tr><th>Période testée</th><th>Sur 200 médicaments jugés à risque, entrés sur la liste</th><th>Au hasard</th><th>Part des entrées vues à l'avance</th></tr></thead>
+<tbody id="qualite"><tr><td colspan="4">Chargement…</td></tr></tbody>
+</table></div>
+<p class="doux">Recalculé chaque mois avec les dernières données.</p>
+<p>Les prévisions font mieux que le hasard, mais elles manquent la plupart des ruptures. Un risque faible ne garantit pas qu'un médicament sera disponible, et un risque élevé reste le plus souvent une fausse alerte. Ne faites pas de réserves : cela aggrave les pénuries.</p>
+<h2>Ce que nous avons mesuré sur la liste officielle</h2>
+<p><strong>Le retard.</strong> Sur 158 pénuries en cours en décembre 2026, la moitié a été publiée dans les 10 jours suivant son début. 28 % l'ont été plus d'un mois après, et 11 % plus de trois mois après. Chaque fiche du site affiche les deux dates.</p>
+<p><strong>Les absences.</strong> La loi oblige les laboratoires à déclarer les ruptures des médicaments d'intérêt thérapeutique majeur. Les autres peuvent manquer sans apparaître sur la liste. Les ventes remboursées le montrent : Ponstyl est passé de 21 600 boîtes par mois en février 2022 à 2 000 en octobre, puis est revenu à 18 200 en novembre, sans figurer sur la liste. C'est ce manque que la rubrique « Non déclarés » essaie de combler.</p>
+<p><strong>Le détecteur de chutes de ventes</strong>, rejoué chaque mois de 2022 à 2025, a donné 75 alertes. 41 % ont été suivies d'un retour à la normale dans l'année, signe d'une pénurie passagère : Toplexil en 2023, Serc en 2023, la vitamine B12 injectable en 2024. Les autres sont de longues pénuries, des arrêts de vente ou des changements de remboursement que les fichiers publics ne permettent pas toujours de distinguer.</p>
+<h2>Ce que le site ne voit pas</h2>
+<p>Aucune source publique ne donne le stock des pharmacies. Une pénurie récente que personne n'a déclarée peut donc lui échapper. Les ventes sont publiées avec plusieurs mois de retard.</p>
+</main>
+<script src="methode.js"></script>
+</body>
+</html>

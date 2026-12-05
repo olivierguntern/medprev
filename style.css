@@ -1,0 +1,114 @@
+/* Polices libres (licence OFL), servies par le site lui-même : aucun appel à Google. */
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 400; font-display: swap; src: url(polices/atkinson-hyperlegible-400.woff2) format("woff2") }
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 700; font-display: swap; src: url(polices/atkinson-hyperlegible-700.woff2) format("woff2") }
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 600; font-display: swap; src: url(polices/bricolage-grotesque-600.woff2) format("woff2") }
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 700; font-display: swap; src: url(polices/bricolage-grotesque-600.woff2) format("woff2") }
+:root { color-scheme: light }
+body { margin: 0 }
+[hidden] { display: none !important }
+/* Un outil de comptoir : bandeau de recherche, onglets avec le nombre de cas, une fiche par ligne. */
+:root {
+  --fond: #f1f5f6; --carte: #ffffff; --encre: #14252d; --doux: #4f626c; --trait: #d5dfe3; --accent: #0b5c7a; --sur-accent: #ffffff;
+  --bande: #0b4257; --bande-encre: #ffffff; --bande-doux: #bcd6e0;
+  --rouge: #a3262a; --rouge-f: #fbe6e5; --ambre: #7d4e00; --ambre-f: #fcefd2; --gris: #47565e; --gris-f: #e4eaed;
+  --vert: #1c6540; --vert-f: #dff2e6;
+  --titre: "Bricolage Grotesque", "Trebuchet MS", sans-serif; --texte: "Atkinson Hyperlegible", Verdana, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --fond: #0f181d; --carte: #18242a; --encre: #e6eef1; --doux: #a2b4bc; --trait: #2d3d45; --accent: #7cc4e0; --sur-accent: #0c2530;
+  --bande: #0c2c3a; --bande-encre: #eef6f9; --bande-doux: #9dbdca;
+  --rouge: #ffb0ab; --rouge-f: #4a2022; --ambre: #f5cd85; --ambre-f: #43310f; --gris: #c0cdd3; --gris-f: #2a383f;
+  --vert: #9bdcb6; --vert-f: #1b3d2a; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --fond: #0f181d; --carte: #18242a; --encre: #e6eef1; --doux: #a2b4bc; --trait: #2d3d45; --accent: #7cc4e0; --sur-accent: #0c2530;
+  --bande: #0c2c3a; --bande-encre: #eef6f9; --bande-doux: #9dbdca;
+  --rouge: #ffb0ab; --rouge-f: #4a2022; --ambre: #f5cd85; --ambre-f: #43310f; --gris: #c0cdd3; --gris-f: #2a383f;
+  --vert: #9bdcb6; --vert-f: #1b3d2a; color-scheme: dark }
+* { box-sizing: border-box }
+body { background: var(--fond); color: var(--encre); font: 400 1rem/1.5 var(--texte) }
+.dedans { max-width: 68rem; margin-inline: auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)) }
+h1, h2, h3 { font-family: var(--titre); text-wrap: balance; margin: 0; line-height: 1.15 }
+h1 { font-size: 1.7rem } h2 { font-size: 1.35rem } h3 { font-size: 1.1rem; overflow-wrap: anywhere }
+p { margin: 0; max-width: 65ch } .doux { color: var(--doux); font-size: .92rem }
+label { font-weight: 700 }
+input { width: 100%; font: inherit; padding: .6rem .8rem; color: var(--encre); background: var(--carte); border: 1px solid var(--doux); border-radius: 8px }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px }
+a { color: var(--accent) }
+
+.bande { background: var(--bande); color: var(--bande-encre); padding-top: 1.6rem }
+.bande .dedans { display: grid; gap: 1.3rem }
+.bande :focus-visible { outline-color: var(--bande-encre) }
+.marque { display: flex; gap: .9rem; align-items: center } .marque svg { flex: none; width: 2.9rem; height: 2.9rem }
+.marque > div { min-width: 0; display: grid; gap: .15rem } .marque p { color: var(--bande-doux) }
+.recherche { display: grid; gap: .45rem; max-width: 44rem }
+.recherche input { font-size: 1.2rem; padding: .8rem 1rem; border-color: transparent }
+.onglets { display: flex; gap: .25rem; overflow-x: auto; padding-top: 4px }
+.onglets button { flex: none; display: flex; gap: .55rem; align-items: center; padding: .75rem 1.05rem; border: 0; border-radius: 8px 8px 0 0;
+  background: transparent; color: var(--bande-encre); font-weight: 700 }
+.onglets button:hover { background: rgb(255 255 255 / .12) }
+.onglets button[aria-pressed="true"] { background: var(--fond); color: var(--encre) }
+.onglets :focus-visible { outline-offset: -4px }
+.onglets button[aria-pressed="true"]:focus-visible { outline-color: var(--accent) }
+.onglets span { font-size: .85rem; font-variant-numeric: tabular-nums; padding: 0 .5rem; border-radius: 99px; background: rgb(255 255 255 / .18) }
+.onglets button[aria-pressed="true"] span { background: var(--gris-f); color: var(--gris) }
+
+main { display: grid; gap: 2.25rem; padding-block: 2rem 2.5rem }
+main > *, section > *, li > *, .ajout > *, .duo > *, .patient > * { min-width: 0 }
+section { display: grid; gap: .9rem }
+ul { list-style: none; margin: 0; padding: 0; background: var(--carte); border: 1px solid var(--trait); border-radius: 10px }
+ul:empty { display: none }
+li { display: grid; grid-template-columns: 8.5rem 1fr; gap: .3rem 1rem; padding: .95rem 1.1rem } li + li { border-top: 1px solid var(--trait) }
+li .nom { font-weight: 700; overflow-wrap: anywhere } li .nom a { color: inherit; text-decoration-color: var(--accent) }
+li .corps { display: grid; gap: .2rem }
+.etat { justify-self: start; align-self: start; padding: .12rem .6rem; border-radius: 99px; font-size: .86rem; font-weight: 700;
+  font-variant-numeric: tabular-nums; white-space: nowrap }
+.rouge { color: var(--rouge); background: var(--rouge-f) } .ambre { color: var(--ambre); background: var(--ambre-f) }
+.gris { color: var(--gris); background: var(--gris-f) } .vert { color: var(--vert); background: var(--vert-f) }
+.filtres { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center }
+button { font: inherit; font-size: .95rem; padding: .5rem .95rem; border: 1px solid var(--trait); border-radius: 8px;
+  background: var(--carte); color: var(--encre); cursor: pointer }
+button:hover { border-color: var(--accent) } button:disabled { cursor: default; opacity: .65 }
+button[aria-pressed="true"], .principal { background: var(--accent); border-color: var(--accent); color: var(--sur-accent); font-weight: 700 }
+.plus { justify-self: start }
+.carte, .patient { background: var(--carte); border: 1px solid var(--trait); border-radius: 10px; padding: 1.1rem }
+.duo { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1.1rem 1.5rem; align-items: start }
+.ajout { display: grid; gap: .45rem; align-content: start } .ajout > button { justify-self: start }
+li .ajout, .patient .ajout { max-width: 30rem }
+#pa-liste { display: grid; gap: 1.1rem } #pa-liste:empty { display: none }
+.patient { display: grid; gap: .8rem } .patient ul { border-width: 1px 0; border-radius: 0 } .patient li { padding-inline: 0 }
+.tete { display: flex; flex-wrap: wrap; gap: .5rem 1rem; justify-content: space-between; align-items: center }
+.choix { display: grid; gap: .3rem } .choix:empty { display: none } .choix button { text-align: left }
+li .corps button { justify-self: start; font-size: .87rem; padding: .25rem .7rem }
+.coche { display: flex; gap: .6rem; align-items: center; cursor: pointer }
+.coche input { flex: none; width: 1.2rem; height: 1.2rem; padding: 0; accent-color: var(--accent) }
+.reponse { display: flex; flex-wrap: wrap; gap: .3rem .6rem; align-items: center } .reponse:empty { display: none }
+footer { border-top: 1px solid var(--trait); padding-block: 1.3rem 2.5rem } footer .dedans { display: grid; gap: .5rem }
+@media (max-width: 34rem) { li { grid-template-columns: 1fr } h1 { font-size: 1.4rem } }
+.simple { padding-bottom: 1.2rem; font: 700 1.2rem var(--titre) } .simple a { color: inherit; text-decoration: none }
+.texte { max-width: 48rem; gap: .9rem } .texte h2 { margin-top: 1.2rem } .texte ul { background: none; border: 0; list-style: disc; padding-left: 1.3rem }
+.texte li { display: list-item; padding: .15rem 0; border: 0 } .large { overflow-x: auto } table { border-collapse: collapse; width: 100% }
+th, td { text-align: left; vertical-align: top; padding: .5rem .9rem .5rem 0; border-bottom: 1px solid var(--trait); font-variant-numeric: tabular-nums }
+.avis { background: var(--ambre-f); color: var(--encre); padding-block: calc(env(safe-area-inset-top, 0px) + .8rem) .8rem }
+.avis .dedans { display: grid; gap: .3rem } .avis p { max-width: 95ch } .avis a { color: inherit; font-weight: 700 } #perime { color: var(--rouge); font-weight: 700 }
+/* Lien « Mode d'emploi », en haut au milieu de chaque page */
+.haut { display: grid; grid-template-columns: 1fr auto 1fr; gap: .9rem 1.2rem; align-items: center } .haut > :first-child { min-width: 0 }
+.guide { grid-column: 2; display: inline-flex; align-items: center; padding: .5rem 1.15rem; border: 1px solid rgb(255 255 255 / .5); border-radius: 99px;
+  color: var(--bande-encre); font: 700 1rem/1.2 var(--texte); text-decoration: none; white-space: nowrap }
+.guide:hover { background: rgb(255 255 255 / .12) }
+.simple .guide { color: var(--bande-encre) } .guide[aria-current="page"], .simple .guide[aria-current="page"] { background: var(--bande-encre); color: var(--bande) }
+@media (max-width: 44rem) { .haut { grid-template-columns: 1fr } .guide { grid-column: 1; justify-self: center } }
+.effacer { display: grid; gap: .45rem; justify-items: start; padding-top: .4rem }
+/* Mode d'emploi */
+.sommaire { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1rem }
+.sommaire > div { background: var(--carte); border: 1px solid var(--trait); border-radius: 10px; padding: 1rem 1.15rem; display: grid; gap: .5rem; align-content: start }
+.texte .sommaire h2 { margin: 0; font-size: 1.1rem } .sommaire h2 a { color: inherit; text-decoration: none }
+.texte ol { margin: 0; padding-left: 1.4rem }
+.texte .partie { margin-top: 2rem; padding-top: 1.3rem; border-top: 3px solid var(--accent); font-size: 1.5rem }
+.texte h3 { margin-top: 1rem; font-size: 1.2rem } .texte h4 { margin: .5rem 0 0; font: 700 1.02rem/1.3 var(--texte) }
+.texte .etapes { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10.5rem), 1fr)); gap: .7rem; counter-reset: etape }
+.texte .etapes li { display: grid; grid-template-columns: 1fr; gap: .3rem; align-content: start; padding: .85rem .95rem; background: var(--carte); border: 1px solid var(--trait); border-radius: 10px;
+  counter-increment: etape }
+.titre-etape { font: 700 1.05rem var(--titre) } .titre-etape::before { content: counter(etape) ". "; color: var(--accent) }
+td .etat { display: inline-block }
+.corps .appel { justify-self: start; font-weight: 700 }
