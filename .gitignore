@@ -18,6 +18,7 @@ __pycache__/
 !/data/ansm/historique/
 !/data/ansm/lecture.txt
 !/data/ansm/codes.txt
+!/data/ansm/fiches.json
 !/data/medicam/
 /data/medicam/*
 !/data/medicam/boites_mensuelles.csv.gz
