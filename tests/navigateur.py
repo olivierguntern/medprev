@@ -26,6 +26,27 @@ def verifier(nom, ok):
     return ok
 
 
+def appli(b, base, r):
+    """L'appli s'ouvre sur « Vos médicaments à surveiller » : explication, ajout des médicaments, puis proposition d'alertes."""
+    c = b.new_context(viewport={"width": 390, "height": 800})
+    g = c.new_page()
+    g.goto(base + "?appli")
+    g.wait_for_selector("#pa-accueil:not([hidden])")
+    premier = g.locator("#onglets button").first.inner_text()
+    g.click("#pa-commencer")
+    g.fill(".patient input", "thyrozol 10")
+    g.locator(".patient .choix button").first.click()
+    r.append(verifier(f"appli : accueil puis « {g.inner_text('#pa-titre')} » ({premier})",
+                      premier.startswith("Mes médicaments") and g.locator(".patient li").count() == 1
+                      and g.is_hidden("#pa-accueil") and g.is_visible("#pa-alertes")))
+    g.screenshot(path=str(RACINE / "resultats" / "appli-telephone.png"))
+    g.goto(base + "index.html")   # navigation dans l'appli : on y reste
+    g.wait_for_selector(".patient li")
+    r.append(verifier("appli : rouverte sur vos médicaments", g.is_visible(".patient li")
+                      and g.evaluate("document.documentElement.scrollWidth") <= 390))
+    c.close()
+
+
 def alertes(b, base, r):
     """Une rupture apparaît : la tâche de fond prévient, puis la page l'affiche."""
     c = b.new_context(viewport={"width": 1100, "height": 900})
@@ -136,6 +157,7 @@ def main():
         for page in PUBLIC.glob("*.html"):
             g.goto(base + page.name)
         alertes(b, base, r)
+        appli(b, base, r)
         r.append(verifier(f"aucune erreur {erreurs[:3]}", not erreurs))
         b.close()
     raise SystemExit(not all(r))

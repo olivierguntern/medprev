@@ -81,9 +81,24 @@
     <button class="plus" id="ph-plus" hidden></button>
   </section>
   <section data-o="patients" id="patients" hidden>
-    <h2>Patients</h2>
-    <p class="doux">Ajoutez un patient puis ses médicaments : la page montre lesquels manquent ou risquent de manquer. Ces listes restent dans ce navigateur. Le site ne les reçoit jamais. Préférez des initiales ou un surnom à un nom complet.</p>
+    <h2 id="pa-titre">Patients</h2>
+    <p class="doux" id="pa-intro">Ajoutez un patient puis ses médicaments : la page montre lesquels manquent ou risquent de manquer. Ces listes restent dans ce navigateur. Le site ne les reçoit jamais. Préférez des initiales ou un surnom à un nom complet.</p>
+    <div id="pa-accueil" class="carte accueil" hidden>
+      <h3>Bienvenue</h3>
+      <p>MedPrev vous prévient quand l'un de vos médicaments manque en France, ou risque de manquer dans les trois mois.</p>
+      <ol>
+        <li>Ajoutez les médicaments que vous prenez.</li>
+        <li>Plusieurs fois par jour, MedPrev relit la liste officielle de l'ANSM et recalcule le risque de chacun.</li>
+        <li>Activez les alertes pour être prévenu quand l'un d'eux vient à manquer.</li>
+      </ol>
+      <p class="doux">Vos médicaments restent sur cet appareil : il n'y a ni compte ni envoi. MedPrev n'est pas une source officielle. Avant de changer un traitement, parlez-en à votre pharmacien ou à votre médecin.</p>
+      <button id="pa-commencer" class="principal" type="button">Ajouter mes médicaments</button>
+    </div>
     <div id="pa-liste"></div>
+    <div id="pa-alertes" class="carte ajout" hidden>
+      <p>Recevoir une alerte quand l'un de vos médicaments vient à manquer.</p>
+      <button id="pa-notif" class="principal" type="button">Activer les alertes</button>
+    </div>
     <form id="pa-form" class="ajout carte">
       <label for="pa-nom">Nouveau patient</label>
       <input id="pa-nom" maxlength="60" autocomplete="off" placeholder="Initiales ou surnom">

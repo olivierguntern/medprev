@@ -112,3 +112,6 @@ th, td { text-align: left; vertical-align: top; padding: .5rem .9rem .5rem 0; bo
 .titre-etape { font: 700 1.05rem var(--titre) } .titre-etape::before { content: counter(etape) ". "; color: var(--accent) }
 td .etat { display: inline-block }
 .corps .appel { justify-self: start; font-weight: 700 }
+/* Appli : accueil de la première ouverture */
+.accueil { display: grid; gap: .55rem; margin-bottom: 1rem } .accueil h3 { margin: 0 } .accueil ol { margin: 0; padding-left: 1.3rem; display: grid; gap: .3rem }
+.accueil .principal { justify-self: start }

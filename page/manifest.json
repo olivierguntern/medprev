@@ -2,7 +2,7 @@
   "name": "MedPrev : ruptures de médicaments",
   "short_name": "MedPrev",
   "lang": "fr",
-  "start_url": "./",
+  "start_url": "./?appli",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f1f5f6",

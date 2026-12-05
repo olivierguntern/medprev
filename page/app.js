@@ -2,6 +2,13 @@ const $ = id => document.getElementById(id);
 const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e };
 const norme = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9%]+/g, " ").trim();
 const pct = r => (r * 100).toLocaleString("fr-FR", { maximumFractionDigits: r < .1 ? 1 : 0 }) + " %";
+/* Appli (Android, ou site installé) : elle s'ouvre sur « Vos médicaments à surveiller ». */
+const APPLI = (() => {
+  try {
+    if (new URLSearchParams(location.search).has("appli")) sessionStorage.setItem("medprev-appli", "1");
+    return !!sessionStorage.getItem("medprev-appli") || matchMedia("(display-mode: standalone)").matches;
+  } catch { return false }
+})();
 const ETATS = { Rupture: ["Rupture", "rouge"], Tension: ["Tension", "ambre"], "Arrêt": ["Arrêt", "gris"], Remise: ["De retour", "vert"] };
 let possibles = [], meds = [], liste = [], infos = {}, filtre = "", nRisque = 0;
 
@@ -85,12 +92,15 @@ function proposer(inp, choix, choisir) {   // médicaments proposés pendant la 
   };
 }
 function afficherPatients() {
+  if (APPLI) { $("pa-accueil").hidden = patients.length > 0; $("pa-form").hidden = !patients.length }
+  alerteAppli();
+  const rang = x => { const m = meds.find(m => m.i === x.cis); return m?.s ? -1 : -(m?.r ?? 0) };   // ce qui manque d'abord
   $("pa-liste").replaceChildren(...patients.map(p => {
     const carte = el("div", "patient"), tete = el("div", "tete"), ul = el("ul"), sup = el("button", "", "Supprimer");
     sup.onclick = () => sup.dataset.sur ? demander({ action: "supprimer_patient", id: p.id })
       : (sup.dataset.sur = 1, sup.textContent = "Confirmer la suppression");
     tete.append(el("h3", "", p.nom), sup);
-    for (const x of p.meds) {
+    for (const x of [...p.meds].sort((a, b) => rang(a) - rang(b))) {
       const m = meds.find(m => m.i === x.cis), li = m ? ligneMed(m) : ligne("Inconnu", "gris", x.nom, ["Ce médicament n'est plus dans le catalogue."]);
       const corps = li.querySelector(".corps"), b = el("button", "", "Retirer");
       if (m) liste.filter(l => l.c === m.c).forEach(l => corps.append(el("div", "doux", "Liste de l'ANSM, " + (ETATS[l.s] || [l.s])[0].toLowerCase() + " : " + l.n)));
@@ -212,8 +222,10 @@ let onglet = location.hash.slice(1);
 function voir() {   // une rubrique à la fois ; la recherche passe devant
   const actif = norme($("q").value).length >= 3;
   const o = [["manquent", "Manquent", liste.filter(x => x.s !== "Remise").length], ["possibles", "Non déclarés", possibles.length],
-    ["risque", "À risque", nRisque], ["pharmacies", "Pharmacies"], ["patients", "Patients"], ["alertes", "Alertes", new Set(nouvelles.map(a => a.k)).size]];
-  const choisi = o.some(x => x[0] === onglet) ? onglet : "manquent";
+    ["risque", "À risque", nRisque], ["pharmacies", "Pharmacies"], ["patients", APPLI ? "Mes médicaments" : "Patients"], ["alertes", "Alertes", new Set(nouvelles.map(a => a.k)).size]];
+  const ordre = ["patients", "alertes", "manquent", "risque", "pharmacies", "possibles"];
+  if (APPLI) o.sort((a, b) => ordre.indexOf(a[0]) - ordre.indexOf(b[0]));
+  const choisi = o.some(x => x[0] === onglet) ? onglet : APPLI ? "patients" : "manquent";
   $("resultats").hidden = !actif;
   document.querySelectorAll("[data-o]").forEach(s => s.hidden = actif || s.dataset.o !== choisi);
   const place = document.activeElement?.dataset.k;
@@ -275,7 +287,12 @@ async function desactiver() {
   await caches.delete("medprev-suivi");
   fond = false; afficherEtat();
 }
+function alerteAppli() {   // dans l'appli, proposer les alertes dès le premier médicament
+  const n = "Notification" in window ? Notification.permission : "denied";
+  $("pa-alertes").hidden = !APPLI || n === "denied" || (reglages.notif && n === "granted") || !patients.some(p => p.meds.length);
+}
 function afficherEtat() {
+  alerteAppli();
   const gere = "Notification" in window && "serviceWorker" in navigator, refus = gere && Notification.permission === "denied";
   const actif = gere && reglages.notif && Notification.permission === "granted";
   $("al-notif").hidden = !gere || refus;
@@ -325,6 +342,14 @@ Promise.all(["medicaments", "liste", "infos", "possibles"].map(f => fetch(f + ".
     suivre(); if (reglages.notif) activer(false); afficherEtat();
   })
   .catch(() => { $("date").textContent = "Les données n'ont pas pu être chargées. Rechargez la page." });
+if (APPLI) {
+  $("pa-titre").textContent = "Vos médicaments à surveiller";
+  $("pa-intro").textContent = "MedPrev vérifie plusieurs fois par jour s'ils manquent ou risquent de manquer. Ils restent sur cet appareil : rien n'est envoyé.";
+  $("pa-form").querySelector("label").textContent = "Suivre aussi un proche";
+  $("pa-form").querySelector("button").textContent = "Ajouter";
+  $("pa-commencer").onclick = () => { demander({ action: "ajouter_patient", nom: "Moi" }); document.querySelector(".patient input")?.focus() };
+  $("pa-notif").onclick = () => activer(true);
+}
 /* Hors connexion : le service de fond garde une copie des fichiers publics du site (voir sw.js). */
 navigator.serviceWorker?.register("sw.js").catch(() => {});
 $("q").addEventListener("input", chercher);
