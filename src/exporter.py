@@ -38,6 +38,16 @@ def declares(off):
     return e
 
 
+def par_le_nom(off, d, etats):
+    """Entrées récentes de l'ANSM, encore sans codes officiels : le calcul les relie déjà par le nom (risque vide), le site
+    doit donc les montrer aussi. Statut repris de la ligne de la même molécule, le plus grave s'il y en a plusieurs."""
+    sans = off[(off["cis"].str.strip() == "") & off["statut"].str.match("Rupture|Tension")]
+    grave = {}
+    for s in ("Tension", "Rupture"):   # le plus grave en dernier
+        grave |= dict.fromkeys(sans["cle"][sans["statut"].str.startswith(s)], s)
+    return {r.cis: grave[r.cle] for r in d.itertuples() if pd.isna(r.risque) and r.cis not in etats and r.cle in grave}
+
+
 def usages_propres():
     """{médicament: phrase de SA notice}. Jamais celle d'une autre marque : le même principe actif peut soigner autre chose."""
     vieux = json.loads(usages.CACHE.read_text(encoding="utf-8")) if usages.CACHE.exists() else {}
@@ -101,7 +111,8 @@ def main():
     u = usages_propres()
     liste = officielle(off, u, fiches.lire())
     ecrire("liste.json", liste)
-    ecrire("medicaments.json", medicaments(d, declares(off), u))
+    etats = declares(off)
+    ecrire("medicaments.json", medicaments(d, etats | par_le_nom(off, d, etats), u))
     possibles = detecteur.detecter(d, off, detecteur.lire_chutes(), detecteur.voisins_par_atc())
     ecrire("possibles.json", [{"n": x["nom"], "t": x["tous"], "u": u.get(x["cis"], ""), "r": detecteur.raisons(x), "v": "avant" in x}
                               for x in possibles])

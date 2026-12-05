@@ -70,6 +70,12 @@ def test_liste_officielle_avant_la_prevision():
 def test_statuts_par_codes_exacts():
     off = pd.DataFrame([["Arrêt de commercialisation", "1 2*"], ["Rupture de stock", "2"], ["Remise à disposition", "3"], ["Tension", ""]], columns=["statut", "cis"])
     assert exporter.declares(off) == {"1": "Arrêt", "2": "Rupture"}
+    # entrée récente sans codes officiels : le calcul l'a reliée par le nom (risque vide), le site reprend son statut
+    off2 = pd.DataFrame([["Tension d'approvisionnement", "", "hydroxychloroquine"], ["Rupture de stock", "", "trandolapril"]],
+                        columns=["statut", "cis", "cle"])
+    d = pd.DataFrame([["7", "hydroxychloroquine", float("nan")], ["8", "trandolapril", float("nan")], ["9", "trandolapril", 0.01]],
+                     columns=["cis", "cle", "risque"])
+    assert exporter.par_le_nom(off2, d, {}) == {"7": "Tension", "8": "Rupture"}
 
 
 def test_usage_de_sa_propre_notice():

@@ -115,7 +115,7 @@ function afficherPatients() {
       corps.append(b); ul.append(li);
     }
     const aj = el("div", "ajout"), lab = el("label", "", "Ajouter un médicament"), inp = el("input"), choix = el("div", "choix");
-    inp.id = lab.htmlFor = "med-" + p.id; inp.autocomplete = "off"; inp.placeholder = "Thyrozol 10";
+    inp.id = lab.htmlFor = "med-" + p.id; inp.autocomplete = "off"; inp.placeholder = "Doliprane 1000";
     proposer(inp, choix, m => demander({ action: "ajouter_med", id: p.id, cis: m.i, nom: m.n }));
     aj.append(lab, inp, choix);
     carte.append(tete, ...(p.meds.length ? [ul] : []), aj);
