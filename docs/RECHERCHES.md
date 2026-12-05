@@ -51,6 +51,12 @@ Non testées : EudraGMDP, usines non conformes en Europe (le site ne répondait 
   Sur tout l'historique, le lien est faible : 18 % des chutes correspondent à une rupture ou une tension de l'ANSM, contre 13 % pour des molécules prises au hasard (`chutes_de_ventes.py`, avant de retirer les médicaments déremboursés et ceux des épidémies). Ce détecteur n'est donc pas encore validé.
 - Molécule absente chez les voisins, avec 5 médicaments ou moins en France : le 4 décembre 2026, 21 % étaient en rupture ou tension en France quand elle manquait dans 2 pays sur 4, contre 5 % quand elle ne manquait nulle part. C'est un indice du moment, pas une prévision. Mesuré avec 4 pays ; le site public n'en utilise que 2.
 
+## Journal des signaux (depuis le 6 décembre 2026)
+
+Chaque passage sur GitHub note dans `data/journal/AAAA-MM.csv` ce que chaque source signale, avec la date : nouvelles lignes de la liste de l'ANSM (avec ses dates de début et de publication), chutes de ventes, listes de l'Espagne et de l'Italie, molécules au-dessus du seuil de risque. Une ligne par changement (début, fin, changement de statut pour l'ANSM). L'historique git date chaque ligne : on peut prouver qu'un signal a été vu avant la publication de l'ANSM.
+
+But : mesurer sur des données réelles, et non sur des simulations du passé, quelle source annonce les pénuries le plus tôt et le plus juste. `recherche/comparer_sources.py` donne, pour chaque source, la part des nouvelles entrées de l'ANSM annoncées, l'avance médiane en jours et la justesse (part de ses signaux suivis d'une entrée dans les 90 jours). Premiers chiffres utiles après quelques mois. Toute nouvelle source (presse, par exemple) s'y ajoute de la même façon.
+
 ## Pièges rencontrés
 
 - « 25 µg » était lu « 25 g » (trouvé par un test, corrigé).

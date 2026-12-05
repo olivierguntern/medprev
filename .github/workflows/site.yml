@@ -24,7 +24,7 @@ jobs:
       - run: uv sync --frozen
       - run: uv run pytest -q
       - name: Construire le site
-        run: RUPTURES_URL="https://$GITHUB_REPOSITORY_OWNER.github.io/${GITHUB_REPOSITORY#*/}/" uv run python src/construire.py --en-ligne
+        run: RUPTURES_URL="https://$GITHUB_REPOSITORY_OWNER.github.io/${GITHUB_REPOSITORY#*/}/" uv run python src/construire.py --en-ligne --journal
       - name: Enregistrer les données du jour
         run: |
           git config user.name "github-actions[bot]"

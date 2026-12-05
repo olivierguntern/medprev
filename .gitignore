@@ -28,6 +28,7 @@ __pycache__/
 !/data/usages.json
 !/data/notices.jsonl
 !/data/pharmacies.json
+!/data/journal/
 /resultats/*
 !/resultats/risques.csv
 !/resultats/chutes.json

@@ -2,6 +2,7 @@
 
   python src/construire.py              lit les listes du jour et refait public/
   python src/construire.py --en-ligne   pareil, mais refuse si les mentions légales ne sont pas remplies
+  python src/construire.py --journal    note aussi les signaux du jour dans data/journal (passage officiel seulement)
 
 Recalcule les risques avec la liste du jour. Une fois par mois, télécharge aussi les données de fond et réapprend (environ 5 minutes).
 Code de sortie 1 si la liste de l'ANSM n'a pas pu être lue depuis 3 jours : le site ne serait plus fiable.
@@ -14,6 +15,7 @@ import ansm
 import detecteur
 import exporter
 import fiches
+import journal
 import maj_donnees
 import pharmacies
 import voisins
@@ -60,6 +62,11 @@ def main():
         except OSError as e:
             print("Problème : liste des pharmacies,", e)
     exporter.main()
+    if "--journal" in sys.argv:   # seulement le passage officiel (GitHub) : un seul journal, daté par git
+        try:
+            print("Journal :", journal.noter(), "lignes ajoutées")
+        except (OSError, ValueError) as e:
+            print("Problème : journal des signaux,", e)
     jours = (datetime.now(ansm.PARIS) - ansm.lue_le()).total_seconds() / 86400
     if jours >= 3:
         sys.exit(f"Liste de l'ANSM non lue depuis {jours:.0f} jours.")
