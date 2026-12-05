@@ -31,10 +31,12 @@ def test_aucun_appel_exterieur():
 
 def test_listes_jamais_envoyees():
     """Les médicaments d'une personne sont des données de santé : les scripts ne font que lire des fichiers du site."""
-    for f, n in (("app.js", 2), ("sw.js", 1), ("alertes.js", 0), ("methode.js", 1)):
+    for f, n in (("app.js", 2), ("sw.js", 2), ("alertes.js", 0), ("methode.js", 1)):
         js = (PAGE / f).read_text(encoding="utf-8")
         assert not re.search(r"sendBeacon|XMLHttpRequest|WebSocket|method:|document\.cookie|pushManager|https?://(?!ansm)", js), f
         assert len(re.findall(r"\bfetch\(", js)) == n and "innerHTML" not in js, f
+    sw = (PAGE / "sw.js").read_text(encoding="utf-8")   # la copie hors connexion ne touche qu'aux lectures du site lui-même
+    assert 'r.method !== "GET" || new URL(r.url).origin !== location.origin) return;' in sw
 
 
 def test_html_protege():
@@ -94,7 +96,7 @@ def test_effacement_complet():
     """Droit à l'effacement : le bouton retire les deux enregistrements du navigateur et la copie de la tâche de fond."""
     js = (PAGE / "app.js").read_text(encoding="utf-8")
     corps = js[js.index("async function effacerTout"):js.index('$("pa-effacer").onclick')]
-    for x in ("removeItem(CLE)", "removeItem(CLE_ALERTES)", "unregister()", 'caches?.delete("medprev-suivi")'):
+    for x in ("removeItem(CLE)", "removeItem(CLE_ALERTES)", "unregister()", 'caches?.delete("medprev-suivi")', 'caches?.delete("medprev-hors-ligne")'):
         assert x in corps, x
     assert len(re.findall(r'localStorage\.setItem\("([^"]+)"|localStorage\.setItem\((\w+)', js)) == 2
 

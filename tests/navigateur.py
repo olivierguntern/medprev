@@ -117,6 +117,18 @@ def main():
         g.wait_for_selector("#ph-liste li")
         r.append(verifier("pharmacies de Samatan", "SAMATAN" in g.inner_text("#ph-liste")))
         r.append(verifier("rien n'est envoyé, rien ne part ailleurs", all(m == "GET" and u.startswith((base, "data:")) for m, u in appels)))
+        g.goto(base)   # hors connexion : la dernière liste téléchargée reste lisible
+        g.wait_for_selector("#a-liste li")
+        g.evaluate("navigator.serviceWorker.ready.then(() => caches.open('medprev-hors-ligne')).then(c => c.keys()).then(k => k.length)")
+        g.wait_for_timeout(1500)
+        g.context.set_offline(True)
+        g.reload()
+        g.wait_for_selector("#a-liste li")
+        hors = g.inner_text("#perime")
+        g.goto(base + "mode-d-emploi.html")
+        r.append(verifier(f"hors connexion : liste et mode d'emploi lisibles ({hors[:40]})",
+                          hors.startswith("Hors connexion") and g.locator(".partie").count() == 2))
+        g.context.set_offline(False)
         g.goto(base + "#possibles")
         g.set_viewport_size({"width": 390, "height": 800})
         r.append(verifier("pas de débordement sur téléphone", g.evaluate("document.documentElement.scrollWidth") <= 390))

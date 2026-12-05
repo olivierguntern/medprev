@@ -149,7 +149,7 @@ async function effacerTout() {
   afficherPatients(); suivre();
   try { localStorage.removeItem(CLE); localStorage.removeItem(CLE_ALERTES) } catch {}
   try { await (await navigator.serviceWorker?.getRegistration())?.unregister() } catch {}
-  try { await caches?.delete("medprev-suivi") } catch {}
+  try { await caches?.delete("medprev-suivi"); await caches?.delete("medprev-hors-ligne") } catch {}
   fond = false; afficherEtat();
   $("pa-efface").textContent = "Vos données ont été effacées de ce navigateur.";
 }
@@ -271,7 +271,8 @@ async function activer(demande) {
 async function desactiver() {
   reglages.notif = false; garder();
   const sw = await navigator.serviceWorker.getRegistration();
-  await sw?.unregister(); await caches.delete("medprev-suivi");
+  try { await sw?.periodicSync?.unregister("alertes") } catch {}   // le service reste, pour le hors connexion
+  await caches.delete("medprev-suivi");
   fond = false; afficherEtat();
 }
 function afficherEtat() {
@@ -307,8 +308,10 @@ Promise.all(["medicaments", "liste", "infos", "possibles"].map(f => fetch(f + ".
     $("date").textContent = "Surveillance et prévision des pénuries de médicaments en France. Dernière vérification le " + infos.releve + ". ";
     if (infos.q) $("fiabilite").textContent = "Les prévisions repèrent à l'avance " + infos.q[2] + " à " + infos.q[3] + " % des entrées sur la liste de l'ANSM, selon l'année.";
     const jours = Math.floor((Date.now() - new Date(infos.lu)) / 864e5);
-    $("perime").hidden = jours < 2;
-    $("perime").textContent = "Attention : les données n'ont pas été mises à jour depuis " + jours + " jours. Vérifiez sur le site de l'ANSM.";
+    const hors = !navigator.onLine;
+    $("perime").hidden = jours < 2 && !hors;
+    $("perime").textContent = hors ? "Hors connexion : données relevées le " + infos.releve + (jours >= 2 ? ", il y a " + jours + " jours. Vérifiez dès que possible sur le site de l'ANSM." : ".")
+      : "Attention : les données n'ont pas été mises à jour depuis " + jours + " jours. Vérifiez sur le site de l'ANSM.";
     const vus = new Set(), haut = meds.filter(x => !x.s && x.r >= infos.seuil).sort((a, b) => b.r - a.r)
       .filter(x => !vus.has(x.c) && vus.add(x.c));
     $("p-note").textContent = "Prévision pour " + infos.periode + (infos.calcul ? ", calculée le " + infos.calcul : "") + " : " + haut.length + " molécules à " + pct(infos.seuil)
@@ -322,4 +325,6 @@ Promise.all(["medicaments", "liste", "infos", "possibles"].map(f => fetch(f + ".
     suivre(); if (reglages.notif) activer(false); afficherEtat();
   })
   .catch(() => { $("date").textContent = "Les données n'ont pas pu être chargées. Rechargez la page." });
+/* Hors connexion : le service de fond garde une copie des fichiers publics du site (voir sw.js). */
+navigator.serviceWorker?.register("sw.js").catch(() => {});
 $("q").addEventListener("input", chercher);
