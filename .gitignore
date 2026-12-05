@@ -33,5 +33,6 @@ __pycache__/
 !/resultats/chutes.json
 !/resultats/voisins.json
 !/resultats/previsions_le.txt
+!/resultats/qualite.json
 !/resultats/fiabilite.csv
 !/resultats/sources_industrie.csv

@@ -6,10 +6,12 @@ la page, les signalements annuels jusqu'à L mois avant (11, ou plus si la liste
 avant (ou plus). L'apprentissage utilise les mêmes retards.
 Cible : le médicament, absent de la page, y apparaît dans les 3 mois.
 """
+import json
 import re
 import sys
 
 import numpy as np
+import lightgbm as lgb
 import pandas as pd
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import roc_auc_score
@@ -133,11 +135,33 @@ FAM["autres produits du laboratoire en rupture"] = ["pg_lab"]
 TOUT = m6.VARIABLES + VAR_PAGE
 
 
+# choix validés par recherche/essais.py (trois années de test) : les signalements annuels arrivent avec un an de retard
+# et n'apportent rien ; un modèle plus petit et plus régulier se trompe moins d'une année sur l'autre
+RETENUES = [v for v in TOUT if not re.match("s_|mol_|sub|lab_|marche", v)]
+REGLAGES = {"num_leaves": 8, "min_child_samples": 400, "n_estimators": 400}
+
+
+def apprendre(X, y):
+    return lgb.LGBMClassifier(**({"learning_rate": 0.04, "subsample": 0.8, "subsample_freq": 1, "colsample_bytree": 0.7, "reg_lambda": 5,
+                                  "verbose": -1, "random_state": 0, "n_jobs": 4} | REGLAGES)).fit(X, y)
+
+
+def qualite(s, y, t, cle, k=200):
+    """Justes parmi les k premiers de chaque mois, part des entrées vues, et la même chose au hasard."""
+    j = v = h = 0.0
+    mois = np.unique(t)
+    for m in mois:
+        o = np.where(t == m)[0]
+        top = o[np.argsort(-s[o], kind="stable")[:k]]
+        j, v, h = j + y[top].mean(), v + y[top].sum() / max(y[o].sum(), 1), h + y[o].mean()
+    return {"auc": round(float(roc_auc_score(y, s)), 3), "justes": round(j / len(mois), 4), "vues": round(v / len(mois), 4),
+            "hasard": round(h / len(mois), 4)}
+
+
 def main():
     p, tous, cip2cis, ventes = m6.charger_produits()
     M = m6.matrice_signalements(p, tous, cip2cis)
     O, N = matrices_page(p)
-    cles = p["cle"].to_numpy()
     dernier = int(np.where(~np.isnan(O).all(0))[0].max())   # « maintenant »
     L = max(11, dernier - (T - 1))
     S = max(5, dernier - (pd.Period(ventes["mois"].max(), "M") - MP[0]).n)
@@ -145,39 +169,36 @@ def main():
     x, xp = m6.construire(p, M, ventes, 12, L - S), variables_page(p, O, N)
     print("Mois courant :", MP[dernier], "; médicaments en rupture/tension :", int(np.nansum(O[:, dernier])))
 
-    # essai : 12 mois de prévisions, appris seulement sur ce qui était connu avant
-    d2 = dernier - 3
-    d1 = d2 - 11
-    i, t, X = tableau(p, x, xp, O, DEBUT, d1 - 3, L)
-    i2, t2, X2 = tableau(p, x, xp, O, d1, d2, L)
-    y, y2 = cible_page(N, i, t), cible_page(N, i2, t2)
-    print(f"Essai : prévisions de {MP[d1]} à {MP[d2]} ; {y2.sum()} apparitions")
-    res = {"règle : mois déjà passés sur la page": mesurer(X2["pg_passe"].to_numpy(), y2, t2, cles[i2]),
-           "règle : signalements sur 24 mois": mesurer(X2["s_24"].to_numpy(), y2, t2, cles[i2])}
-    for nom, v in (("sans la page", m6.VARIABLES), ("page seule", VAR_PAGE), ("tout", TOUT)):
-        mod = m6.apprendre(X[v], y)
-        s = mod.predict_proba(X2[v])[:, 1]
-        res[nom] = mesurer(s, y2, t2, cles[i2])
-    print(pd.DataFrame(res).T.round(3).to_string())
-    imp = pd.Series(mod.booster_.feature_importance("gain"), index=TOUT)
-    print("\nVariables les plus utiles :", (imp / imp.sum()).nlargest(10).round(3).to_dict())
+    # trois années de test, chacune apprise sur ce qui était connu avant elle ; elles servent aussi à caler les pourcentages
+    notes, sc, yc = [], [], []
+    for recul in (24, 12, 0):
+        d2 = dernier - 3 - recul
+        d1 = d2 - 11
+        i, t, X = tableau(p, x, xp, O, DEBUT, d1 - 3, L)
+        i2, t2, X2 = tableau(p, x, xp, O, d1, d2, L)
+        y2 = cible_page(N, i2, t2)
+        s = apprendre(X[RETENUES], cible_page(N, i, t)).predict_proba(X2[RETENUES])[:, 1]
+        notes.append({"annee": f"{MP[d1].strftime('%m/%Y')} à {MP[d2].strftime('%m/%Y')}", **qualite(s, y2, t2, p["cle"].to_numpy()[i2])})
+        sc.append(s)
+        yc.append(y2)
+        print(notes[-1])
     if "--ecrire" not in sys.argv:
         return
-
-    cal = LogisticRegression(C=1e6).fit(m6.logit(s), y2)
-    i, t, X = tableau(p, x, xp, O, DEBUT, d2, L)
-    mod = m6.apprendre(X[TOUT], cible_page(N, i, t))
+    cal = LogisticRegression(C=1e6).fit(m6.logit(np.concatenate(sc)), np.concatenate(yc))
+    i, t, X = tableau(p, x, xp, O, DEBUT, dernier - 3, L)
+    mod = apprendre(X[RETENUES], cible_page(N, i, t))
     i, t, X = tableau(p, x, xp, O, dernier, dernier, L)
     out = p.loc[i, ["cis", "nom", "substance", "lab", "cle", "atc"]].reset_index(drop=True)
-    out["risque"] = cal.predict_proba(m6.logit(mod.predict_proba(X[TOUT])[:, 1]))[:, 1]
-    c = pd.DataFrame(mod.booster_.predict(X[TOUT], pred_contrib=True)[:, :-1], columns=TOUT)
-    cf = pd.DataFrame({f: c[l].sum(axis=1) for f, l in FAM.items()})
+    out["risque"] = cal.predict_proba(m6.logit(mod.predict_proba(X[RETENUES])[:, 1]))[:, 1]
+    c = pd.DataFrame(mod.booster_.predict(X[RETENUES], pred_contrib=True)[:, :-1], columns=RETENUES)
+    cf = pd.DataFrame({f: c[[v for v in l if v in RETENUES]].sum(axis=1) for f, l in FAM.items() if set(l) & set(RETENUES)})
     out["raisons"] = [" ; ".join(r[r > 0.15].nlargest(2).index) for _, r in cf.iterrows()]
     # déjà en rupture : pas de prévision, on le dit
     deja = p[O[:, dernier] == 1][["cis", "nom", "substance", "lab", "cle", "atc"]].assign(risque=np.nan, raisons="")
     out = pd.concat([out.sort_values("risque", ascending=False), deja])
     out["periode"] = f"{MP[dernier + 1].strftime('%m/%Y')} à {MP[dernier + 3].strftime('%m/%Y')}"
     out.to_csv(m1.SORTIE / "risques.csv", index=False)
+    (m1.SORTIE / "qualite.json").write_text(json.dumps(notes, ensure_ascii=False, indent=1))
     print(f"{len(out)} médicaments, dont {len(deja)} déjà en rupture ou tension")
 
 

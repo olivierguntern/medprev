@@ -90,9 +90,14 @@ def main():
     possibles = detecteur.detecter(d, off, detecteur.lire_chutes(), detecteur.voisins_par_atc())
     ecrire("possibles.json", [{"n": x["nom"], "t": x["tous"], "u": u.get(x["cis"], ""), "r": detecteur.raisons(x), "v": "avant" in x}
                               for x in possibles])
-    ecrire("infos.json", [{"periode": d["periode"].iat[0], "moyenne": round(float(d["risque"].mean()), 4), "seuil": ansm.SEUIL,
+    q = json.loads((ansm.RISQUES.parent / "qualite.json").read_text()) if (ansm.RISQUES.parent / "qualite.json").exists() else []
+    ecrire("infos.json", [{"q": [min(round(200 * x["justes"]) for x in q), max(round(200 * x["justes"]) for x in q),
+                                 min(round(100 * x["vues"]) for x in q), max(round(100 * x["vues"]) for x in q)] if q else None,
+                           "periode": d["periode"].iat[0], "moyenne": round(float(d["risque"].mean()), 4), "seuil": ansm.SEUIL,
                            "lu": ansm.lue_le().isoformat(),
                            "releve": f"{ansm.lue_le():%d/%m/%Y à %H h %M}"}])
+    if (ansm.RISQUES.parent / "qualite.json").exists():
+        shutil.copy(ansm.RISQUES.parent / "qualite.json", PUBLIC / "qualite.json")
     if pharmacies.SORTIE.exists():
         shutil.copy(pharmacies.SORTIE, PUBLIC / "pharmacies.json")
     (PUBLIC / "flux.xml").write_text(flux(liste), encoding="utf-8")

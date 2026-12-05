@@ -11,6 +11,7 @@ Mesures, par mois puis en moyenne :
 import pickle
 import re
 import sys
+import unicodedata
 
 import lightgbm as lgb
 import numpy as np
@@ -104,7 +105,113 @@ def main():
     essai("page seule", b, variables=m7.VAR_PAGE + ["n_produits", "n_labos", "injectable", "mitm", "generique"])
 
 
+
+
+def arrets(b):
+    """Arrêts de vente des autres marques de la molécule : annoncés sur la liste de l'ANSM, ou effectifs d'après la base publique."""
+    p, T = b["p"], len(m7.MP)
+    A = np.full((len(p), T), np.nan, np.float32)
+    c = m7.relier(p, None, "Arrêt")
+    for j, m in enumerate(m7.MP):
+        avant = [v for d, v in c if d <= m.end_time]
+        if avant and m <= c[-1][0].to_period("M"):
+            A[:, j] = avant[-1]
+    un = np.ones((len(p), 1), np.float32)
+
+    def autres(X, g):
+        return (m6.par_groupe(X, g) - X) / np.maximum(m6.par_groupe(un, g) - 1, 1)
+
+    cip = m1.lire_bdpm("CIS_CIP_bdpm.txt", ["cis", "cip7", "lib", "st", "etat", "date", "cip13", "agr", "taux"] + list("abcd"))
+    _, tous, _, _ = m6.charger_produits()
+    compo = m1.lire_bdpm("CIS_COMPO_bdpm.txt", ["cis", "element", "code", "substance", "dosage", "ref", "nature", "lien"])
+    sa = compo[compo["nature"] == "SA"].groupby("cis")["substance"].agg(lambda x: "|".join(sorted(set(x))))
+    cle = dict(zip(tous["cis"], tous["cis"].map(sa).fillna("").map(m6.cle_mol).map(m6.retenue)))
+    cip["cle"] = cip["cis"].map(cle)
+    cip["m"] = pd.to_datetime(cip["date"], format="%d/%m/%Y", errors="coerce").dt.to_period("M")
+    E = {}
+    for nom, motif in (("arret", "arrêt"), ("lancement", "Déclaration de commercialisation")):
+        ev = cip[cip["etat"].str.contains(motif, case=False) & cip["cle"].notna() & cip["m"].notna()].drop_duplicates(["cis", "m"])
+        u = {k: i for i, k in enumerate(p["cle"].unique())}
+        G = np.zeros((len(u), T), np.float32)
+        for k, m in zip(ev["cle"], ev["m"]):
+            if k in u and 0 <= (j := (m - m7.MP[0]).n) < T:
+                G[u[k], j] += 1
+        E[nom] = m6.glisse(G, 12)[[u[k] for k in p["cle"]]] / np.maximum(p["n_produits"].to_numpy()[:, None], 1)
+    n = np.nan_to_num(np.diff(np.concatenate([np.zeros((len(p), 1)), np.nan_to_num(A)], 1)) > 0).astype(np.float32)
+    return {"arret_annonce_mol": autres(np.nan_to_num(A), p["cle"]) + np.where(np.isnan(A), np.nan, 0),
+            "arret_annonce_mol_nouv_3": autres(m6.glisse(n, 3), p["cle"]) + np.where(np.isnan(A), np.nan, 0),
+            "arret_effectif_mol_12": E["arret"], "lancement_mol_12": E["lancement"]}
+
+
+SIMPLE = [v for v in m7.TOUT if not re.match("s_|mol_|sub|lab_|marche", v)]
+FORT = {"num_leaves": 8, "min_child_samples": 400, "n_estimators": 400}
+
+
+def suite():
+    b = base()
+    plus = arrets(b)
+    essai("simple et régulier (référence)", b, variables=SIMPLE, **FORT)
+    essai("+ arrêts annoncés sur la liste", b, variables=SIMPLE, plus={k: v for k, v in plus.items() if "annonce" in k}, **FORT)
+    essai("+ arrêts et lancements de la base", b, variables=SIMPLE, plus={k: v for k, v in plus.items() if "annonce" not in k}, **FORT)
+    essai("+ tous les arrêts", b, variables=SIMPLE, plus=plus, **FORT)
+    essai("simple, plus lent", b, variables=SIMPLE, num_leaves=15, learning_rate=0.02, n_estimators=600, reg_lambda=30, colsample_bytree=0.4)
+
+
+MOTS_VIDES = {"les", "laboratoires", "laboratoire", "laboratorios", "laboratorio", "societe", "pharma", "pharmaceuticals", "pharmaceutical",
+              "industries", "industrie", "france", "sas", "gmbh", "ltd", "limited", "spa"}
+
+
+def cle_usine(bloc):
+    """Société + code postal : « STADA ARZNEIMITTEL AG ... 61118 BAD VILBEL » -> « stada|61118 »."""
+    t = unicodedata.normalize("NFKD", bloc).encode("ascii", "ignore").decode().lower()
+    l = [x.strip() for x in t.split("\n") if x.strip()]
+    mots = [w for w in re.findall(r"[a-z]+", l[0]) if len(w) > 2 and w not in MOTS_VIDES]
+    cp = re.search(r"\b\d{4,5}\b|\b\d{2}-\d{3}\b|\b[a-z]\d{2}\s?[a-z0-9]{3,4}\b", t[len(l[0]):])
+    return (mots[0] if mots else l[0][:12]) + "|" + (re.sub(r"\D", "", cp[0]) if cp else (l[-1][:15] if len(l) > 1 else ""))
+
+
+def usines(b):
+    """Part des AUTRES molécules sorties des mêmes usines qui sont sur la liste (ou y sont entrées depuis 3 mois)."""
+    import notices
+    p, O, N = b["p"], np.nan_to_num(b["O"]), np.nan_to_num(b["N"])
+    fiches = notices.lues()
+    lien = [(i, cle_usine(f)) for i, c in enumerate(p["cis"]) for f in fiches.get(c, {}).get("fab", [])]
+    u = pd.DataFrame(lien, columns=["i", "u"]).drop_duplicates()
+    u["c"] = p["cle"].to_numpy()[u["i"]]
+    nouv3 = m6.glisse(N, 3)
+    out = {}
+    for nom, A in (("usine_part", O), ("usine_nouv_3", (nouv3 > 0).astype(np.float32))):
+        tot = u.groupby("u")["i"].apply(lambda ix: A[ix.to_numpy()].sum(0))
+        n_u = u.groupby("u").size()
+        par_c = u.groupby(["u", "c"])["i"].apply(lambda ix: A[ix.to_numpy()].sum(0))
+        n_c = u.groupby(["u", "c"]).size()
+        V = np.full(A.shape, np.nan, np.float32)
+        for r in u.itertuples():
+            reste = n_u[r.u] - n_c[(r.u, r.c)]
+            if reste > 0:
+                v = (tot[r.u] - par_c[(r.u, r.c)]) / reste
+                V[r.i] = np.fmax(V[r.i], v)
+        out[nom] = V
+    nb = u.groupby("i").size()
+    connu = np.array([c in fiches for c in p["cis"]])
+    out["usines_nombre"] = np.repeat(np.where(connu, nb.reindex(range(len(p))).fillna(0).to_numpy(), np.nan)[:, None], O.shape[1], 1).astype(np.float32)
+    return out
+
+
+def suite_usines():
+    b = base()
+    plus = usines(b)
+    vu = ~np.isnan(plus["usine_part"])
+    print(f"médicaments avec au moins une usine partagée : {vu[:, 0].mean():.0%}")
+    _, _, X, y, _, _ = next(jeux(b, plus))
+    for k in ("usine_part", "usine_nouv_3"):
+        a = X[k] > 0
+        print(f"  {k} > 0 : entrée dans les 3 mois {y[a.to_numpy()].mean():.2%} contre {y[(X[k] == 0).to_numpy()].mean():.2%} ({a.mean():.0%} des lignes)")
+    essai("simple et régulier (référence)", b, variables=SIMPLE, **FORT)
+    essai("+ usines", b, variables=SIMPLE, plus=plus, **FORT)
+
+
 if __name__ == "__main__":
     if "--refaire" in sys.argv:
         CACHE.unlink(missing_ok=True)
-    main()
+    suite() if "--suite" in sys.argv else suite_usines() if "--usines" in sys.argv else main()

@@ -17,7 +17,7 @@ from usages import phrase
 
 FICHIER = RACINE / "data" / "notices.jsonl"
 PAGE = "https://base-donnees-publique.medicaments.gouv.fr/medicament/{}/extrait"
-PAUSE = 0.6      # par fil ; 2 fils
+PAUSE = 0.4      # par fil ; 3 fils : environ 3 lectures par seconde
 verrou = threading.Lock()
 
 
@@ -82,7 +82,7 @@ def collecter(cis):
         time.sleep(PAUSE)
 
     reste = [c for c in cis if c not in faites]
-    with concurrent.futures.ThreadPoolExecutor(2) as ex:
+    with concurrent.futures.ThreadPoolExecutor(3) as ex:
         list(ex.map(une, reste))
     return len(reste)
 

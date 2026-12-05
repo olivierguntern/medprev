@@ -280,13 +280,15 @@ Promise.all(["medicaments", "liste", "infos", "possibles"].map(f => fetch(f + ".
     for (const x of liste) x.nn = norme(x.n + " " + x.c);
     vocabulaire = [...new Set([...meds.map(x => x.nt), ...liste.map(x => x.nn)].flatMap(t => t.split(" ")).filter(w => w.length > 4 && !/\d/.test(w)))];
     $("date").textContent = "Surveillance et prévision des pénuries de médicaments en France. Dernière vérification le " + infos.releve + ". ";
+    if (infos.q) $("fiabilite").textContent = "Les prévisions repèrent à l'avance " + infos.q[2] + " à " + infos.q[3] + " % des entrées sur la liste de l'ANSM, selon l'année.";
     const jours = Math.floor((Date.now() - new Date(infos.lu)) / 864e5);
     $("perime").hidden = jours < 2;
     $("perime").textContent = "Attention : les données n'ont pas été mises à jour depuis " + jours + " jours. Vérifiez sur le site de l'ANSM.";
     const vus = new Set(), haut = meds.filter(x => !x.s && x.r >= infos.seuil).sort((a, b) => b.r - a.r)
       .filter(x => !vus.has(x.c) && vus.add(x.c));
     $("p-note").textContent = "Prévision pour " + infos.periode + " : " + haut.length + " molécules à " + pct(infos.seuil)
-      + " de risque ou plus. Ce calcul se trompe souvent : sur 200 médicaments jugés à risque, 5 à 10 sont entrés sur la liste de l'ANSM lors de nos tests, contre 1 à 2 au hasard. Ne faites pas de réserves, cela aggrave les pénuries.";
+      + " de risque ou plus. Ce calcul se trompe souvent" + (infos.q ? " : sur 200 médicaments jugés à risque, " + infos.q[0] + " à " + infos.q[1]
+      + " sont entrés sur la liste de l'ANSM lors de nos tests, contre 1 à 2 au hasard" : "") + ". Ne faites pas de réserves, cela aggrave les pénuries.";
     nRisque = haut.length;
     remplir($("p-liste"), $("p-plus"), haut, ligneMed, 12);
     remplir($("po-liste"), $("po-plus"), possibles, lignePossible, 12);

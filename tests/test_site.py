@@ -29,7 +29,7 @@ def test_aucun_appel_exterieur():
 
 def test_listes_jamais_envoyees():
     """Les médicaments d'une personne sont des données de santé : les scripts ne font que lire des fichiers du site."""
-    for f, n in (("app.js", 2), ("sw.js", 1), ("alertes.js", 0)):
+    for f, n in (("app.js", 2), ("sw.js", 1), ("alertes.js", 0), ("methode.js", 1)):
         js = (PAGE / f).read_text(encoding="utf-8")
         assert not re.search(r"sendBeacon|XMLHttpRequest|WebSocket|method:|document\.cookie|pushManager|https?://(?!ansm)", js), f
         assert len(re.findall(r"\bfetch\(", js)) == n and "innerHTML" not in js, f
