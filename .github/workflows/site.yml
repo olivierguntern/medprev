@@ -2,7 +2,10 @@
 name: Site
 on:
   schedule:
-    - cron: "23 6 * * *"   # 7 h 23 en hiver, 8 h 23 en été
+    # trois passages par jour : GitHub saute parfois un passage programmé ; un passage sans nouveauté ne change rien
+    - cron: "23 6 * * *"    # 7 h 23 en hiver, 8 h 23 en été
+    - cron: "47 11 * * *"
+    - cron: "17 17 * * *"
   workflow_dispatch:
   push:
     branches: [main]
