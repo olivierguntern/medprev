@@ -14,7 +14,17 @@ function ligne(etat, couleur, nom, details, lien) {
   li.append(el("span", "etat " + couleur, etat), corps);
   return li;
 }
-const ligneListe = x => ligne(...(ETATS[x.s] || [x.s, "gris"]), x.n, [x.u && "Usage : " + x.u, "Mis à jour le " + x.d], x.l);
+const jours = (a, b) => { const d = s => new Date(s.split("/").reverse().join("-")); return Math.round((d(b) - d(a)) / 864e5) };
+function ligneListe(x) {
+  const inconnu = /^(indéterminée|non prévue|non connue|inconnue)$/.test(x.rt);
+  const retour = !x.rt ? "" : x.s === "Remise" ? (x.rt.startsWith("depuis") ? "De nouveau disponible " + x.rt + "." : "")
+    : inconnu ? "Date de retour inconnue." : "Retour prévu par le laboratoire : " + x.rt + ".";
+  const lieux = [x.vi && "en pharmacie : " + x.vi, x.ho && "à l'hôpital : " + x.ho].filter(Boolean).join(" ; ");
+  const retard = x.dd && x.dp ? jours(x.dd, x.dp) : 0;
+  const dates = x.dd ? "Début : " + x.dd + (x.dp ? ". Publié par l'ANSM le " + x.dp + (retard > 7 ? ", " + retard + " jours plus tard" : "") : "") + "." : "";
+  return ligne(...(ETATS[x.s] || [x.s, "gris"]), x.n, [x.u && "Usage : " + x.u, retour, lieux && lieux[0].toUpperCase() + lieux.slice(1) + ".",
+    x.ca && "Cause : " + x.ca + ".", dates || "Mis à jour le " + x.d + "."], x.l);
+}
 function ligneMed(m) {
   const u = m.u && "Usage : " + m.u;
   if (m.s) return ligne(...ETATS[m.s.replace("*", "")], m.n, [u, "Déclaré à l'ANSM" + (m.s.endsWith("*") ? ", pour certaines boîtes seulement." : ".")]);
@@ -276,7 +286,7 @@ Promise.all(["medicaments", "liste", "infos", "possibles"].map(f => fetch(f + ".
     const vus = new Set(), haut = meds.filter(x => !x.s && x.r >= infos.seuil).sort((a, b) => b.r - a.r)
       .filter(x => !vus.has(x.c) && vus.add(x.c));
     $("p-note").textContent = "Prévision pour " + infos.periode + " : " + haut.length + " molécules à " + pct(infos.seuil)
-      + " de risque ou plus. Ce calcul se trompe souvent : sur 200 médicaments jugés à risque, 5 à 12 ont fini par manquer lors de nos tests. Ne faites pas de réserves, cela aggrave les pénuries.";
+      + " de risque ou plus. Ce calcul se trompe souvent : sur 200 médicaments jugés à risque, 5 à 10 sont entrés sur la liste de l'ANSM lors de nos tests, contre 1 à 2 au hasard. Ne faites pas de réserves, cela aggrave les pénuries.";
     nRisque = haut.length;
     remplir($("p-liste"), $("p-plus"), haut, ligneMed, 12);
     remplir($("po-liste"), $("po-plus"), possibles, lignePossible, 12);

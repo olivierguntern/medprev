@@ -11,6 +11,7 @@ import pandas as pd
 
 import ansm
 import detecteur
+import fiches
 import notices
 import pharmacies
 import usages
@@ -49,10 +50,16 @@ def medicaments(d, etats, u):
              "r": None if pd.isna(r.risque) else round(r.risque, 4), "p": r.raisons, "u": u.get(r.cis, "")} for r in d.itertuples()]
 
 
-def officielle(off, u):
-    """Liste de l'ANSM. Usage : notice d'un des médicaments cités, sinon domaine donné par l'ANSM."""
-    return [{"s": r.statut.split()[0], "d": r.date, "n": r.nom, "c": retenue(r.cle), "l": r.lien,
-             "u": next((u[c] for x in r.cis.split() if u.get(c := x.rstrip("*"))), "") or r.domaine.lower()} for r in off.itertuples()]
+def officielle(off, u, fi):
+    """Liste de l'ANSM, avec sa fiche (retour prévu, cause...). Usage : notice d'un des médicaments cités, sinon domaine de l'ANSM."""
+    out = []
+    for r in off.itertuples():
+        f = fi.get(r.lien.rsplit("/", 1)[-1], {})
+        out.append({"s": r.statut.split()[0], "d": r.date, "n": r.nom, "c": retenue(r.cle), "l": r.lien,
+                    "u": next((u[c] for x in r.cis.split() if u.get(c := x.rstrip("*"))), "") or r.domaine.lower(),
+                    "dd": f.get("debut", ""), "dp": f.get("publie", ""), "rt": f.get("retour", ""), "vi": f.get("ville", ""),
+                    "ho": f.get("hopital", ""), "ca": f.get("cause", "")})
+    return out
 
 
 def flux(liste, n=60):
@@ -77,7 +84,7 @@ def main():
     for c in ("cle", "atc"):   # les prévisions peuvent dater d'un mois : molécules et familles selon les règles du jour
         d[c] = d["cis"].map(p[c]).fillna(d[c])
     u = usages_propres()
-    liste = officielle(off, u)
+    liste = officielle(off, u, fiches.lire())
     ecrire("liste.json", liste)
     ecrire("medicaments.json", medicaments(d, declares(off), u))
     possibles = detecteur.detecter(d, off, detecteur.lire_chutes(), detecteur.voisins_par_atc())

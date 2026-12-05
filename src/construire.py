@@ -13,6 +13,7 @@ from datetime import datetime
 import ansm
 import detecteur
 import exporter
+import fiches
 import maj_donnees
 import pharmacies
 import voisins
@@ -41,7 +42,11 @@ def main():
     if "--en-ligne" in sys.argv and (f := mentions_manquantes()):
         sys.exit(f"À remplir avant la mise en ligne : {', '.join(f)}")
     PUBLIC.mkdir(parents=True, exist_ok=True)
-    ansm.situation_officielle(age_max=0)
+    off = ansm.situation_officielle(age_max=0)[0]
+    try:
+        fiches.mettre_a_jour(off)
+    except OSError as e:
+        print("Problème : fiches de l'ANSM,", e)
     for p in previsions() + voisins.mettre_a_jour():
         print("Problème :", p)
     if not pharmacies.SORTIE.exists():
