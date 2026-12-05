@@ -1,28 +1,30 @@
 # Nos recherches : ce qui marche, ce qui ne marche pas
 
-Mis au propre le 4 décembre 2026. Tout est rejouable avec les scripts de `recherche/` (`PYTHONPATH=src:recherche`).
+Mis au propre le 4 décembre 2026, complété le 5 décembre. Tout est rejouable avec les scripts de `recherche/` (`PYTHONPATH=src:recherche`).
 
 ## Ce qu'on prévoit
 
 Un médicament absent de la liste publique de l'ANSM (ruptures et tensions) y apparaît dans les 3 mois. Les premiers modèles (1 à 6) prévoyaient les signalements annuels des laboratoires : seulement 11 % finissent sur la liste publique, la cible a donc changé. La liste a été reconstituée depuis avril 2021 avec 92 copies.
 
-## Fiabilité (`fiabilite.py`)
+## Fiabilité
 
-Trois années de test. Le modèle n'apprend que sur ce qui était connu avant, avec les vrais retards de publication. Entre crochets, la marge d'erreur à 95 % (molécules tirées au sort avec remise).
+Trois années de test. Le modèle n'apprend que sur ce qui était connu avant, avec les vrais retards de publication. Modèle publié le 5 décembre 2026 (`resultats/qualite.json`, recalculé chaque mois et affiché sur le site) :
 
 | Année testée | AUC | Justes parmi les 200 premiers | Au hasard | Ruptures vues à l'avance |
 |---|---|---|---|---|
-| 2023-09 à 2024-08 | 0,72 [0,61 ; 0,82] | 3,8 % [1,5 ; 6,3] | 0,9 % | 8 % [4 ; 13] |
-| 2024-09 à 2025-08 | 0,71 [0,67 ; 0,75] | 2,5 % [1,3 ; 3,9] | 0,9 % | 5 % [2 ; 9] |
-| 2025-09 à 2026-08 | 0,83 [0,79 ; 0,88] | 6,1 % [2,1 ; 11,5] | 0,7 % | 15 % [7 ; 24] |
+| 2023-09 à 2024-08 | 0,78 | 7,3 % | 0,9 % | 13 % |
+| 2024-09 à 2025-08 | 0,81 | 2,2 % | 0,8 % | 6 % |
+| 2025-09 à 2026-08 | 0,78 | 3,0 % | 0,7 % | 7 % |
+
+Changements du 5 décembre (`recherche/essais.py`, mêmes trois années pour chaque idée) :
+- les signalements annuels des laboratoires arrivent avec un an de retard et n'apportaient rien : retirés. Le modèle est aussi plus petit et plus régulier (8 feuilles par arbre). Parmi les 30 molécules les plus à risque, 15 % de justes au lieu de 11 % ;
+- les pourcentages de risque sont calés sur les trois années de test, et plus seulement sur la meilleure.
 
 À retenir :
-- le modèle fait mieux que le hasard chaque année, 3 à 9 fois selon l'année ;
+- le modèle fait mieux que le hasard chaque année, 3 à 8 fois selon l'année ;
 - il rate la grande majorité des ruptures ;
-- les chiffres annoncés avant ce contrôle (AUC 0,83, une rupture sur cinq) venaient de la meilleure année, et d'un seul essai ;
-- une partie des variables vient du catalogue de 2026 (nombre de marques, de laboratoires). Sans elles, l'AUC perd jusqu'à 0,05 : les essais sur le passé peuvent être un peu flatteurs. Garder une copie du catalogue chaque mois réglera la question ;
-- les médicaments retirés de la vente avant 2026 manquent dans l'apprentissage ;
-- les pourcentages de risque affichés sont calés sur la dernière année de test, la meilleure : ils sont sans doute trop élevés les autres années.
+- six variables viennent du catalogue de 2026 (nombre de marques, de laboratoires, générique, intérêt thérapeutique majeur, médicaments homologues, date d'autorisation). Sans elles, l'AUC moyenne tombe de 0,79 à 0,74, mais la part de justes parmi les 200 premiers ne bouge pas (4,2 % contre 4,3 %), et elle monte la dernière année (4,5 % contre 2,8 %). L'AUC des essais sur le passé est donc sans doute un peu flatteuse, pas le classement. Garder une copie du catalogue chaque mois réglera la question ;
+- les médicaments retirés de la vente avant 2026 manquent dans l'apprentissage.
 
 ## Sources essayées
 
@@ -35,6 +37,8 @@ Trois années de test. Le modèle n'apprend que sur ce qui était connu avant, a
 | Rappels de lots aux États-Unis (openFDA, 18 202) | x1,1 | aucun |
 | Rappels de lots en France (ANSM, 233 depuis mai 2021) | x0,7 à x1,0 | aucun net : l'écart reste dans la marge d'erreur |
 | Laboratoire déjà en difficulté, autre marque de la molécule touchée | x1,7 | oui, dans le modèle |
+| Arrêts de vente des concurrents (annoncés sur la liste ou dans la base) | non mesuré seul | aucun |
+| Usines communes (notices officielles : 10 063 médicaments sur 12 352 ont une usine connue) | x1,6 quand l'usine fabrique un médicament déjà sur la liste | aucun |
 
 Non testées : EudraGMDP, usines non conformes en Europe (le site ne répondait pas) ; stocks des grossistes et des pharmacies (DP-Ruptures, Vigirupture : réservés aux professionnels) ; consultations Wikipédia (accès limité). Les ruptures américaines n'ont pas d'historique. Les faillites de laboratoires sont trop rares pour un test.
 
