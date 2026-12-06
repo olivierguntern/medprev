@@ -10,8 +10,9 @@ Lien avec les médicaments français, de trois façons :
 - EDQM : la société détient, dans le même pays, un certificat EDQM pour un principe actif ;
 - rapport : le rapport nomme le principe actif.
 Seconde source : la liste rouge de la FDA (alerte à l'importation 66-40, usines dont les produits sont bloqués à la frontière
-américaine pour non-respect des bonnes pratiques), avec la date d'ajout de chaque usine. Seules les usines encore sur la liste
-y figurent : celles qui en sont sorties manquent. Lien par les certificats EDQM, comme ci-dessus.
+américaine pour non-respect des bonnes pratiques), avec la date d'ajout de chaque usine. La page ne montre que les usines encore
+bloquées : les copies mensuelles d'archive.org (depuis 2018) font revenir celles qui en sont sorties. Lien par les certificats
+EDQM, comme ci-dessus.
 Une société qui détient beaucoup de certificats a plusieurs usines : le lien « petits fabricants » se limite aux sociétés de
 10 certificats au plus, pour viser la bonne usine.
 --liens : affiche chaque rapport et les médicaments reliés, sans mesurer.
@@ -29,26 +30,19 @@ import numpy as np
 import pandas as pd
 
 import amont
+import liste_rouge as fda
 import modele5 as m5
 import notices
 from essais import cle_usine
+from liste_rouge import PAYS
 from usa import TRADUCTIONS, simple, son
 
 SITE = "https://eudragmdp.ema.europa.eu/inspections"
 RECHERCHE = f"{SITE}/gmpc/searchGMPNonCompliance.do"
 INTERMEDIAIRE = "http://cacerts.digicert.com/DigiCertG5TLSRSA4096SHA3842021CA1-1.crt"
-PAYS = {"india": "IN", "china": "CN", "spain": "ES", "italy": "IT", "germany": "DE", "france": "FR", "portugal": "PT", "poland": "PL",
-        "netherlands": "NL", "hungary": "HU", "slovenia": "SI", "czech republic": "CZ", "czechia": "CZ", "korea, republic of": "KR",
-        "republic of korea": "KR", "taiwan": "TW", "japan": "JP", "united states": "US", "canada": "CA", "switzerland": "CH",
-        "israel": "IL", "turkey": "TR", "turkiye": "TR", "mexico": "MX", "brazil": "BR", "argentina": "AR", "pakistan": "PK",
-        "bangladesh": "BD", "united kingdom": "GB", "ireland": "IE", "belgium": "BE", "austria": "AT", "greece": "GR", "malta": "MT",
-        "cyprus": "CY", "croatia": "HR", "romania": "RO", "bulgaria": "BG", "denmark": "DK", "sweden": "SE", "finland": "FI",
-        "slovakia": "SK", "lithuania": "LT", "latvia": "LV", "estonia": "EE", "jordan": "JO", "egypt": "EG", "vietnam": "VN",
-        "viet nam": "VN", "singapore": "SG", "thailand": "TH", "indonesia": "ID", "malaysia": "MY", "south africa": "ZA", "ukraine": "UA",
-        "russian federation": "RU", "belarus": "BY", "armenia": "AM", "georgia": "GE", "iran": "IR", "saudi arabia": "SA",
-        "korea (the republic of)": "KR", "korea": "KR", "taiwan, province of china": "TW", "hong kong": "HK", "sri lanka": "LK",
-        "aruba": "AW", "dominican republic": "DO", "colombia": "CO", "chile": "CL", "peru": "PE", "australia": "AU", "new zealand": "NZ"}
-FDA_6640 = "https://www.accessdata.fda.gov/cms_ia/importalert_189.html"
+FDA_6640 = fda.URL
+CDX_6640 = ("https://web.archive.org/cdx/search/cdx?url=accessdata.fda.gov/cms_ia/importalert_189.html&from=2018&to=2026"
+            "&filter=statuscode:200&collapse=timestamp:6&fl=timestamp")
 PETIT = 10   # certificats EDQM au plus pour un « petit fabricant »
 # mots trop communs pour reconnaître une société : formes juridiques, métiers, provinces et villes de Chine et d'Inde
 COMMUNS = set("""co ltd limited private pvt public plc inc llc corp corporation company group holding holdings sa sas sarl spa srl sl slu
@@ -120,19 +114,24 @@ def rapports():
     return d
 
 
+def lire_rouge(h):
+    """Usines d'une copie de la liste rouge (lecteur du programme, src/liste_rouge.py)."""
+    d = pd.DataFrame(fda.lire(h), columns=["usine", "adresse", "code_pays", "date"])
+    d["date"] = pd.to_datetime(d["date"])
+    return d
+
+
 def liste_rouge():
-    """Usines de la liste rouge de la FDA (alerte 66-40) : nom, pays, date d'ajout (première date publiée de ses produits)."""
-    h = amont.telecharger(FDA_6640, "fda_ia_66-40.html").decode("utf-8", "replace")
-    lignes = []
-    for b in re.split(r'<div class="div-info">', h)[1:]:
-        nom = re.search(r'div-name floatleft">\s*(.*?)\s*</div>', b, re.S)
-        adr = re.search(r'<div class="clear">(.*?)</div>', b, re.S)
-        dates = pd.to_datetime(re.findall(r"Date Published\s*:\s*(\d\d/\d\d/\d{4})", b), format="%m/%d/%Y")
-        a = re.sub(r"\s+", " ", simple(adr.group(1))).strip(" ,") if adr else ""
-        pays = max((k for k in PAYS if a.endswith(k)), key=len, default=None)
-        if nom and len(dates):
-            lignes.append({"usine": nom.group(1).strip(), "adresse": a, "code_pays": PAYS.get(pays, "?"), "date": dates.min()})
-    return pd.DataFrame(lignes)
+    """Liste rouge actuelle et copies mensuelles d'archive.org depuis 2018 : les usines sorties de la liste reviennent.
+    Une usine vue dans plusieurs copies garde sa première date d'ajout."""
+    copies = [amont.telecharger(FDA_6640, "fda_ia_66-40.html")]
+    cdx = amont.telecharger(CDX_6640, "fda_ia_66-40_cdx.txt").decode().split()
+    copies += [amont.telecharger(f"https://web.archive.org/web/{ts}id_/{FDA_6640}", f"fda_ia_66-40_{ts}.html", jours=3650) for ts in cdx]
+    d = pd.concat([lire_rouge(c.decode("utf-8", "replace")) for c in copies], ignore_index=True)
+    d["cle"] = d["usine"].map(simple).str.replace(r"[^a-z0-9]", "", regex=True) + "|" + d["code_pays"]
+    d = d.sort_values("date").drop_duplicates("cle").drop(columns="cle").reset_index(drop=True)
+    print(f"Liste rouge : {len(copies)} copies, {len(d)} usines", flush=True)
+    return d
 
 
 def societe(nom):
