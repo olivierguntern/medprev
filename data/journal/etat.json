@@ -2467,7 +2467,7 @@
 },
 "dinoprostone": {
 "cle": "dinoprostone",
-"nom": "PROSTINE E2 2 mg/3 g, gel vaginal",
+"nom": "PROSTINE E2 1 mg/3 g, gel vaginal",
 "valeur": "0.0533"
 },
 "fluoxetine": {
@@ -3135,19 +3135,9 @@
 "nom": "SPORANOX 100 mg, gélule",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
-"62789435": {
-"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
-"nom": "PRIMENE 10 %, solution injectable pour perfusion",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
-},
 "62823503": {
 "cle": "ioversol",
 "nom": "OPTIJECT 350 mg d'I/mL, solution injectable ou pour perfusion",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
-},
-"63052537": {
-"cle": "adenosine",
-"nom": "ADENOSINE MEDISOL 6 mg/2 ml, solution injectable",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "63156183": {
@@ -3163,11 +3153,6 @@
 "64130871": {
 "cle": "aceclofenac",
 "nom": "ACECLOFENAC BIOGARAN 100 mg, comprimé pelliculé",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
-},
-"64421453": {
-"cle": "fibrinogene",
-"nom": "CLOTTAFACT 1,5 g, poudre et solvant pour solution injectable",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "64530520": {
@@ -3195,9 +3180,9 @@
 "nom": "NAABAK 4,9 POUR CENT, collyre en solution",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
-"66929607": {
+"66752509": {
 "cle": "pemetrexed",
-"nom": "PEMETREXED ACCORD 25 mg/mL, solution à diluer pour perfusion",
+"nom": "PEMETREXED STRAGEN 25 mg/mL, solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "67044648": {
@@ -3213,6 +3198,11 @@
 "67267195": {
 "cle": "dexmedetomidine",
 "nom": "DEXMÉDÉTOMIDINE VIATRIS 100 microgrammes/mL, solution à diluer pour perfusion",
+"valeur": "Manque aussi en ce moment : Espagne, Italie"
+},
+"67537114": {
+"cle": "adenosine",
+"nom": "ADENOSINE HIKMA 6 mg/2 mL, solution injectable",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "67984396": {
@@ -3235,9 +3225,19 @@
 "nom": "PREMINOR 5 mg/5 mg, gélule",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
+"69768123": {
+"cle": "fibrinogene",
+"nom": "FIBRYGA 1 g, poudre et solvant pour solution injectable/pour perfusion",
+"valeur": "Manque aussi en ce moment : Espagne, Italie"
+},
 "69980852": {
 "cle": "miconazole",
 "nom": "LORAMYC 50 mg, comprimé buccogingival muco-adhésif",
+"valeur": "Manque aussi en ce moment : Espagne, Italie"
+},
+"69985493": {
+"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
+"nom": "VINTENE, solution injectable pour perfusion",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 }
 },
@@ -3520,7 +3520,7 @@
 "valeur": "1"
 },
 "B05BA01": {
-"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
+"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "1"
 },
@@ -5592,7 +5592,7 @@
 "valeur": "2"
 },
 "B05BA01": {
-"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
+"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "4"
 },
