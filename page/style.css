@@ -71,6 +71,8 @@ button { font: inherit; font-size: .95rem; padding: .5rem .95rem; border: 1px so
 button:hover { border-color: var(--accent) } button:disabled { cursor: default; opacity: .65 }
 button[aria-pressed="true"], .principal { background: var(--accent); border-color: var(--accent); color: var(--sur-accent); font-weight: 700 }
 .plus { justify-self: start }
+.epidemie { background: var(--ambre-f); border: 1px solid var(--ambre); border-radius: 10px; padding: 1.1rem; gap: .5rem }
+.epidemie h2 { color: var(--ambre); font-size: 1.2rem }
 .carte, .patient { background: var(--carte); border: 1px solid var(--trait); border-radius: 10px; padding: 1.1rem }
 .duo { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1.1rem 1.5rem; align-items: start }
 .ajout { display: grid; gap: .45rem; align-content: start } .ajout > button { justify-self: start }

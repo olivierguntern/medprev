@@ -69,7 +69,7 @@
   <tr><td><span class="etat vert">De nouveau disponible</span></td><td>L'ANSM a levé la rupture ou la tension.</td></tr>
   <tr><td><span class="etat rouge">Peut-être difficile à trouver</span></td><td>Rien n'est déclaré à l'ANSM, mais un indice fait penser à une pénurie : les ventes remboursées ont été divisées par deux ou plus (étiquette rouge), ou le médicament manque en Espagne et en Italie et peu de médicaments peuvent le remplacer en France (étiquette orange).</td></tr>
   <tr><td><span class="etat ambre">Risque de manquer dans les 3 mois</span></td><td>Le calcul donne à ce médicament au moins 3 fois plus de risque que la moyenne d'entrer sur la liste de l'ANSM dans les trois mois. La ligne « Calcul » donne ce risque en clair, par exemple « environ 1 chance sur 17 ».</td></tr>
-  <tr><td><span class="etat gris">À surveiller</span></td><td>Entre 1,2 et 3 fois le risque moyen.</td></tr>
+  <tr><td><span class="etat gris">À surveiller</span></td><td>Entre 1,2 et 3 fois le risque moyen, ou médicament respiratoire pendant une alerte épidémie.</td></tr>
   <tr><td><span class="etat gris">Aucun problème connu</span></td><td>Rien sur la liste de l'ANSM, aucun indice de pénurie, et un risque proche ou en dessous de la moyenne. Cela ne garantit pas que votre pharmacie l'a en stock.</td></tr>
   <tr><td><span class="etat gris">Sans prévision</span></td><td>Pas de calcul pour ce médicament en ce moment.</td></tr>
 </tbody>
@@ -156,6 +156,7 @@
   <tr><td>ANSM, disponibilité des médicaments</td><td>Ruptures, tensions, arrêts et retours, avec dates, cause et retour prévu</td><td>Plusieurs fois par jour</td></tr>
   <tr><td>Base de données publique des médicaments</td><td>Noms, molécules, codes, génériques, médicaments d'intérêt thérapeutique majeur, usage tiré de la notice</td><td>Chaque mois</td></tr>
   <tr><td>Assurance maladie, Medic'AM</td><td>Boîtes remboursées chaque mois en pharmacie de ville</td><td>Publiées avec plusieurs mois de retard</td></tr>
+  <tr><td>Réseau Sentinelles (Inserm, Sorbonne Université)</td><td>Syndromes grippaux vus en médecine générale, pour l'alerte épidémie</td><td>Chaque semaine</td></tr>
   <tr><td>AEMPS (Espagne) et AIFA (Italie)</td><td>Médicaments qui manquent chez nos voisins</td><td>Chaque jour</td></tr>
   <tr><td>FINESS et OpenStreetMap</td><td>Adresses des pharmacies, avec horaires et site web quand ils sont connus</td><td>De temps en temps</td></tr>
   <tr><td>Internet Archive</td><td>92 anciennes copies de la liste de l'ANSM, depuis avril 2021, pour apprendre sur le passé</td><td>Une fois</td></tr>
@@ -184,6 +185,8 @@
 <p>Le nombre de laboratoires qui vendent la molécule, le statut de générique ou de médicament d'intérêt thérapeutique majeur et l'ancienneté de l'autorisation ne servent pas. Nous ne les connaissons qu'à la date d'aujourd'hui. Pour tester l'année 2023, le programme aurait vu le marché de 2026, où manquent déjà les laboratoires partis entre-temps, et les résultats étaient trop flatteurs.</p>
 <p>Les pourcentages sont calés sur trois années de test. Exemple : parmi les médicaments notés entre 3 et 5 %, environ 4 sur 100 sont bien entrés sur la liste dans les trois mois. Sur le site, ce risque s'écrit « environ 1 chance sur N » : 5 % donne 1 chance sur 20. Le risque plafonne vers 6 % : lors de ces tests, même les médicaments les mieux notés ne sont entrés sur la liste qu'environ une fois sur vingt.</p>
 
+<p id="epidemie">Alerte épidémie. Quand les syndromes grippaux (grippe, Covid et autres virus respiratoires) montent vite en France, un encadré orange s'affiche en haut de la page d'accueil. La règle : d'après le réseau Sentinelles, les 4 dernières semaines comptent au moins une fois et demie plus de cas que les 4 précédentes, au-dessus du niveau habituel. Lors de ces hausses, depuis 2021, 1 médicament respiratoire sur 20 est entré sur la liste de l'ANSM dans les trois mois suivants, contre 1 sur 90 le reste du temps. Pour les autres médicaments, l'écart est très faible : 1 sur 126 contre 1 sur 144. Les médicaments concernés (antibiotiques courants, Tamiflu, paracétamol, ibuprofène, Ventoline et Bricanyl, sirops contre la toux, cortisone par la bouche) passent alors au moins « À surveiller ». Le calcul du risque, lui, ne tient pas compte de l'épidémie : l'ajouter n'a pas amélioré ses 200 premiers.</p>
+
 <h3 id="fiabilite">5. Fiabilité mesurée</h3>
 <p>Pour chaque année de test, le programme n'apprend que sur ce qui était connu avant. Il classe ensuite les médicaments du plus au moins risqué, et on regarde combien des 200 premiers sont vraiment entrés sur la liste dans les trois mois.</p>
 <div class="large"><table>
@@ -193,7 +196,7 @@
 <p>Les prévisions font mieux que le hasard, mais elles manquent la plupart des ruptures. Ces mesures sont refaites chaque mois. Le détail est sur la page <a href="methode.html">Méthode et fiabilité</a>.</p>
 
 <h3 id="essais">6. Ce que nous avons écarté</h3>
-<p>Chaque idée est testée sur les trois mêmes années avant d'entrer dans le calcul. N'ont rien amélioré : les prix, le pays des fabricants de principe actif (Inde, Chine), les ruptures passées en Italie, les rappels de lots en France et aux États-Unis, les arrêts de vente des concurrents, les usines communes à plusieurs médicaments et les déclarations annuelles des laboratoires, publiées avec un an de retard. Le <a href="https://github.com/olivierguntern/medprev/blob/main/docs/RECHERCHES.md">journal de nos essais</a> donne les chiffres.</p>
+<p>Chaque idée est testée sur les trois mêmes années avant d'entrer dans le calcul. N'ont rien amélioré : les prix, le pays des fabricants de principe actif (Inde, Chine), les ruptures passées en Italie, les rappels de lots en France et aux États-Unis, les pénuries aux États-Unis, les importations de principes actifs, les usines déclarées non conformes en Europe ou bloquées par les États-Unis, les arrêts de vente des concurrents, les usines communes à plusieurs médicaments et les déclarations annuelles des laboratoires, publiées avec un an de retard. Le <a href="https://github.com/olivierguntern/medprev/blob/main/docs/RECHERCHES.md">journal de nos essais</a> donne les chiffres.</p>
 
 <h3 id="limites">7. Limites</h3>
 <ul>

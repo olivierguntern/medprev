@@ -11,6 +11,7 @@ import pandas as pd
 
 import ansm
 import detecteur
+import epidemie
 import fiches
 import notices
 import pharmacies
@@ -57,7 +58,8 @@ def usages_propres():
 def medicaments(d, etats, u):
     """Un enregistrement par médicament."""
     return [{"i": r.cis, "n": r.nom, "m": r.substance.lower().replace("|", " + "), "c": r.cle, "f": r.atc[:4], "s": etats.get(r.cis, ""),
-             "r": None if pd.isna(r.risque) else round(r.risque, 4), "p": r.raisons, "u": u.get(r.cis, "")} for r in d.itertuples()]
+             "r": None if pd.isna(r.risque) else round(r.risque, 4), "p": r.raisons, "u": u.get(r.cis, ""),
+             **({"e": 1} if epidemie.expose(r.atc) else {})} for r in d.itertuples()]
 
 
 def officielle(off, u, fi):
@@ -121,7 +123,7 @@ def main():
                                  min(round(100 * x["vues"]) for x in q), max(round(100 * x["vues"]) for x in q)] if q else None,
                            "periode": d["periode"].iat[0], "moyenne": round(float(d["risque"].mean()), 4), "seuil": ansm.SEUIL,
                            "lu": ansm.lue_le().isoformat(), "calcul": calcul_le(),
-                           "releve": f"{ansm.lue_le():%d/%m/%Y à %H h %M}"}])
+                           "releve": f"{ansm.lue_le():%d/%m/%Y à %H h %M}", "epi": epidemie.alerte()}])
     if (ansm.RISQUES.parent / "qualite.json").exists():
         shutil.copy(ansm.RISQUES.parent / "qualite.json", PUBLIC / "qualite.json")
     if pharmacies.SORTIE.exists():

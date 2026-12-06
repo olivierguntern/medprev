@@ -15,13 +15,8 @@ import numpy as np
 import pandas as pd
 
 import amont
+from epidemie import RESPIRATOIRE   # médicaments respiratoires : la même liste que l'alerte du site
 
-# médicaments demandés pendant les épidémies (choisis d'après leur usage, pas d'après les données)
-RESPIRATOIRE = ["J01CA", "J01CE", "J01CR", "J01DB", "J01DC", "J01DD", "J01FA", "J01FF", "J01FG", "J01MA12", "J01MA14",   # antibiotiques
-                "J05AH",   # oseltamivir
-                "N02BE01", "N02BE51", "N02BE71", "M01AE01", "M01AE51",   # paracétamol, ibuprofène
-                "R03AC02", "R03AC03", "R05",   # salbutamol, terbutaline, toux
-                "H02AB01", "H02AB02", "H02AB06", "H02AB07"]   # corticoïdes par la bouche
 DIGESTIF = ["A07CA", "A07XA04", "A07DA03", "A07BC05", "A07FA", "A03FA01", "A03FA03", "A04AA01"]
 
 

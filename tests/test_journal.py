@@ -37,3 +37,15 @@ def test_source_non_lue(tmp_path, monkeypatch):
     assert journal.noter(etat(**{"voisins:Espagne": {}}), "2026-12-06T12:47:00+01:00") == 0
     # au retour de la source, rien ne recommence non plus
     assert journal.noter(etat(**{"voisins:Espagne": plein}), "2026-12-06T17:17:00+01:00") == 0
+
+
+def test_source_ajoutee_apres_coup(tmp_path, monkeypatch):
+    """Une source ajoutée au journal après son ouverture : « deja » à son premier passage, puis « debut » comme les autres."""
+    monkeypatch.setattr(journal, "DOSSIER", tmp_path)
+    monkeypatch.setattr(journal, "ETAT", tmp_path / "etat.json")
+    journal.noter(etat(ansm={"a": "Tension"}), "2026-12-06T07:23:00+01:00")
+    rouge = {"u1": "IN", "u2": "CN"}
+    assert journal.noter(etat(ansm={"a": "Tension"}, **{"fda-liste-rouge": rouge}), "2026-12-06T12:47:00+01:00") == 2
+    assert {r["evenement"] for r in lire(tmp_path)[1:]} == {"deja"}
+    assert journal.noter(etat(ansm={"a": "Tension"}, **{"fda-liste-rouge": {**rouge, "u3": "IN"}}), "2026-12-07T07:23:00+01:00") == 1
+    assert lire(tmp_path)[-1]["evenement"] == "debut"

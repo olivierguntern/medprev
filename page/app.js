@@ -53,10 +53,12 @@ function ligneMed(m) {
   if (m.r === null && !s) return ligne("Sans prévision", "gris", m.n, [u, "Pas de calcul pour ce médicament en ce moment."]);
   const meme = liste.find(x => x.s !== "Remise" && x.c && x.c === m.c);
   // un indice d'aujourd'hui passe avant la prévision ; « aucun problème » seulement s'il n'y a vraiment rien
-  const x = m.r / infos.moyenne, [mot, c] = s ? [POSSIBLE, "ambre"] : x >= 3 ? ["Risque de manquer dans les 3 mois", "ambre"]
-    : x >= 1.2 || meme ? ["À surveiller", "gris"] : ["Aucun problème connu", "gris"];
+  const epi = m.e && infos.epi, x = m.r / infos.moyenne, [mot, c] = s ? [POSSIBLE, "ambre"] : x >= 3 ? ["Risque de manquer dans les 3 mois", "ambre"]
+    : x >= 1.2 || meme || epi ? ["À surveiller", "gris"] : ["Aucun problème connu", "gris"];
   const chance = x >= 1.2 && "Calcul : " + surN(m.r) + " d'être déclaré en rupture ou difficile à trouver d'ici " + infos.fin + ".";
-  return ligne(mot, c, m.n, [u, meme && "Attention, même molécule sur la liste de l'ANSM (" + ETATS[meme.s][2] + ") : " + meme.n, chance, x >= 1.2 && m.p && "Pourquoi : " + m.p, ...(s ? ["Non déclaré à l'ANSM.", ...s.r] : [])]);
+  return ligne(mot, c, m.n, [u, meme && "Attention, même molécule sur la liste de l'ANSM (" + ETATS[meme.s][2] + ") : " + meme.n, chance, x >= 1.2 && m.p && "Pourquoi : " + m.p,
+    epi && "Épidémie en cours" + (chance ? " : le calcul ci-dessus n'en tient pas compte. L" : " : l") + "ors des hausses passées, les médicaments de ce type sont entrés sur la liste environ " + epi.x + " fois plus souvent dans les 3 mois suivants.",
+    ...(s ? ["Non déclaré à l'ANSM.", ...s.r] : [])]);
 }
 const lignePossible = x => ligne(POSSIBLE, x.v ? "rouge" : "ambre", x.n, ["Non déclaré à l'ANSM.", x.u && "Usage : " + x.u, ...x.r]);
 function remplir(ul, bouton, lignes, faire, n) {
@@ -333,6 +335,13 @@ Promise.all(["medicaments", "liste", "infos", "possibles"].map(f => fetch(f + ".
     for (const x of liste) x.nn = norme(x.n + " " + x.c);
     vocabulaire = [...new Set([...meds.map(x => x.nt), ...liste.map(x => x.nn)].flatMap(t => t.split(" ")).filter(w => w.length > 4 && !/\d/.test(w)))];
     $("date").textContent = "Surveillance et prévision des pénuries de médicaments en France. Dernière vérification le " + infos.releve + ". ";
+    if (infos.epi) {
+      const e = infos.epi, sem = new Date(e.semaine + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long" });
+      $("epi-texte").textContent = "Grippe, Covid et autres virus respiratoires : " + e.recent + "\u00a0cas pour 100\u00a0000 habitants par semaine en moyenne sur les 4 dernières semaines, contre "
+        + e.avant + " les 4 semaines d'avant (réseau Sentinelles, semaine du " + sem + "). Lors des hausses aussi rapides depuis 2021, 1\u00a0médicament respiratoire sur\u00a0" + e.n
+        + " est entré sur la liste des ruptures dans les 3 mois suivants, contre 1\u00a0sur\u00a0" + e.n0 + " le reste du temps : antibiotiques courants, Tamiflu, paracétamol, ibuprofène, Ventoline, sirops contre la toux, cortisone. Ne faites pas de réserves : cela aggrave les pénuries.";
+      $("epidemie").hidden = false;
+    }
     if (infos.q) $("fiabilite").textContent = "Les prévisions repèrent à l'avance " + infos.q[2] + " à " + infos.q[3] + " % des entrées sur la liste de l'ANSM, selon l'année.";
     const jours = Math.floor((Date.now() - new Date(infos.lu)) / 864e5);
     const hors = !navigator.onLine;

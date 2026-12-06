@@ -16,12 +16,19 @@ Sources :
   modele             risque de la molécule au-dessus du seuil affiché (valeur = risque le plus haut de ses médicaments)
   presse:<site>      article qui cite le médicament près des mots rupture, pénurie, tension (valeur = titre ; debut = date de
                      l'article). Un article ne « finit » pas : il est gardé 120 jours dans l'état, sans ligne « fin ».
+  epidemie           alerte du site : syndromes grippaux en hausse rapide (valeur = cas des 4 dernières semaines contre les
+                     4 précédentes ; debut = lundi de la dernière semaine publiée)
+  fda-liste-rouge    usine bloquée à la frontière américaine (valeur = pays ; debut = date d'ajout donnée par la FDA). Pas de
+                     molécule ici : le lien passe par les certificats EDQM, dans recherche/usines.py.
+Une source ajoutée après l'ouverture du journal (AJOUTEES) note « deja » à son premier passage, comme au tout premier.
 """
 import csv
 import json
 from datetime import datetime, timedelta
 
 import ansm
+import epidemie
+import liste_rouge
 import presse
 import voisins
 from chemins import PUBLIC, RACINE
@@ -31,6 +38,7 @@ ETAT = DOSSIER / "etat.json"
 COLONNES = ["vu_le", "source", "evenement", "id", "cle", "nom", "valeur", "debut", "publie", "lien"]
 PRUDENCE = 20   # une source qui passe de 20 signaux ou plus à zéro n'a sans doute pas été lue : on ne note rien pour elle
 ARTICLES = timedelta(days=120)
+AJOUTEES = {"epidemie", "fda-liste-rouge"}   # sources ajoutées le 6 décembre 2026
 
 
 def lire_json(f, defaut):
@@ -73,6 +81,13 @@ def signaux():
         for p, n in pays.items():
             if n:
                 out.setdefault("voisins:" + p, {})[atc] = {"cle": cle_atc.get(atc, ""), "nom": atc, "valeur": str(n)}
+    if epidemie.SORTIE.exists():
+        e, alerte = lire_json(epidemie.SORTIE, {}), epidemie.alerte()
+        out["epidemie"] = {"syndromes-grippaux": {"cle": "", "nom": "Syndromes grippaux en hausse rapide", "valeur": f"{e['recent']} contre {e['avant']}",
+                                                  "debut": e["semaine"], "lien": "https://www.sentiweb.fr"}} if alerte else {}
+    if usines := lire_json(liste_rouge.SORTIE, {}).get("usines"):
+        out["fda-liste-rouge"] = {i: {"cle": "", "nom": u["usine"], "valeur": u["code_pays"], "debut": u["date"], "lien": liste_rouge.URL}
+                                  for i, u in usines.items()}
     for lien, a in lire_json(presse.SORTIE, {}).items():
         x = {"valeur": a["titre"], "debut": a["date"], "lien": lien}
         for cle, nom in a["cles"] or [("", "")]:   # article sans médicament reconnu : gardé pour améliorer la recherche
@@ -93,9 +108,10 @@ def comparer(avant, maintenant, vu_le, premier):
             print(f"Journal : source « {source} » vide ce passage, rien n'est noté pour elle")
             maintenant[source] = a
             continue
+        nouvelle = source in AJOUTEES and source not in avant
         for i in sorted(set(a) | set(m)):
             if i in m and i not in a:
-                ev = "deja" if premier else "debut"
+                ev = "deja" if premier or nouvelle else "debut"
             elif i in a and i not in m:
                 ev = "fin"
             elif source == "ansm" and a[i]["valeur"] != m[i]["valeur"]:

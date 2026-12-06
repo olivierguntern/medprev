@@ -17,6 +17,9 @@ Conditions lues le 4 décembre 2026. À relire avant la mise en ligne, puis une 
 | drugshortage.ch (Suisse) | ruptures en cours | **non** | lecture automatique interdite, abonnement payant |
 | Copies anciennes de la page de l'ANSM (Internet Archive) | apprentissage | seulement le tableau extrait, dans `data/ansm/historique` | celle de l'ANSM |
 | openFDA (États-Unis) | recherche | non utilisé | |
+| Réseau Sentinelles (Inserm, Sorbonne Université) | alerte épidémie | oui : moyennes des 4 dernières semaines | publié sur data.gouv.fr sans licence explicite ; citer « réseau Sentinelles, sentiweb.fr » |
+| FDA, liste rouge 66-40 (États-Unis) | journal des signaux | non affiché ; copie dans `resultats/liste_rouge.json` | domaine public (administration fédérale américaine) |
+| EudraGMDP (EMA), Eurostat Comext, OMS FluNet, EDQM | recherche | non utilisés | |
 
 Après un accord de l'Allemagne ou de la Belgique : ajouter le pays à `AUTORISES` dans `src/voisins.py` et à `tests/test_voisins.py`. Le lecteur est déjà écrit.
 

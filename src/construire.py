@@ -13,9 +13,11 @@ from datetime import datetime
 
 import ansm
 import detecteur
+import epidemie
 import exporter
 import fiches
 import journal
+import liste_rouge
 import maj_donnees
 import pharmacies
 import presse
@@ -55,7 +57,7 @@ def main():
         fiches.mettre_a_jour(off)
     except OSError as e:
         print("Problème : fiches de l'ANSM,", e)
-    for p in previsions() + voisins.mettre_a_jour():
+    for p in previsions() + voisins.mettre_a_jour() + epidemie.mettre_a_jour():
         print("Problème :", p)
     if not pharmacies.SORTIE.exists():
         try:
@@ -64,6 +66,8 @@ def main():
             print("Problème : liste des pharmacies,", e)
     exporter.main()
     if "--journal" in sys.argv:   # seulement le passage officiel (GitHub) : un seul journal, daté par git
+        for p in liste_rouge.mettre_a_jour():
+            print("Problème :", p)
         try:
             for p in presse.mettre_a_jour():
                 print("Problème : presse,", p)

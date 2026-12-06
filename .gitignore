@@ -40,3 +40,5 @@ __pycache__/
 !/resultats/modele7.json
 !/resultats/fiabilite.csv
 !/resultats/sources_industrie.csv
+!/resultats/epidemie.json
+!/resultats/liste_rouge.json
