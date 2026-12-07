@@ -1466,11 +1466,11 @@
 },
 "nexviadyme-100-mg-poudre-pour-solution-a-diluer-pour-perfusion-avalglucosidase-alfa": {
 "cle": "avalglucosidase",
-"debut": "14/02/2024",
+"debut": "01/09/2026",
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/nexviadyme-100-mg-poudre-pour-solution-a-diluer-pour-perfusion-avalglucosidase-alfa",
 "nom": "Nexviadyme 100 mg, poudre pour solution à diluer pour perfusion",
 "publie": "10/07/2026",
-"valeur": "Rupture"
+"valeur": "Tension"
 },
 "nifedipine-arrow-l-p-30-mg-comprime-pellicule-a-liberation-prolongee-nifedipine": {
 "cle": "nifedipine",
@@ -2000,6 +2000,14 @@
 "publie": "12/01/2023",
 "valeur": "Tension"
 },
+"specialites-a-base-de-temozolomide-temozolomide": {
+"cle": "temozolomide",
+"debut": "19/11/2025",
+"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-temozolomide-temozolomide",
+"nom": "Spécialités à base de témozolomide",
+"publie": "07/12/2026",
+"valeur": "Tension"
+},
 "specialites-a-base-de-venlafaxine-lp-37-5-mg-et-lp-75-mg-en-gelule-a-liberation-prolongee-venlafaxine": {
 "cle": "venlafaxine",
 "debut": "20/03/2025",
@@ -2453,12 +2461,12 @@
 "amikacine": {
 "cle": "amikacine",
 "nom": "AMIKACINE VIATRIS 50 mg/1 ml, solution injectable",
-"valeur": "0.0551"
+"valeur": "0.0535"
 },
 "bromocriptine": {
 "cle": "bromocriptine",
 "nom": "PARLODEL 2,5 mg, comprimé sécable",
-"valeur": "0.0572"
+"valeur": "0.0562"
 },
 "bumetanide": {
 "cle": "bumetanide",
@@ -2467,38 +2475,37 @@
 },
 "dinoprostone": {
 "cle": "dinoprostone",
-"nom": "PROSTINE E2 2 mg/3 g, gel vaginal",
+"nom": "PROSTINE E2 1 mg/3 g, gel vaginal",
 "valeur": "0.0533"
 },
 "fluoxetine": {
 "cle": "fluoxetine",
 "nom": "FLUOXETINE BIOGARAN 20 mg/5 ml SANS SUCRE, solution buvable édulcorée à la saccharine sodique et au cyclamate de sodium",
-"valeur": "0.0523"
-},
-"insuline glargine": {
-"cle": "insuline glargine",
-"nom": "TOUJEO 300 unités/ml DoubleStar, solution injectable en stylo prérempli",
-"valeur": "0.0504"
+"valeur": "0.0505"
 },
 "linezolide": {
 "cle": "linezolide",
 "nom": "ZYVOXID 100 mg/5 ml, granulés pour suspension buvable",
-"valeur": "0.0533"
-},
-"nifedipine": {
-"cle": "nifedipine",
-"nom": "NIFEDIPINE VIATRIS L.P. 30 mg, comprimé pelliculé à libération prolongée",
-"valeur": "0.0513"
+"valeur": "0.0514"
 },
 "ropinirole": {
 "cle": "ropinirole",
 "nom": "ROPINIROLE TEVA LP 2 mg, comprimé à libération prolongée",
-"valeur": "0.0589"
+"valeur": "0.0583"
 },
 "sotatercept": {
 "cle": "sotatercept",
 "nom": "WINREVAIR 45 mg, poudre et solvant pour solution injectable",
-"valeur": "0.0562"
+"valeur": "0.0561"
+}
+},
+"presse:lemoniteurdespharmacies.fr": {
+"https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/allergies-severes-les-stylos-anapen-de-retour-dans-les-pharmacies#adrenaline": {
+"cle": "adrenaline",
+"debut": "2026-12-07T15:20:00+01:00",
+"lien": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/allergies-severes-les-stylos-anapen-de-retour-dans-les-pharmacies",
+"nom": "anapen",
+"valeur": "Allergies sévères : les stylos Anapen de retour dans les pharmacies"
 }
 },
 "presse:lequotidiendupharmacien.fr": {
@@ -3125,29 +3132,14 @@
 "nom": "OXYTOCINE PANPHARMA 5 UI/1 ml, solution injectable",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
-"60650426": {
-"cle": "cetrorelix",
-"nom": "CETROTIDE 0,25 mg, poudre et solvant pour solution injectable",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
-},
 "62469613": {
 "cle": "itraconazole",
 "nom": "SPORANOX 100 mg, gélule",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
-"62789435": {
-"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
-"nom": "PRIMENE 10 %, solution injectable pour perfusion",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
-},
 "62823503": {
 "cle": "ioversol",
 "nom": "OPTIJECT 350 mg d'I/mL, solution injectable ou pour perfusion",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
-},
-"63052537": {
-"cle": "adenosine",
-"nom": "ADENOSINE MEDISOL 6 mg/2 ml, solution injectable",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "63156183": {
@@ -3165,11 +3157,6 @@
 "nom": "ACECLOFENAC BIOGARAN 100 mg, comprimé pelliculé",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
-"64421453": {
-"cle": "fibrinogene",
-"nom": "CLOTTAFACT 1,5 g, poudre et solvant pour solution injectable",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
-},
 "64530520": {
 "cle": "ibandronique+irinotecan",
 "nom": "BONDRONAT 6 mg, solution à diluer pour perfusion",
@@ -3183,6 +3170,11 @@
 "65639871": {
 "cle": "ivacaftor+lumacaftor",
 "nom": "ORKAMBI 100 mg/125 mg, granulés en sachet",
+"valeur": "Manque aussi en ce moment : Espagne, Italie"
+},
+"65669398": {
+"cle": "cetrorelix",
+"nom": "CEZIBOE 0,25 mg, solution injectable en seringue pré-remplie",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "65687841": {
@@ -3200,11 +3192,6 @@
 "nom": "PEMETREXED ACCORD 25 mg/mL, solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
-"67044648": {
-"cle": "palonosetron",
-"nom": "PALONOSETRON REIG JOFRE 250 microgrammes, solution injectable",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
-},
 "67179877": {
 "cle": "solifenacine+tamsulosine",
 "nom": "VECALMYS 6 mg/0,4 mg, comprimé à libération modifiée",
@@ -3213,6 +3200,16 @@
 "67267195": {
 "cle": "dexmedetomidine",
 "nom": "DEXMÉDÉTOMIDINE VIATRIS 100 microgrammes/mL, solution à diluer pour perfusion",
+"valeur": "Manque aussi en ce moment : Espagne, Italie"
+},
+"67300396": {
+"cle": "palonosetron",
+"nom": "PALONOSETRON ACCORD 250 microgrammes, solution injectable",
+"valeur": "Manque aussi en ce moment : Espagne, Italie"
+},
+"67537114": {
+"cle": "adenosine",
+"nom": "ADENOSINE HIKMA 6 mg/2 mL, solution injectable",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "67984396": {
@@ -3235,9 +3232,19 @@
 "nom": "PREMINOR 5 mg/5 mg, gélule",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
+"69768123": {
+"cle": "fibrinogene",
+"nom": "FIBRYGA 1 g, poudre et solvant pour solution injectable/pour perfusion",
+"valeur": "Manque aussi en ce moment : Espagne, Italie"
+},
 "69980852": {
 "cle": "miconazole",
 "nom": "LORAMYC 50 mg, comprimé buccogingival muco-adhésif",
+"valeur": "Manque aussi en ce moment : Espagne, Italie"
+},
+"69985493": {
+"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
+"nom": "VINTENE, solution injectable pour perfusion",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 }
 },
@@ -3520,7 +3527,7 @@
 "valeur": "1"
 },
 "B05BA01": {
-"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
+"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "1"
 },
@@ -5229,7 +5236,7 @@
 "A02BC02": {
 "cle": "pantoprazole",
 "nom": "A02BC02",
-"valeur": "11"
+"valeur": "9"
 },
 "A02BC03": {
 "cle": "lansoprazole",
@@ -5519,7 +5526,7 @@
 "B01AE07": {
 "cle": "dabigatran",
 "nom": "B01AE07",
-"valeur": "5"
+"valeur": "8"
 },
 "B01AF01": {
 "cle": "rivaroxaban",
@@ -5579,7 +5586,7 @@
 "B03XA01": {
 "cle": "epoetine alfa",
 "nom": "B03XA01",
-"valeur": "27"
+"valeur": "28"
 },
 "B05AA01": {
 "cle": "albumine",
@@ -5592,7 +5599,7 @@
 "valeur": "2"
 },
 "B05BA01": {
-"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
+"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "4"
 },
@@ -5644,6 +5651,11 @@
 "B05XA07": {
 "cle": "",
 "nom": "B05XA07",
+"valeur": "1"
+},
+"B05XA17": {
+"cle": "",
+"nom": "B05XA17",
 "valeur": "1"
 },
 "B05XA30": {
@@ -5979,7 +5991,7 @@
 "C09DA03": {
 "cle": "hydrochlorothiazide+valsartan",
 "nom": "C09DA03",
-"valeur": "12"
+"valeur": "13"
 },
 "C09DA04": {
 "cle": "hydrochlorothiazide+irbesartan",
@@ -6526,6 +6538,11 @@
 "nom": "J01FA10",
 "valeur": "1"
 },
+"J01FF01": {
+"cle": "clindamycine",
+"nom": "J01FF01",
+"valeur": "1"
+},
 "J01GB01": {
 "cle": "tobramycine",
 "nom": "J01GB01",
@@ -6809,7 +6826,7 @@
 "L01AX03": {
 "cle": "temozolomide",
 "nom": "L01AX03",
-"valeur": "12"
+"valeur": "13"
 },
 "L01BA04": {
 "cle": "pemetrexed",
@@ -7109,7 +7126,7 @@
 "L04AX04": {
 "cle": "lenalidomide",
 "nom": "L04AX04",
-"valeur": "16"
+"valeur": "17"
 },
 "L04AX05": {
 "cle": "pirfenidone",
@@ -7134,7 +7151,7 @@
 "M01AB16": {
 "cle": "aceclofenac",
 "nom": "M01AB16",
-"valeur": "1"
+"valeur": "2"
 },
 "M01AC06": {
 "cle": "meloxicam",
@@ -7354,7 +7371,7 @@
 "N02BA01": {
 "cle": "acide acetylsalicylique",
 "nom": "N02BA01",
-"valeur": "2"
+"valeur": "1"
 },
 "N02BA51": {
 "cle": "acide acetylsalicylique+acide ascorbique",
@@ -7929,7 +7946,7 @@
 "S01EE01": {
 "cle": "latanoprost",
 "nom": "S01EE01",
-"valeur": "3"
+"valeur": "4"
 },
 "S01EE04": {
 "cle": "travoprost",
