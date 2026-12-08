@@ -59,6 +59,45 @@
 "titre": "Allergies sévères : les stylos Anapen de retour dans les pharmacies",
 "vu": "2026-12-07T20:52:42+01:00"
 },
+"https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/furosemide-trois-importations-pour-tenir-jusqua-fin-juin-2027": {
+"cles": [
+[
+"furosemide",
+"furosemide"
+]
+],
+"date": "2026-12-08T11:23:00+01:00",
+"lu": true,
+"site": "lemoniteurdespharmacies.fr",
+"titre": "Furosémide : trois importations pour tenir jusqu’à fin juin 2027",
+"vu": "2026-12-08T19:42:49+01:00"
+},
+"https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/nozinan-en-tension-quelles-alternatives-proposer-au-comptoir": {
+"cles": [
+[
+"levomepromazine",
+"nozinan"
+]
+],
+"date": "2026-12-08T13:50:00+01:00",
+"lu": true,
+"site": "lemoniteurdespharmacies.fr",
+"titre": "Nozinan en tension : quelles alternatives proposer au comptoir ?",
+"vu": "2026-12-08T19:42:49+01:00"
+},
+"https://www.lemoniteurdespharmacies.fr/therapeutique/vigilances/malocide-daraprim-les-points-a-connaitre-en-cas-de-grossesse": {
+"cles": [
+[
+"pyrimethamine",
+"malocide"
+]
+],
+"date": "2026-12-08T15:40:00+01:00",
+"lu": true,
+"site": "lemoniteurdespharmacies.fr",
+"titre": "Malocide, Daraprim : les points à connaître en cas de grossesse",
+"vu": "2026-12-08T19:42:49+01:00"
+},
 "https://www.vidal.fr/actualites/38549-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-45.html": {
 "cles": [
 [
@@ -516,5 +555,87 @@
 "site": "vidal.fr",
 "titre": "Disponibilité des médicaments en ville et à l’hôpital (Semaine 49)",
 "vu": "2026-12-05T23:15:30+01:00"
+},
+"https://www.vidal.fr/actualites/38691-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-49-et-50.html": {
+"cles": [
+[
+"avalglucosidase",
+"nexviadyme"
+],
+[
+"levofolinate",
+"levofolinate"
+],
+[
+"temozolomide",
+"temozolomide"
+]
+],
+"date": "2026-12-08T00:00:00+01:00",
+"lu": true,
+"site": "vidal.fr",
+"titre": "Hôpital : état de disponibilité de plusieurs spécialités hospitalières (semaines 49 et 50)",
+"vu": "2026-12-08T19:42:49+01:00"
+},
+"https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html": {
+"cles": [
+[
+"adrenaline",
+"anapen"
+],
+[
+"aztreonam",
+"azactam"
+],
+[
+"betamethasone",
+"diprostene"
+],
+[
+"clorazepate",
+"tranxene"
+],
+[
+"diazepam",
+"diazepam"
+],
+[
+"furosemide",
+"furosemide"
+],
+[
+"gonadoreline",
+"lutrelef"
+],
+[
+"insuline glulisine",
+"insuline glulisine"
+],
+[
+"levomepromazine",
+"nozinan"
+],
+[
+"nifedipine",
+"nifedipine"
+],
+[
+"oxybuprocaine",
+"oxybuprocaine"
+],
+[
+"pyrimethamine",
+"malocide"
+],
+[
+"ropinirole",
+"ropinirole"
+]
+],
+"date": "2026-12-08T00:00:00+01:00",
+"lu": true,
+"site": "vidal.fr",
+"titre": "Disponibilité des médicaments en ville et à l’hôpital (semaines 49 et 50)",
+"vu": "2026-12-08T19:42:49+01:00"
 }
 }

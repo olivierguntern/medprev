@@ -1402,11 +1402,11 @@
 },
 "mytelase-10-mg-comprime-chlorure-dambenonium": {
 "cle": "ambenonium",
-"debut": "17/09/2026",
+"debut": "08/12/2026",
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/mytelase-10-mg-comprime-chlorure-dambenonium",
 "nom": "Mytélase 10 mg, comprimé",
 "publie": "30/09/2026",
-"valeur": "Tension"
+"valeur": "Remise"
 },
 "natulan-50-mg-gelule-procarbazine-chlorhydrate-de": {
 "cle": "procarbazine",
@@ -1894,14 +1894,6 @@
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/ropinirole-teva-0-25-mg-0-50-mg-1-mg-et-2-mg-comprimes-pellicules-ropinirole",
 "nom": "Ropinirole Teva 0,25 mg, 0,50 mg 1 mg et 2 mg, comprimés pelliculés",
 "publie": "02/08/2023",
-"valeur": "Remise"
-},
-"rovamycine-1-5-millions-ui-lyophilisat-pour-usage-parenteral-spiramycine": {
-"cle": "spiramycine",
-"debut": "08/06/2026",
-"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/rovamycine-1-5-millions-ui-lyophilisat-pour-usage-parenteral-spiramycine",
-"nom": "Rovamycine 1,5 millions UI, lyophilisat pour usage parentéral",
-"publie": "23/01/2026",
 "valeur": "Remise"
 },
 "rythmol-300-mg-comprime-pellicule-secable-propafenone-chlorhydrate-de": {
@@ -2475,7 +2467,7 @@
 },
 "dinoprostone": {
 "cle": "dinoprostone",
-"nom": "PROSTINE E2 1 mg/3 g, gel vaginal",
+"nom": "PROSTINE E2 2 mg/3 g, gel vaginal",
 "valeur": "0.0533"
 },
 "fluoxetine": {
@@ -2506,6 +2498,27 @@
 "lien": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/allergies-severes-les-stylos-anapen-de-retour-dans-les-pharmacies",
 "nom": "anapen",
 "valeur": "Allergies sévères : les stylos Anapen de retour dans les pharmacies"
+},
+"https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/furosemide-trois-importations-pour-tenir-jusqua-fin-juin-2027#furosemide": {
+"cle": "furosemide",
+"debut": "2026-12-08T11:23:00+01:00",
+"lien": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/furosemide-trois-importations-pour-tenir-jusqua-fin-juin-2027",
+"nom": "furosemide",
+"valeur": "Furosémide : trois importations pour tenir jusqu’à fin juin 2027"
+},
+"https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/nozinan-en-tension-quelles-alternatives-proposer-au-comptoir#levomepromazine": {
+"cle": "levomepromazine",
+"debut": "2026-12-08T13:50:00+01:00",
+"lien": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/nozinan-en-tension-quelles-alternatives-proposer-au-comptoir",
+"nom": "nozinan",
+"valeur": "Nozinan en tension : quelles alternatives proposer au comptoir ?"
+},
+"https://www.lemoniteurdespharmacies.fr/therapeutique/vigilances/malocide-daraprim-les-points-a-connaitre-en-cas-de-grossesse#pyrimethamine": {
+"cle": "pyrimethamine",
+"debut": "2026-12-08T15:40:00+01:00",
+"lien": "https://www.lemoniteurdespharmacies.fr/therapeutique/vigilances/malocide-daraprim-les-points-a-connaitre-en-cas-de-grossesse",
+"nom": "malocide",
+"valeur": "Malocide, Daraprim : les points à connaître en cas de grossesse"
 }
 },
 "presse:lequotidiendupharmacien.fr": {
@@ -3119,6 +3132,118 @@
 "lien": "https://www.vidal.fr/actualites/38670-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-49.html",
 "nom": "trandolapril + verapamil",
 "valeur": "Disponibilité des médicaments en ville et à l’hôpital (Semaine 49)"
+},
+"https://www.vidal.fr/actualites/38691-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-49-et-50.html#avalglucosidase": {
+"cle": "avalglucosidase",
+"debut": "2026-12-08T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38691-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-49-et-50.html",
+"nom": "nexviadyme",
+"valeur": "Hôpital : état de disponibilité de plusieurs spécialités hospitalières (semaines 49 et 50)"
+},
+"https://www.vidal.fr/actualites/38691-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-49-et-50.html#levofolinate": {
+"cle": "levofolinate",
+"debut": "2026-12-08T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38691-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-49-et-50.html",
+"nom": "levofolinate",
+"valeur": "Hôpital : état de disponibilité de plusieurs spécialités hospitalières (semaines 49 et 50)"
+},
+"https://www.vidal.fr/actualites/38691-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-49-et-50.html#temozolomide": {
+"cle": "temozolomide",
+"debut": "2026-12-08T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38691-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-49-et-50.html",
+"nom": "temozolomide",
+"valeur": "Hôpital : état de disponibilité de plusieurs spécialités hospitalières (semaines 49 et 50)"
+},
+"https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html#adrenaline": {
+"cle": "adrenaline",
+"debut": "2026-12-08T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html",
+"nom": "anapen",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 49 et 50)"
+},
+"https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html#aztreonam": {
+"cle": "aztreonam",
+"debut": "2026-12-08T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html",
+"nom": "azactam",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 49 et 50)"
+},
+"https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html#betamethasone": {
+"cle": "betamethasone",
+"debut": "2026-12-08T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html",
+"nom": "diprostene",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 49 et 50)"
+},
+"https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html#clorazepate": {
+"cle": "clorazepate",
+"debut": "2026-12-08T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html",
+"nom": "tranxene",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 49 et 50)"
+},
+"https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html#diazepam": {
+"cle": "diazepam",
+"debut": "2026-12-08T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html",
+"nom": "diazepam",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 49 et 50)"
+},
+"https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html#furosemide": {
+"cle": "furosemide",
+"debut": "2026-12-08T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html",
+"nom": "furosemide",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 49 et 50)"
+},
+"https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html#gonadoreline": {
+"cle": "gonadoreline",
+"debut": "2026-12-08T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html",
+"nom": "lutrelef",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 49 et 50)"
+},
+"https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html#insuline glulisine": {
+"cle": "insuline glulisine",
+"debut": "2026-12-08T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html",
+"nom": "insuline glulisine",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 49 et 50)"
+},
+"https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html#levomepromazine": {
+"cle": "levomepromazine",
+"debut": "2026-12-08T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html",
+"nom": "nozinan",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 49 et 50)"
+},
+"https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html#nifedipine": {
+"cle": "nifedipine",
+"debut": "2026-12-08T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html",
+"nom": "nifedipine",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 49 et 50)"
+},
+"https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html#oxybuprocaine": {
+"cle": "oxybuprocaine",
+"debut": "2026-12-08T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html",
+"nom": "oxybuprocaine",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 49 et 50)"
+},
+"https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html#pyrimethamine": {
+"cle": "pyrimethamine",
+"debut": "2026-12-08T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html",
+"nom": "malocide",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 49 et 50)"
+},
+"https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html#ropinirole": {
+"cle": "ropinirole",
+"debut": "2026-12-08T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html",
+"nom": "ropinirole",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 49 et 50)"
 }
 },
 "regle-voisins": {
@@ -3140,6 +3265,11 @@
 "62823503": {
 "cle": "ioversol",
 "nom": "OPTIJECT 350 mg d'I/mL, solution injectable ou pour perfusion",
+"valeur": "Manque aussi en ce moment : Espagne, Italie"
+},
+"63052537": {
+"cle": "adenosine",
+"nom": "ADENOSINE MEDISOL 6 mg/2 ml, solution injectable",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "63156183": {
@@ -3205,11 +3335,6 @@
 "67300396": {
 "cle": "palonosetron",
 "nom": "PALONOSETRON ACCORD 250 microgrammes, solution injectable",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
-},
-"67537114": {
-"cle": "adenosine",
-"nom": "ADENOSINE HIKMA 6 mg/2 mL, solution injectable",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "67984396": {
