@@ -6478,6 +6478,11 @@
 "nom": "J01CR05",
 "valeur": "3"
 },
+"J01DC02": {
+"cle": "cefuroxime",
+"nom": "J01DC02",
+"valeur": "1"
+},
 "J01DC04": {
 "cle": "cefaclor",
 "nom": "J01DC04",
@@ -7791,6 +7796,11 @@
 "R03DC03": {
 "cle": "montelukast",
 "nom": "R03DC03",
+"valeur": "2"
+},
+"R03DX05": {
+"cle": "omalizumab",
+"nom": "R03DX05",
 "valeur": "2"
 },
 "R03DX09": {
