@@ -344,12 +344,12 @@
 "publie": "09/06/2026",
 "valeur": "Tension"
 },
-"clomipramine-viatris-25-mg-comprime-pellicule-clomipramine-chlorhydrate-de": {
+"clomipramine-75-mg-comprime-pellicule-secable-clomipramine-chlorhydrate-de": {
 "cle": "clomipramine",
-"debut": "04/07/2025",
-"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/clomipramine-viatris-25-mg-comprime-pellicule-clomipramine-chlorhydrate-de",
-"nom": "Clomipramine Viatris 25 mg, comprimé pelliculé",
-"publie": "11/07/2025",
+"debut": "07/12/2026",
+"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/clomipramine-75-mg-comprime-pellicule-secable-clomipramine-chlorhydrate-de",
+"nom": "Clomipramine 75 mg, comprimé pelliculé sécable",
+"publie": "09/12/2026",
 "valeur": "Tension"
 },
 "clopidogrel-75-mg-comprime-pellicule-clopidogrel-hydrogenosulfate-de": {
@@ -832,6 +832,14 @@
 "publie": "08/12/2025",
 "valeur": "Tension"
 },
+"https-ansm-sante-fr-disponibilites-des-produits-de-sante-medicaments-clomipramine-viatris-25-mg-comprime-pellicule-clomipramine-chlorhydrate-de": {
+"cle": "clomipramine",
+"debut": "04/07/2025",
+"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/https-ansm-sante-fr-disponibilites-des-produits-de-sante-medicaments-clomipramine-viatris-25-mg-comprime-pellicule-clomipramine-chlorhydrate-de",
+"nom": "Clomipramine 25 mg, comprimé pelliculé",
+"publie": "11/07/2025",
+"valeur": "Tension"
+},
 "hydrocortisone-substipharm-100-mg-lyophilisat-flacon-et-solution-pour-usage-parenteral-hydrocortisone-hydrogenosuccinate-d": {
 "cle": "hydrocortisone",
 "debut": "30/06/2026",
@@ -918,6 +926,14 @@
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/iomeron-350-et-400-mg-iode-ml-solution-injectable-en-500-ml-iomeprol",
 "nom": "Ioméron 350 et 400 mg Iode/mL, solution injectable en 500 mL",
 "publie": "01/09/2023",
+"valeur": "Tension"
+},
+"isentress-400-mg-comprime-pellicule-raltegravir-potassique": {
+"cle": "raltegravir",
+"debut": "01/12/2026",
+"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/isentress-400-mg-comprime-pellicule-raltegravir-potassique",
+"nom": "Isentress 400 mg, comprimé pelliculé",
+"publie": "09/12/2026",
 "valeur": "Tension"
 },
 "ixiaro-suspension-injectable-vaccin-de-lencephalite-japonaise-inactive-adsorbe-virus-de-lencephalite-japonaise-inactive-souche-sa-14-14-2-mammifere-singe-cellules-vero": {
@@ -1754,11 +1770,11 @@
 },
 "rapamune-1-mg-ml-solution-buvable-sirolimus": {
 "cle": "sirolimus",
-"debut": "24/09/2026",
+"debut": "08/12/2026",
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/rapamune-1-mg-ml-solution-buvable-sirolimus",
 "nom": "Rapamune 1 mg/ml, solution buvable",
 "publie": "08/10/2026",
-"valeur": "Tension"
+"valeur": "Remise"
 },
 "rapibloc-20-mg-2-ml-solution-a-diluer-injectable-landiolol-chlorhydrate-de": {
 "cle": "landiolol",
@@ -2208,6 +2224,14 @@
 "publie": "27/07/2026",
 "valeur": "Remise"
 },
+"valproate-de-sodium-aguettant-400-mg-4-ml-solution-injectable-sodium-valproate-de": {
+"cle": "valproate",
+"debut": "01/12/2026",
+"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/valproate-de-sodium-aguettant-400-mg-4-ml-solution-injectable-sodium-valproate-de",
+"nom": "Valproate de sodium Aguettant 400 mg/4 ml, solution injectable",
+"publie": "09/12/2026",
+"valeur": "Tension"
+},
 "vancomycine-viatris-125-mg-poudre-pour-solution-a-diluer-pour-perfusion-vancomycine-chlorhydrate-de": {
 "cle": "",
 "debut": "07/05/2026",
@@ -2469,11 +2493,6 @@
 "cle": "dinoprostone",
 "nom": "PROSTINE E2 2 mg/3 g, gel vaginal",
 "valeur": "0.0533"
-},
-"fluoxetine": {
-"cle": "fluoxetine",
-"nom": "FLUOXETINE BIOGARAN 20 mg/5 ml SANS SUCRE, solution buvable édulcorée à la saccharine sodique et au cyclamate de sodium",
-"valeur": "0.0505"
 },
 "linezolide": {
 "cle": "linezolide",
@@ -3262,6 +3281,11 @@
 "nom": "SPORANOX 100 mg, gélule",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
+"62789435": {
+"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
+"nom": "PRIMENE 10 %, solution injectable pour perfusion",
+"valeur": "Manque aussi en ce moment : Espagne, Italie"
+},
 "62823503": {
 "cle": "ioversol",
 "nom": "OPTIJECT 350 mg d'I/mL, solution injectable ou pour perfusion",
@@ -3317,9 +3341,14 @@
 "nom": "NAABAK 4,9 POUR CENT, collyre en solution",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
-"66929607": {
+"66752509": {
 "cle": "pemetrexed",
-"nom": "PEMETREXED ACCORD 25 mg/mL, solution à diluer pour perfusion",
+"nom": "PEMETREXED STRAGEN 25 mg/mL, solution à diluer pour perfusion",
+"valeur": "Manque aussi en ce moment : Espagne, Italie"
+},
+"67044648": {
+"cle": "palonosetron",
+"nom": "PALONOSETRON REIG JOFRE 250 microgrammes, solution injectable",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "67179877": {
@@ -3330,11 +3359,6 @@
 "67267195": {
 "cle": "dexmedetomidine",
 "nom": "DEXMÉDÉTOMIDINE VIATRIS 100 microgrammes/mL, solution à diluer pour perfusion",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
-},
-"67300396": {
-"cle": "palonosetron",
-"nom": "PALONOSETRON ACCORD 250 microgrammes, solution injectable",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "67984396": {
@@ -3365,11 +3389,6 @@
 "69980852": {
 "cle": "miconazole",
 "nom": "LORAMYC 50 mg, comprimé buccogingival muco-adhésif",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
-},
-"69985493": {
-"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
-"nom": "VINTENE, solution injectable pour perfusion",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 }
 },
@@ -3404,7 +3423,7 @@
 "A02BC01": {
 "cle": "omeprazole",
 "nom": "A02BC01",
-"valeur": "5"
+"valeur": "3"
 },
 "A02BC03": {
 "cle": "lansoprazole",
@@ -3414,7 +3433,7 @@
 "A02BC05": {
 "cle": "esomeprazole",
 "nom": "A02BC05",
-"valeur": "2"
+"valeur": "3"
 },
 "A03AB06": {
 "cle": "",
@@ -3519,7 +3538,7 @@
 "A10BB12": {
 "cle": "glimepiride",
 "nom": "A10BB12",
-"valeur": "3"
+"valeur": "4"
 },
 "A10BD06": {
 "cle": "",
@@ -3555,6 +3574,11 @@
 "cle": "cholecalciferol",
 "nom": "A11CC05",
 "valeur": "4"
+},
+"A16AA01": {
+"cle": "carnitine",
+"nom": "A16AA01",
+"valeur": "1"
 },
 "A16AA07": {
 "cle": "metreleptine",
@@ -3596,11 +3620,6 @@
 "nom": "B01AC06",
 "valeur": "2"
 },
-"B01AC21": {
-"cle": "treprostinil",
-"nom": "B01AC21",
-"valeur": "1"
-},
 "B01AC24": {
 "cle": "ticagrelor",
 "nom": "B01AC24",
@@ -3614,7 +3633,7 @@
 "B01AF01": {
 "cle": "rivaroxaban",
 "nom": "B01AF01",
-"valeur": "2"
+"valeur": "1"
 },
 "B01AF02": {
 "cle": "apixaban",
@@ -3624,7 +3643,7 @@
 "B02AA02": {
 "cle": "acide tranexamique",
 "nom": "B02AA02",
-"valeur": "2"
+"valeur": "3"
 },
 "B02BB01": {
 "cle": "fibrinogene",
@@ -3644,7 +3663,7 @@
 "B03XA01": {
 "cle": "epoetine alfa",
 "nom": "B03XA01",
-"valeur": "6"
+"valeur": "8"
 },
 "B05AA01": {
 "cle": "albumine",
@@ -3652,7 +3671,7 @@
 "valeur": "1"
 },
 "B05BA01": {
-"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
+"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "1"
 },
@@ -3691,11 +3710,6 @@
 "nom": "B05XA03",
 "valeur": "1"
 },
-"B06AC02": {
-"cle": "icatibant",
-"nom": "B06AC02",
-"valeur": "1"
-},
 "C01BC03": {
 "cle": "propafenone",
 "nom": "C01BC03",
@@ -3719,7 +3733,7 @@
 "C01DA02": {
 "cle": "trinitrine",
 "nom": "C01DA02",
-"valeur": "2"
+"valeur": "3"
 },
 "C01EB10": {
 "cle": "adenosine",
@@ -3749,7 +3763,7 @@
 "C03DA01": {
 "cle": "spironolactone",
 "nom": "C03DA01",
-"valeur": "2"
+"valeur": "1"
 },
 "C04AD03": {
 "cle": "",
@@ -3829,7 +3843,7 @@
 "C09CA03": {
 "cle": "valsartan",
 "nom": "C09CA03",
-"valeur": "1"
+"valeur": "2"
 },
 "C09CA06": {
 "cle": "candesartan",
@@ -3869,7 +3883,7 @@
 "C09DA08": {
 "cle": "hydrochlorothiazide+olmesartan",
 "nom": "C09DA08",
-"valeur": "4"
+"valeur": "5"
 },
 "C09DB01": {
 "cle": "amlodipine+valsartan",
@@ -3880,6 +3894,11 @@
 "cle": "amlodipine+olmesartan",
 "nom": "C09DB02",
 "valeur": "2"
+},
+"C09DB05": {
+"cle": "amlodipine+irbesartan",
+"nom": "C09DB05",
+"valeur": "1"
 },
 "C09DX03": {
 "cle": "",
@@ -3900,6 +3919,11 @@
 "cle": "fluvastatine",
 "nom": "C10AA04",
 "valeur": "2"
+},
+"C10AA05": {
+"cle": "atorvastatine",
+"nom": "C10AA05",
+"valeur": "1"
 },
 "C10AA07": {
 "cle": "rosuvastatine",
@@ -3955,11 +3979,6 @@
 "cle": "terbinafine",
 "nom": "D01AE15",
 "valeur": "2"
-},
-"D01BA02": {
-"cle": "terbinafine",
-"nom": "D01BA02",
-"valeur": "1"
 },
 "D03BA03": {
 "cle": "",
@@ -4056,10 +4075,15 @@
 "nom": "G02CX01",
 "valeur": "1"
 },
+"G03AA07": {
+"cle": "ethinylestradiol+levonorgestrel",
+"nom": "G03AA07",
+"valeur": "1"
+},
 "G03CA03": {
 "cle": "estradiol",
 "nom": "G03CA03",
-"valeur": "9"
+"valeur": "10"
 },
 "G03DA02": {
 "cle": "",
@@ -4085,6 +4109,11 @@
 "cle": "solifenacine",
 "nom": "G04BD08",
 "valeur": "3"
+},
+"G04BD11": {
+"cle": "fesoterodine",
+"nom": "G04BD11",
+"valeur": "1"
 },
 "G04BE03": {
 "cle": "sildenafil",
@@ -4149,11 +4178,16 @@
 "J01AA02": {
 "cle": "doxycycline",
 "nom": "J01AA02",
-"valeur": "2"
+"valeur": "1"
 },
 "J01AA12": {
 "cle": "tigecycline",
 "nom": "J01AA12",
+"valeur": "1"
+},
+"J01CA04": {
+"cle": "amoxicilline",
+"nom": "J01CA04",
 "valeur": "1"
 },
 "J01CR02": {
@@ -4226,6 +4260,11 @@
 "nom": "J01FA10",
 "valeur": "6"
 },
+"J01FF01": {
+"cle": "clindamycine",
+"nom": "J01FF01",
+"valeur": "2"
+},
 "J01MA02": {
 "cle": "ciprofloxacine",
 "nom": "J01MA02",
@@ -4234,7 +4273,7 @@
 "J01MA12": {
 "cle": "levofloxacine",
 "nom": "J01MA12",
-"valeur": "6"
+"valeur": "7"
 },
 "J01MA14": {
 "cle": "moxifloxacine",
@@ -4416,11 +4455,6 @@
 "nom": "L01AD01",
 "valeur": "3"
 },
-"L01AX03": {
-"cle": "temozolomide",
-"nom": "L01AX03",
-"valeur": "1"
-},
 "L01BA01": {
 "cle": "methotrexate",
 "nom": "L01BA01",
@@ -4485,6 +4519,11 @@
 "cle": "trabectedine",
 "nom": "L01CX01",
 "valeur": "5"
+},
+"L01DB01": {
+"cle": "doxorubicine",
+"nom": "L01DB01",
+"valeur": "1"
 },
 "L01DB03": {
 "cle": "epirubicine",
@@ -4724,7 +4763,7 @@
 "M03AC09": {
 "cle": "rocuronium",
 "nom": "M03AC09",
-"valeur": "1"
+"valeur": "2"
 },
 "M04AA01": {
 "cle": "allopurinol",
@@ -4755,6 +4794,11 @@
 "cle": "alendronate+cholecalciferol",
 "nom": "M05BB03",
 "valeur": "2"
+},
+"N01AX10": {
+"cle": "propofol",
+"nom": "N01AX10",
+"valeur": "1"
 },
 "N01BA02": {
 "cle": "procaine",
@@ -4809,7 +4853,7 @@
 "N02BE01": {
 "cle": "paracetamol",
 "nom": "N02BE01",
-"valeur": "2"
+"valeur": "3"
 },
 "N02BF01": {
 "cle": "gabapentine",
@@ -4904,7 +4948,7 @@
 "N05AH03": {
 "cle": "olanzapine",
 "nom": "N05AH03",
-"valeur": "8"
+"valeur": "9"
 },
 "N05AH04": {
 "cle": "quetiapine",
@@ -4914,7 +4958,7 @@
 "N05AX08": {
 "cle": "risperidone",
 "nom": "N05AX08",
-"valeur": "14"
+"valeur": "15"
 },
 "N05AX12": {
 "cle": "aripiprazole",
@@ -4924,7 +4968,7 @@
 "N05AX13": {
 "cle": "paliperidone",
 "nom": "N05AX13",
-"valeur": "6"
+"valeur": "7"
 },
 "N05BA05": {
 "cle": "clorazepate",
@@ -5049,7 +5093,7 @@
 "N06DX01": {
 "cle": "memantine",
 "nom": "N06DX01",
-"valeur": "2"
+"valeur": "3"
 },
 "N07AX01": {
 "cle": "",
@@ -5114,7 +5158,7 @@
 "R03DX05": {
 "cle": "omalizumab",
 "nom": "R03DX05",
-"valeur": "3"
+"valeur": "4"
 },
 "R05CB16": {
 "cle": "",
@@ -5179,12 +5223,12 @@
 "S01ED51": {
 "cle": "dorzolamide+timolol",
 "nom": "S01ED51",
-"valeur": "4"
+"valeur": "5"
 },
 "S01EE01": {
 "cle": "latanoprost",
 "nom": "S01EE01",
-"valeur": "1"
+"valeur": "2"
 },
 "S01EE04": {
 "cle": "travoprost",
@@ -5724,7 +5768,7 @@
 "valeur": "2"
 },
 "B05BA01": {
-"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
+"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "4"
 },

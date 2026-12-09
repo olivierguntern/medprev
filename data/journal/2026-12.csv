@@ -1472,3 +1472,29 @@ vu_le,source,evenement,id,cle,nom,valeur,debut,publie,lien
 2026-12-08T19:43:26+01:00,presse:vidal.fr,debut,https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html#ropinirole,ropinirole,ropinirole,Disponibilité des médicaments en ville et à l’hôpital (semaines 49 et 50),2026-12-08T00:00:00+01:00,,https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html
 2026-12-08T19:43:26+01:00,regle-voisins,debut,63052537,adenosine,"ADENOSINE MEDISOL 6 mg/2 ml, solution injectable","Manque aussi en ce moment : Espagne, Italie",,,
 2026-12-08T19:43:26+01:00,regle-voisins,fin,67537114,adenosine,"ADENOSINE HIKMA 6 mg/2 mL, solution injectable","Manque aussi en ce moment : Espagne, Italie",,,
+2026-12-09T22:18:31+01:00,ansm,debut,clomipramine-75-mg-comprime-pellicule-secable-clomipramine-chlorhydrate-de,clomipramine,"Clomipramine 75 mg, comprimé pelliculé sécable",Tension,07/12/2026,09/12/2026,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/clomipramine-75-mg-comprime-pellicule-secable-clomipramine-chlorhydrate-de
+2026-12-09T22:18:31+01:00,ansm,fin,clomipramine-viatris-25-mg-comprime-pellicule-clomipramine-chlorhydrate-de,clomipramine,"Clomipramine Viatris 25 mg, comprimé pelliculé",Tension,04/07/2025,11/07/2025,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/clomipramine-viatris-25-mg-comprime-pellicule-clomipramine-chlorhydrate-de
+2026-12-09T22:18:31+01:00,ansm,debut,https-ansm-sante-fr-disponibilites-des-produits-de-sante-medicaments-clomipramine-viatris-25-mg-comprime-pellicule-clomipramine-chlorhydrate-de,clomipramine,"Clomipramine 25 mg, comprimé pelliculé",Tension,04/07/2025,11/07/2025,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/https-ansm-sante-fr-disponibilites-des-produits-de-sante-medicaments-clomipramine-viatris-25-mg-comprime-pellicule-clomipramine-chlorhydrate-de
+2026-12-09T22:18:31+01:00,ansm,debut,isentress-400-mg-comprime-pellicule-raltegravir-potassique,raltegravir,"Isentress 400 mg, comprimé pelliculé",Tension,01/12/2026,09/12/2026,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/isentress-400-mg-comprime-pellicule-raltegravir-potassique
+2026-12-09T22:18:31+01:00,ansm,change,rapamune-1-mg-ml-solution-buvable-sirolimus,sirolimus,"Rapamune 1 mg/ml, solution buvable",Remise,08/12/2026,08/10/2026,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/rapamune-1-mg-ml-solution-buvable-sirolimus
+2026-12-09T22:18:31+01:00,ansm,debut,valproate-de-sodium-aguettant-400-mg-4-ml-solution-injectable-sodium-valproate-de,valproate,"Valproate de sodium Aguettant 400 mg/4 ml, solution injectable",Tension,01/12/2026,09/12/2026,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/valproate-de-sodium-aguettant-400-mg-4-ml-solution-injectable-sodium-valproate-de
+2026-12-09T22:18:31+01:00,modele,fin,fluoxetine,fluoxetine,"FLUOXETINE BIOGARAN 20 mg/5 ml SANS SUCRE, solution buvable édulcorée à la saccharine sodique et au cyclamate de sodium",0.0505,,,
+2026-12-09T22:18:31+01:00,regle-voisins,debut,62789435,acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine,"PRIMENE 10 %, solution injectable pour perfusion","Manque aussi en ce moment : Espagne, Italie",,,
+2026-12-09T22:18:31+01:00,regle-voisins,debut,66752509,pemetrexed,"PEMETREXED STRAGEN 25 mg/mL, solution à diluer pour perfusion","Manque aussi en ce moment : Espagne, Italie",,,
+2026-12-09T22:18:31+01:00,regle-voisins,fin,66929607,pemetrexed,"PEMETREXED ACCORD 25 mg/mL, solution à diluer pour perfusion","Manque aussi en ce moment : Espagne, Italie",,,
+2026-12-09T22:18:31+01:00,regle-voisins,debut,67044648,palonosetron,"PALONOSETRON REIG JOFRE 250 microgrammes, solution injectable","Manque aussi en ce moment : Espagne, Italie",,,
+2026-12-09T22:18:31+01:00,regle-voisins,fin,67300396,palonosetron,"PALONOSETRON ACCORD 250 microgrammes, solution injectable","Manque aussi en ce moment : Espagne, Italie",,,
+2026-12-09T22:18:31+01:00,regle-voisins,fin,69985493,acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine,"VINTENE, solution injectable pour perfusion","Manque aussi en ce moment : Espagne, Italie",,,
+2026-12-09T22:18:31+01:00,voisins:Espagne,debut,A16AA01,carnitine,A16AA01,1,,,
+2026-12-09T22:18:31+01:00,voisins:Espagne,fin,B01AC21,treprostinil,B01AC21,1,,,
+2026-12-09T22:18:31+01:00,voisins:Espagne,fin,B06AC02,icatibant,B06AC02,1,,,
+2026-12-09T22:18:31+01:00,voisins:Espagne,debut,C09DB05,amlodipine+irbesartan,C09DB05,1,,,
+2026-12-09T22:18:31+01:00,voisins:Espagne,debut,C10AA05,atorvastatine,C10AA05,1,,,
+2026-12-09T22:18:31+01:00,voisins:Espagne,fin,D01BA02,terbinafine,D01BA02,1,,,
+2026-12-09T22:18:31+01:00,voisins:Espagne,debut,G03AA07,ethinylestradiol+levonorgestrel,G03AA07,1,,,
+2026-12-09T22:18:31+01:00,voisins:Espagne,debut,G04BD11,fesoterodine,G04BD11,1,,,
+2026-12-09T22:18:31+01:00,voisins:Espagne,debut,J01CA04,amoxicilline,J01CA04,1,,,
+2026-12-09T22:18:31+01:00,voisins:Espagne,debut,J01FF01,clindamycine,J01FF01,2,,,
+2026-12-09T22:18:31+01:00,voisins:Espagne,fin,L01AX03,temozolomide,L01AX03,1,,,
+2026-12-09T22:18:31+01:00,voisins:Espagne,debut,L01DB01,doxorubicine,L01DB01,1,,,
+2026-12-09T22:18:31+01:00,voisins:Espagne,debut,N01AX10,propofol,N01AX10,1,,,
