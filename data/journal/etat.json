@@ -6347,11 +6347,6 @@
 "nom": "D08AG02",
 "valeur": "4"
 },
-"D08AJ03": {
-"cle": "",
-"nom": "D08AJ03",
-"valeur": "1"
-},
 "D10AB02": {
 "cle": "",
 "nom": "D10AB02",
@@ -7270,7 +7265,7 @@
 "L04AC07": {
 "cle": "tocilizumab",
 "nom": "L04AC07",
-"valeur": "4"
+"valeur": "5"
 },
 "L04AD01": {
 "cle": "ciclosporine",
@@ -7530,7 +7525,7 @@
 "N02AB03": {
 "cle": "fentanyl",
 "nom": "N02AB03",
-"valeur": "21"
+"valeur": "22"
 },
 "N02AE01": {
 "cle": "buprenorphine",
@@ -7640,7 +7635,7 @@
 "N03AX14": {
 "cle": "levetiracetam",
 "nom": "N03AX14",
-"valeur": "16"
+"valeur": "17"
 },
 "N03AX15": {
 "cle": "zonisamide",
@@ -7650,7 +7645,7 @@
 "N03AX18": {
 "cle": "lacosamide",
 "nom": "N03AX18",
-"valeur": "19"
+"valeur": "20"
 },
 "N04BC04": {
 "cle": "ropinirole",
