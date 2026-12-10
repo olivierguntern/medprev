@@ -1499,3 +1499,818 @@ vu_le,source,evenement,id,cle,nom,valeur,debut,publie,lien
 2026-12-09T22:18:31+01:00,voisins:Espagne,debut,L01DB01,doxorubicine,L01DB01,1,,,
 2026-12-09T22:18:31+01:00,voisins:Espagne,debut,N01AX10,propofol,N01AX10,1,,,
 2026-12-10T02:46:46+01:00,voisins:Italie,fin,D08AJ03,,D08AJ03,1,,,
+2026-12-10T13:50:57+01:00,ansm,fin,methylphenidate-eg-lp-36-mg-et-54-mg-comprime-a-liberation-prolongee-methylphenidate-chlorhydrate-de,methylphenidate,"Méthylphénidate EG LP 36 mg et 54 mg, comprimé à libération prolongée",Remise,10/06/2026,13/11/2025,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/methylphenidate-eg-lp-36-mg-et-54-mg-comprime-a-liberation-prolongee-methylphenidate-chlorhydrate-de
+2026-12-10T13:50:57+01:00,ansm,debut,xurta-20-mg-et-40-mg-gelule-lisdexamfetamine-dimesilate-de,lisdexamfetamine,"Xurta 20 mg et 40 mg, gélule",Tension,23/11/2026,10/12/2026,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/xurta-20-mg-et-40-mg-gelule-lisdexamfetamine-dimesilate-de
+2026-12-10T13:50:57+01:00,epidemie,deja,syndromes-grippaux,,Syndromes grippaux en hausse rapide,137 contre 82,2026-11-30,,https://www.sentiweb.fr
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,8046255canadainc|CA,,8046255 Canada Inc.,CA,2019-10-09,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,aadivighneshchempvtltd|IN,,Aadivighnesh Chem PVT. LTD.,IN,2014-05-05,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,aartidrugsltd|IN,,Aarti Drugs Ltd,IN,2015-03-23,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,advancezincteklimited|AU,,Advance Zinctek Limited,AU,2026-01-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,aghairltd|CA,,AG Hair Ltd.,CA,2022-10-28,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,akronformulationsindiaprivatelimited|IN,,AKRON FORMULATIONS INDIA PRIVATE LIMITED,IN,2024-11-26,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,alchymarsicmsmprivatelimited|IN,,Alchymars ICM SM Private Limited,IN,2026-05-19,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,alcoholeradezapopansadecv|MX,,ALCOHOLERA DE ZAPOPAN S.A. DE C.V.,MX,2024-02-14,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,aleedainc|CA,,Aleeda Inc,CA,2012-05-29,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,allegrinispa|IT,,Allegrini Spa,IT,2024-02-14,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,almonhealthcareprivatelimited|IN,,Almon Healthcare Private Limited,IN,2026-06-09,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,amantahealthcareltd|IN,,Amanta Healthcare Ltd.,IN,2014-03-12,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,amaroscoltd|KR,,"Amaros Co., Ltd",KR,2017-08-23,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,amliontoothpastemfgsdn|MY,,AmLion Toothpaste Mfg Sdn,MY,2023-08-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,ammanpharmaceuticalindustries|JO,,AMMAN PHARMACEUTICAL INDUSTRIES,JO,2023-04-28,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,amsalchempvtltd|IN,,Amsal Chem Pvt. Ltd.,IN,2013-04-11,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,anicarepharmaceuticalspvtltd|IN,,Anicare Pharmaceuticals Pvt Ltd.,IN,2023-07-12,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,ansa|TR,,Ansa,TR,2009-09-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,aromasparaelalmasa|?,,Aromas Para El Alma S.A.,?,2024-02-29,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,arubaaloebalmnv|AW,,Aruba Aloe Balm N.V.,AW,2024-04-15,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,asadamillingcoltd|JP,,"Asada Milling Co., Ltd.",JP,2013-02-13,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,asanumacorporationsagamiharafactory|JP,,Asanuma Corporation - Sagamihara Factory,JP,2026-01-09,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,aspenbiopharmalabspvtltd|IN,,"Aspen Biopharma Labs Pvt., Ltd.",IN,2025-01-15,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,aspensasterileoperationsptyltd|ZA,,Aspen SA Sterile Operations (Pty) Ltd.,ZA,2025-02-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,astralsteritechprivateltd|IN,,Astral SteriTech Private Ltd.,IN,2023-10-26,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,attixpharmaceuticalsinc|CA,,Attix Pharmaceuticals Inc.,CA,2015-02-18,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,attixpharmaceuticalsxiamen|CN,,Attix Pharmaceuticals (Xiamen),CN,2016-05-13,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,aurolabtrust|IN,,Aurolab Trust,IN,2026-08-28,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,ausmeticsdailychemicalsguangzhoucoltd|CN,,Ausmetics Daily Chemicals (Guangzhou) Co. Ltd.,CN,2016-12-20,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,avariahealthbeautycorp|CA,,Avaria Health & Beauty Corp.,CA,2023-04-14,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,aztexenterprisesltd|CA,,Aztex Enterprises Ltd.,CA,2017-10-19,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,babikianhealthcareproductscjsc|AM,,"Babikian Healthcare Products, CJSC",AM,2026-06-22,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,babikianhealthcareproducts|AM,,BABIKIAN HEALTHCARE PRODUCTS,AM,2026-06-22,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,badrivishalchemicalspharmaceuticals|IN,,Badrivishal Chemicals & Pharmaceuticals,IN,2016-12-19,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,baoyingcountyfukangmedicalappliancecoltd|CN,,"Baoying County Fukang Medical Appliance Co., Ltd.",CN,2016-09-20,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,baroxcoltd|KR,,"Barox Co., Ltd.",KR,2018-11-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,baxterhealthcare|CA,,Baxter Healthcare,CA,2014-04-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,bbcgrouplimited|CN,,BBC Group Limited,CN,2020-09-23,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,bbcossrl|IT,,BBCOS srl,IT,2017-11-27,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,beannechemicalco|TW,,Beanne Chemical Co.,TW,2012-09-28,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,beijingrimengbiologicaltechnologycoltd|CN,,Beijing Rimeng Biological Technology Co. Ltd.,CN,2018-01-24,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,beijingshunxinmeihuabiotechnicalcoltd|CN,,"Beijing Shunxin Meihua Bio-technical Co., Ltd.",CN,2014-07-22,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,beijingtaiyangpharmaceuticalindustrycompanyltd|CN,,Beijing Taiyang Pharmaceutical Industry Company Ltd,CN,2016-04-29,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,beijingxinggulvsantechnologycoltd|CN,,"Beijing Xinggu Lvsan Technology Co., Ltd",CN,2022-08-01,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,bepharmaceuticalsprivateltd|IN,,BE Pharmaceuticals Private Ltd.,IN,2015-08-21,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,betafarmaspa|IT,,Betafarma SPA,IT,2023-08-11,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,betonesadecv|MX,,"Betone, S.A. de C.V.",MX,2024-03-11,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,bhargavaphytolabprivatelimited|IN,,Bhargava Phytolab Private Limited,IN,2024-11-15,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,bibproductionpackagingbv|NL,,BiB Production & Packaging B.V.,NL,2018-08-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,bicooyacosmeticslimited|CN,,Bicooya Cosmetics Limited,CN,2017-06-29,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,billbeautyandhealthproductsltd|CA,,Bill Beauty and Health Products Ltd.,CA,2018-07-24,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,bingbingpharmaceuticalhubeicoltd|CN,,"Bingbing Pharmaceutical (Hubei) Co., Ltd",CN,2019-08-22,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,bioasiaworldwidesdnbhd|MY,,Bioasia Worldwide Sdn Bhd,MY,2025-02-20,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,biotekindia|IN,,Biotek India,IN,2021-03-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,bjainpharmaceuticalsprivatelimited|IN,,B. JAIN PHARMACEUTICALS PRIVATE LIMITED,IN,2019-01-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,bluetechchemicalslimited|CN,,Bluetech Chemicals Limited,CN,2010-09-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,boaixindafoodcoltd|CN,,"Boai Xinda Food Co., Ltd.",CN,2010-09-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,bodywellnaturalskincareinc|CA,,Bodywell Natural Skin Care Inc.,CA,2024-02-05,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,brandsinternationalcorporation|CA,,Brands International Corporation,CA,2024-10-28,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,brassicapharmaprivateltd|IN,,Brassica Pharma Private Ltd,IN,2024-01-30,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,brsas|FR,,BR SAS,FR,2018-01-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,cantonlaboratoriesprivateltd|IN,,Canton Laboratories Private Ltd.,IN,2014-04-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,caomedicalequipmentcoltd|CN,,"CAO Medical Equipment Co., Ltd.",CN,2018-11-26,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,cartibrasbeneficiadoradeprodutosanimaisltda|BR,,Cartibras Beneficiadora De Produtos Animais Ltda,BR,2020-04-13,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,casmaracosmeticssa|ES,,"Casmara Cosmetics, S.A.",ES,2017-10-12,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,catwalkcosmeticlaboratoriesptyltd|ZA,,Catwalk Cosmetic Laboratories Pty Ltd.,ZA,2024-11-18,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,cbschemlimited|?,,CBSCHEM LIMITED,?,2013-08-31,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,cellexcinternationalinc|CA,,Cellex-C International Inc.,CA,2017-06-02,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,cellinkab|SE,,Cellink AB,SE,2021-10-22,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,centrientpharmaceuticalsindiaprivatelimited|IN,,Centrient Pharmaceuticals India Private Limited,IN,2022-11-21,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,centurionlaboratoriesprivatelimited|IN,,Centurion Laboratories Private Limited,IN,2019-03-11,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,cercikozmetikveotelekipmanlaripazarlamaicvedisticaretlimitedsirketi|TR,,Cerci Kozmetik Ve Otel Ekipmanlari Pazarlama Ic Ve Dis Ticaret Limited Sirketi,TR,2023-10-27,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,cgalimited|?,,CGA Limited,?,2019-11-21,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,changshuhuagangpharmaceuticalscoltd|CN,,"Changshu Huagang Pharmaceuticals Co., Ltd",CN,2013-09-30,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,changzhouanyuanimportexport|CN,,Changzhou Anyuan Import & Export,CN,2017-08-11,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,changzhoujintanqianyaopharmaceuticalrawmaterials|CN,,Changzhou Jintan Qianyao Pharmaceutical Raw Materials,CN,2017-05-04,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,changzhousplcompanyltd|CN,,"Changzhou SPL Company, Ltd.",CN,2009-09-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,chanyathingmedicinefactory|?,,Chan Yat Hing Medicine Factory,?,2015-12-03,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,chemlandcoltd|KR,,"Chemland Co., Ltd.",KR,2019-12-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,chengdubrilliantbiopharmaceuticalcoltd|CN,,"Chengdu Brilliant Biopharmaceutical Co., Ltd.",CN,2025-07-09,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,chengduinnovationpharmaceuticalcoltd|CN,,"CHENGDU INNOVATION PHARMACEUTICAL CO.,LTD",CN,2025-01-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,chengdushengnuobiopharmcoltd|CN,,"Chengdu Shengnuo Biopharm Co., Ltd.",CN,2026-09-19,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,chiaghltd|GR,,CHIA GH LTD.,GR,2013-05-06,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,chinaresourcessanjiumedicalpharmaceuticalcoltd|CN,,"China Resources Sanjiu Medical & Pharmaceutical Co., Ltd.",CN,2014-09-03,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,chinaresourceszizhupharmaceuticalcoltd|CN,,"China Resources Zizhu Pharmaceutical Co., Ltd.",CN,2017-03-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,chongqingimperialbiochemco|CN,,Chongqing Imperial Bio Chem Co,CN,2009-09-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,chongqinglummypharmaceuticalcoltd|CN,,Chongqing Lummy Pharmaceutical Co. Ltd.,CN,2016-04-19,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,chongqingpaiquiangagribyproductcoltd|CN,,"Chongqing Paiquiang Agribyproduct Co., Ltd",CN,2009-09-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,chunwoopharmaceuticalcoltd|KR,,"Chunwoo Pharmaceutical Co., Ltd.",KR,2023-09-22,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,cisbiobioassays|FR,,CISBIO BIOASSAYS,FR,2009-09-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,cixizhixinbirdcleancareproductcoltd|CN,,"Cixi Zhixin Bird Clean-Care Product Co., Ltd.",CN,2016-11-22,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,cloversaptyltd|ZA,,Clover S.A. (Pty)Ltd,ZA,2010-09-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,cmhpprivatelimited|IN,,CMHP Private Limited,IN,2023-03-06,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,cmicosmeticmanufacturersinc|CA,,CMI Cosmetic Manufacturers Inc.,CA,2015-09-28,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,cohesionbiotecprivatelimited|IN,,COHESION BIOTEC PRIVATE LIMITED,IN,2026-10-27,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,compagnieorisindustrielpib|FR,,Compagnie Oris Industrie Lpib,FR,2009-09-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,contacareophthalmicsdiagnostics|IN,,Contacare Ophthalmics & Diagnostics,IN,2019-02-20,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,coralpharmaceuticalsltd|?,,Coral Pharmaceuticals LTD,?,2019-09-25,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,corporativoserysisderldecv|MX,,"Corporativo Serysi, S. De R.L. De C.V.",MX,2020-01-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,cosmaceuticalresearchlabinc|CA,,Cosmaceutical Research Lab Inc.,CA,2025-03-20,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,cosmelabcoltd|KR,,Cosmelab Co Ltd,KR,2019-11-12,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,cosmeticmanufacturersaustptyltd|AU,,Cosmetic Manufacturers (Aust) Pty Ltd.,AU,2026-01-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,cosmobiocoltd|KR,,"Cosmo Bio Co., Ltd.",KR,2021-09-20,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,ctdreamcoltd|KR,,"C&T Dream Co., Ltd.",KR,2024-04-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,daburindialimited|IN,,Dabur India Limited,IN,2026-06-05,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,daitokaseikogyocoltd|JP,,"Daito Kasei Kogyo Co., Ltd.",JP,2017-10-25,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,deltalaboratoriesptyltd|AU,,Delta Laboratories Pty Ltd,AU,2017-09-28,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,dentalkosmetikgmbhcokg|DE,,Dental-Kosmetik GmbH & Co. KG,DE,2020-01-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,deqingjiaroudailychemicalcoltd|CN,,"Deqing Jiarou Daily Chemical Co., Ltd",CN,2024-02-13,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,dermamealcoltd|KR,,"DERMAMEAL CO., LTD.",KR,2019-07-19,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,dermapharmas|DK,,DermaPharm A/S,DK,2020-03-09,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,deservinghealthinternationalcorp|CA,,Deserving Health International Corp,CA,2017-11-02,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,dibarnutricionalsderldecv|MX,,Dibar Nutricional S. de R.L. de C.V.,MX,2020-11-06,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,diorakimyasanayiveticaretlimitedsirketi|TR,,Diora Kimya Sanayi ve Ticaret Limited Sirketi,TR,2024-10-16,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,dongguanjervayindustrialcoltd|CN,,"Dongguan Jervay Industrial Co.,LTD",CN,2023-01-19,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,drretterecretterwladyslaw|PL,,Dr Retter Ec Retter Wladyslaw,PL,2022-03-04,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,dyserssal|ES,,Dysers S.A.L.,ES,2009-09-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,eksamillssadecv|MX,,Eksa Mills S.A. de C.V.,MX,2022-08-16,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,emcurepharmaceuticalslimited|IN,,Emcure Pharmaceuticals Limited,IN,2015-07-13,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,engeneicpty|AU,,ENGENEIC PTY,AU,2026-12-01,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,enpranicoltd|KR,,"Enprani Co., Ltd.",KR,2019-07-15,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,enviroservechemicalscleanersltd|CA,,EnviroServe Chemicals & Cleaners Ltd.,CA,2024-04-01,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,erkulkozmetiksanayiveticaretas|TR,,Erkul Kozmetik Sanayi ve Ticaret A.S.,TR,2026-03-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,essndglobal|IN,,ESSND GLOBAL,IN,2020-01-31,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,estercoltd|KR,,"Ester Co., Ltd.",KR,2024-02-20,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,europharmaconceptslimited|IE,,Europharma Concepts Limited,IE,2018-02-22,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,everlaanorganicsinc|CA,,Everlaan Organics Inc,CA,2025-05-23,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,excelvision|FR,,Excel Vision,FR,2026-04-27,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,fancystageunipessoallda|PT,,"FANCYSTAGE, UNIPESSOAL, LDA.",PT,2023-05-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,farmaquimiasadecv|MX,,Farma Quimia S.A. de C.V.,MX,2012-02-23,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,feifahmedicalmanufacturingpteltd|SG,,Fei Fah Medical Manufacturing Pte. Ltd.,SG,2026-11-06,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,fercypersonalcareproductscoltd|CN,,"Fercy Personal Care Products Co., Ltd",CN,2012-05-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,ficosotaltd|BG,,FICOSOTA LTD,BG,2020-01-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,firsoncoltd|KR,,"Firson Co., Ltd.",KR,2017-05-11,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,firstchamcoltd|KR,,"FirstCham Co., Ltd.",KR,2024-03-25,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,fleminglaboratorieslimited|IN,,Fleming Laboratories Limited,IN,2017-10-20,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,flowchempharmaprivatelimited|IN,,Flowchem Pharma Private Limited,IN,2026-01-22,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,foshanbioursbiosciencescoltd|CN,,"Foshan Biours Biosciences Co., Ltd.",CN,2020-10-22,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,foshanflyingmedicalproductscoltd|CN,,"Foshan Flying Medical Products Co., Ltd.",CN,2017-05-23,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,foshanjinxiongtechnologycoltd|CN,,"Foshan Jinxiong Technology Co., Ltd.",CN,2018-02-14,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,foshanmiweicosmeticscoltd|CN,,"Foshan Miwei Cosmetics Co., Ltd.",CN,2026-02-13,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,foshanyiyinghygieneproductscoltd|CN,,"Foshan Yiying Hygiene Products Co., Ltd",CN,2025-08-27,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,friendsuniontianjinenterprisesltd|CN,,FriendsUnion(Tianjin) enterprises ltd.,CN,2010-09-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,furleybioextractssdnbhd|MY,,Furley Bioextracts SDN BHD,MY,2021-05-07,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,fuzhoudifengbiotechcoltd|CN,,"Fuzhou Difeng Bio-Tech Co., Ltd.",CN,2023-08-31,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,geminipackagingltd|CA,,Gemini Packaging Ltd.,CA,2015-12-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,gfaproductionxiamencoltd|CN,,"GFA Production Xiamen Co., Ltd.",CN,2024-06-12,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,glandchemicalsprivatelimited|IN,,Gland Chemicals Private Limited,IN,2018-08-01,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,glenmarkpharmaceuticalslimited|IN,,Glenmark Pharmaceuticals Limited,IN,2022-10-25,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,glicerinasindustrialessadecv|MX,,"Glicerinas Industriales, S.A de C.V",MX,2024-01-16,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,glintcosmeticsprivateltd|IN,,Glint Cosmetics Private Ltd,IN,2019-04-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,globalcosmeticschinacompanylimited|CN,,Global Cosmetics (China) Company Limited,CN,2024-02-16,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,globalpharmahealthcareprivatelimited|IN,,Global Pharma Healthcare Private Limited,IN,2023-01-03,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,globaltreatsrl|RO,,Global Treat Srl,RO,2020-03-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,greencrosscorpeumseongplant|KR,,Green Cross Corp_Eumseong Plant,KR,2021-12-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,greenpharmaceuticalcoltd|KR,,"Green Pharmaceutical Co., Ltd.",KR,2023-07-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,guangdongbangzemedicinecoltd|CN,,"Guangdong Bangze Medicine Co., Ltd",CN,2026-08-07,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,guangdongpharmaceuticalfactory1|CN,,Guangdong Pharmaceutical Factory #1,CN,2009-09-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,guangdongrenheguozhuangbiotechnologycoltd|CN,,"Guangdong Renhe Guozhuang Biotechnology Co., Ltd.",CN,2025-11-12,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,guangdongzhanjiangjiminpharmaceuticalcoltd|CN,,"Guangdong Zhanjiang Jimin Pharmaceutical Co., Ltd.",CN,2017-08-21,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,guangxiyulinpharmaceuticalgroupcoltd|CN,,Guangxi Yulin Pharmaceutical Group Co. Ltd.,CN,2025-09-26,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,guangzhoubaiyunshanpharmaceuticalcoltd|CN,,"Guangzhou Baiyunshan Pharmaceutical Co., Ltd.",CN,2017-10-25,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,guangzhoufantesybiotechnologycoltd|CN,,"Guangzhou Fantesy Biotechnology Co., Ltd.",CN,2026-11-25,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,guangzhoufouresscientificcoltd|CN,,"Guangzhou Four E's Scientific Co., Ltd",CN,2024-10-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,guangzhouhaishibiologicaltechnologycoltd|CN,,"Guangzhou Haishi Biological Technology Co., Ltd.",CN,2016-03-14,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,guangzhoutincimaterialstechnologycoltd|CN,,"Guangzhou Tinci Materials Technology Co., Ltd.",CN,2019-11-27,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,gulfpharmaceuticalindustriesjulphar|?,,Gulf Pharmaceutical Industries - Julphar,?,2012-01-31,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,gulsahuretimkozmetiksanayianonimsirketi|TR,,Gulsah Uretim Kozmetik Sanayi Anonim Sirketi,TR,2021-03-29,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,hampshirechemicalsltd|GB,,"Hampshire Chemicals, Ltd.",GB,2009-09-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,hanbulcosmeticscoltd|KR,,"Hanbul Cosmetics Co., Ltd",KR,2018-03-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,handockcosmeticscoltd|KR,,"Handock Cosmetics Co., Ltd.",KR,2023-07-24,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,hangzhoubadidailyusechemicalcompany|CN,,Hangzhou Badi Daily Use Chemical Company,CN,2019-07-30,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,hangzhouglamcosbiotechcoltd|CN,,"Hangzhou Glamcos Biotech Co., Ltd.",CN,2024-09-30,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,hangzhouguoguangtouringcommoditycoltd|CN,,"Hangzhou Guoguang Touring Commodity Co.,Ltd.",CN,2018-10-05,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,hangzhouhuijibiotechnologycoltd|CN,,"Hangzhou Huiji Biotechnology Co., Ltd.",CN,2024-11-15,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,hangzhoukariccommoditiescoltd|CN,,"Hangzhou Karic Commodities Co., Ltd.",CN,2018-07-16,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,hangzhoulinkeweierdailychemicalscoltd|CN,,"Hangzhou Linkeweier Daily Chemicals Co., Ltd.",CN,2020-03-09,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,hangzhousunkingnonwovenscoltd|CN,,"Hangzhou SunKing Nonwovens Co., Ltd.",CN,2018-12-11,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,hangzhouyiqibiotechnologycoltd|CN,,"Hangzhou Yiqi Biotechnology Co., Ltd",CN,2026-01-30,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,hangzhouzhongboindustrialcoltd|CN,,"Hangzhou Zhongbo Industrial Co., Ltd.",CN,2018-09-28,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,harbinjixianglongbiotechcoltd|CN,,"Harbin Jixianglong Biotech Co., Ltd.",CN,2026-02-27,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,healthbiotechlimited|IN,,Health Biotech Limited,IN,2018-04-03,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,healwellhomeoprivatelimited|IN,,Healwell Homeo Private Limited,IN,2025-03-31,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,helioralaboratoriesptyltd|AU,,Heliora Laboratories Pty Ltd.,AU,2022-10-28,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,henankangdimedicaldevicescoltd|CN,,Henan Kangdi Medical Devices Co. Ltd,CN,2019-10-25,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,herbionpakistanpvtltd|PK,,Herbion Pakistan (Pvt.) Ltd.,PK,2020-04-22,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,homeocaninc|CA,,Homeocan Inc,CA,2017-05-03,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,homeolabusainc|CA,,Homeolab USA Inc.,CA,2017-05-03,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,hongkongprosthodonticsmedicinelimited|?,,Hong Kong Prosthodontics Medicine Limited,?,2023-05-03,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,howardmedicalinternational|?,,Howard Medical International,?,2021-01-25,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,huaianzonghengbiotechcoltd|CN,,"Huaian Zongheng Bio-Tech Co., Ltd",CN,2019-11-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,hubeidanaopharmaceuticalcoltd|CN,,"Hubei Danao Pharmaceutical Co., Ltd.",CN,2017-11-01,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,hubeigotohealthcarecoltd|CN,,"Hubei Goto Healthcare Co., Ltd.",CN,2018-01-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,hubeikangzhengpharmaceuticalcoltd|CN,,"Hubei Kangzheng Pharmaceutical Co., Ltd.",CN,2021-11-04,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,hunannorchempharmaceuticalcoltd|CN,,Hunan Norchem Pharmaceutical Co. Ltd.,CN,2017-10-18,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,huonscoltd|KR,,"Huons Co., Ltd.",KR,2026-04-03,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,huzhouaupowersanitarycommodity|CN,,Huzhou Aupower Sanitary Commodity,CN,2016-08-05,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,idopharm|KR,,IDO PHARM,KR,2026-03-31,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,imperialpalacecommoditydongguancoltd|CN,,"Imperial Palace Commodity (Dongguan) Co., Ltd.",CN,2025-01-23,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,indianachemport|IN,,Indiana Chem-Port,IN,2021-12-13,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,industriacosmeticakentsa|?,,Industria Cosmetica Kent SA,?,2023-10-31,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,intaspharmaceuticalslimited|IN,,Intas Pharmaceuticals Limited,IN,2023-06-01,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,internationalcosmeticslimited|?,,International Cosmetics Limited,?,2017-11-28,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,internationallaboratoriescorplimited|TH,,"International Laboratories Corp., Limited",TH,2023-08-07,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,jabonespardosa|ES,,Jabones Pardo S.A.,ES,2013-10-01,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,jabonesyproductosespecializadossadecv|MX,,Jabones Y Productos Especializados SA de CV,MX,2018-08-01,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,jagsonpalpharmaceuticalsltd|IN,,Jagsonpal Pharmaceuticals Ltd.,IN,2025-01-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,jalcocosmeticsptyltd|AU,,Jalco Cosmetics Pty Ltd.,AU,2018-03-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,jaychemindustriesltd|NZ,,Jaychem Industries Ltd,NZ,2014-12-22,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,jhssvendgaardlaboratorieslimited|IN,,JHS SVENDGAARD LABORATORIES LIMITED,IN,2020-01-02,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,jiangmennowadaysdailygoodscoltd|CN,,"Jiangmen Nowadays Daily Goods Co., Ltd.",CN,2017-06-07,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,jiangmenshuizirunsanitaryarticlescoltd|CN,,"JIANGMEN SHUIZIRUN SANITARY ARTICLES CO., LTD",CN,2026-04-20,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,jiangsumeifanbiotechnologycoltd|CN,,"Jiangsu Meifan Biotechnology Co., Ltd.",CN,2024-04-01,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,jiangsuyonganpharmaceuticalcoltd|CN,,"Jiangsu YongAn Pharmaceutical Co., Ltd",CN,2017-11-27,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,jiangxiirischemicalcoltd|CN,,"Jiangxi Iris Chemical Co., Ltd",CN,2022-09-20,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,jilinshulansyntheticpharmaceuticalcoltd|CN,,Jilin Shulan Synthetic Pharmaceutical Co. Ltd.,CN,2018-03-01,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,jinanjindapharmaceuticalchemistrycoltd|CN,,"Jinan Jinda Pharmaceutical Chemistry Co., Ltd.",CN,2015-11-25,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,jtcosmeticschemicalspvtltd|IN,,JT Cosmetics & Chemicals Pvt Ltd.,IN,2018-06-11,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,kamuddrugspvtltd|IN,,Kamud Drugs Pvt. Ltd.,IN,2013-07-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,kanebocosmeticsinc|JP,,Kanebo Cosmetics Inc.,JP,2013-05-06,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,kardeslerucanyaglarsanayianonimsirketi|TR,,Kardesler Ucan Yaglar Sanayi Anonim Sirketi,TR,2025-01-14,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,kboeunpharmaceuticalcoltd|KR,,"K.Boeun Pharmaceutical Co.,Ltd.",KR,2023-08-11,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,kenilhealthcareprivatelimited|IN,,KENIL HEALTHCARE PRIVATE LIMITED,IN,2025-04-04,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,kenprimacosmeceuticalssdnbhd|MY,,"Ken Prima Cosmeceuticals, Sdn. Bhd.",MY,2024-05-02,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,kilitchhealthcareindialimited|IN,,Kilitch Healthcare India Limited,IN,2023-10-23,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,kimchemicalsprivateltd|IN,,Kim Chemicals Private Ltd.,IN,2017-08-21,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,kjiindustrialcoltd|KR,,"K J I Industrial Co., Ltd.",KR,2013-09-04,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,kolmarkoreacoltd|KR,,Kolmar Korea Co. Ltd.,KR,2019-11-01,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,konduskarlaboratoriespvtltd|IN,,Konduskar Laboratories Pvt Ltd,IN,2013-07-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,kopallepharmachemicalspvtltd|IN,,Kopalle Pharma Chemicals Pvt Ltd.,IN,2018-06-22,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,kunshanchemicalspharmaceuticalfactory|CN,,Kunshan Chemicals & Pharmaceutical Factory,CN,2009-09-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,laboratoriaqualipharnv|BE,,Laboratoria Qualiphar NV,BE,2011-01-18,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,laboratoriopharmainternationalsrl|?,,Laboratorio Pharma International SRL,?,2021-06-16,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,laboratoriosjalomasadecv|MX,,Laboratorios Jaloma S.A. de C.V.,MX,2026-04-23,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,laboratorioslabocontindustrialsrl|?,,Laboratorios Labocont Industrial SRL,?,2018-02-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,laboratorioslooftalmica|?,,"Laboratorios L.O. Oftalmi, C.A.",?,2010-05-14,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,lakechemicalsprivatelimited|IN,,Lake Chemicals Private Limited,IN,2020-01-27,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,lakechemicalspvtltd|IN,,Lake Chemicals Pvt Ltd.,IN,2020-01-27,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,lakechemicals|IN,,Lake Chemicals,IN,2020-01-27,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,landyinternational|CN,,Landy International,CN,2024-05-24,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,lccltd|KR,,LCC Ltd.,KR,2023-05-03,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,leopharmaceuticalproducts|DK,,Leo Pharmaceutical Products,DK,2011-03-01,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,lesimportationsherbasanteinc|CA,,Les Importations Herbasante Inc.,CA,2024-01-26,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,lichtfareastsingaporepteltd|SG,,Licht Far East (Singapore) Pte Ltd,SG,2014-03-28,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,lignestbarthsas|FR,,Ligne St. Barth SAS,FR,2013-07-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,lijiangyinghuabiochemicalandpharmaceuticalcoltd|CN,,"Lijiang Yinghua Biochemical and Pharmaceutical Co., Ltd.",CN,2018-02-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,limapergherindustriaecomerciosa|BR,,Lima & Pergher Industria e Comercio S/A,BR,2016-07-15,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,linghaizhanwangbiotechnologycoltd|CN,,"Linghai ZhanWang Biotechnology Co., Ltd",CN,2025-02-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,livlongnutraceuticalslimited|IN,,Liv Long Nutraceuticals Limited,IN,2021-06-16,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,livlongnutraceuticals|IN,,Livlong Nutraceuticals,IN,2021-06-16,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,longbowfirstaidproductsmanufactory|CN,,Longbow First Aid Products Manufactory,CN,2018-08-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,luenfookmedicinesdnbhd|MY,,Luen Fook Medicine Sdn. Bhd.,MY,2019-03-29,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,luenwahhkmedicineltd|?,,Luen Wah (HK) Medicine Ltd,?,2018-01-18,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,luenyickpharmaceuticalcoltd|?,,Luen Yick Pharmaceutical Co. Ltd.,?,2014-03-04,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,lumeneoy|FI,,Lumene Oy,FI,2023-01-05,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,lumisglobalpharmaceuticalscoltd|CN,,Lumis Global Pharmaceuticals Co. Ltd.,CN,2017-02-15,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,macauunionpharmaceuticallimited|?,,Macau-Union Pharmaceutical Limited,?,2026-03-24,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,madhuinstrumentsprivatelimited|IN,,Madhu Instruments Private Limited,IN,2023-05-31,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,mahendrachemicals|IN,,Mahendra Chemicals,IN,2017-08-25,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,makrakozmetikadoo|SI,,MAKRA KOZMETIKA D.O.O.,SI,2024-09-25,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,mayonspharmaceuticalsprivateltd|IN,,Mayon's Pharmaceuticals Private Ltd,IN,2020-07-13,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,mbbproductionmexicosderldecv|MX,,MBB Production Mexico S. de R.L. de C.V.,MX,2023-01-30,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,mccallummanufacturinglimited|GB,,McCallum Manufacturing Limited,GB,2024-01-30,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,medilanehealthcareprivatelimited|IN,,Medilane Healthcare Private Limited,IN,2026-11-12,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,medofficesaglikendustrianonimsirketi|TR,,MedOffice Saglik Endustri Anonim Sirketi,TR,2024-10-04,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,mierslaboratoriesltd|NZ,,Miers Laboratories Ltd.,NZ,2025-10-27,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,mingfaiindustrialshenzhencoltd|CN,,Ming Fai Industrial (Shenzhen) Co LTD,CN,2017-12-21,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,mirfeelkoreacoltd|KR,,"Mirfeel Korea Co., Ltd",KR,2022-03-24,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,mlscoltd|KR,,"MLS Co., Ltd",KR,2023-09-12,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,mmchealthcareltd|IN,,MMC HEALTHCARE LTD.,IN,2024-09-06,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,msjagsonpalexportsindiapvtltd|IN,,M/S Jagsonpal Exports India Pvt. Ltd.,IN,2025-01-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,mustafanevzatilacsanayiasyenibosnasubesi|TR,,"Mustafa Nevzat Ilac Sanayi, A.S. - Yenibosna Subesi",TR,2013-04-16,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,mylanlaboratorieslimited|IN,,Mylan Laboratories Limited,IN,2024-12-19,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,nanjingchengongpharmaceuticalcoltd|CN,,"Nanjing Chengong Pharmaceutical Co., Ltd.",CN,2026-10-01,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,nanjinghanxinpharmaceuticaltechnologycoltdbranch1|CN,,"Nanjing Han Xin Pharmaceutical Technology Co., Ltd. Branch 1",CN,2026-06-22,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,nanjinghanxinpharmaceuticaltechnologycoltd|CN,,"Nanjing Hanxin Pharmaceutical Technology Co., Ltd.",CN,2026-06-22,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,nanjingmaohaibiotechco|CN,,Nanjing Maohai Biotech Co.,CN,2011-10-18,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,nanjingpharmaceuticalfactorycoltd|CN,,"Nanjing Pharmaceutical Factory Co., Ltd.",CN,2018-09-13,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,nanomaterialessadecv|MX,,"Nanomateriales, SA de CV",MX,2021-01-12,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,nansanhkpharmaceuticalfactoryltd|?,,Nan San (HK) Pharmaceutical Factory Ltd.,?,2018-01-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,nantongfuruidapackagingproductscoltd|CN,,"Nantong Furuida Packaging Products Co., Ltd.",CN,2023-10-26,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,nantongstripmedicalsupplycoltd|CN,,Nantong Strip Medical Supply Co Ltd,CN,2013-03-27,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,naturalbeautycareptyltd|AU,,Natural Beauty Care Pty Ltd,AU,2021-03-23,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,naturalcosmic|KR,,NATURAL COSMIC,KR,2021-09-20,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,naturenaturecoltd|KR,,"Nature & Nature Co., Ltd.",KR,2018-10-31,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,nevaglobalgrupsanayiicvedisticaretanonimsirketi|TR,,Neva Global Grup Sanayi Ic Ve Dis Ticaret Anonim Sirketi,TR,2025-02-12,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,newworldhealthcareprivatelimited|IN,,NEW WORLD HEALTHCARE PRIVATE LIMITED,IN,2020-03-02,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,ningbobstcleanandcareproductscoltd|CN,,"Ningbo BST Clean and Care Products Co., Ltd",CN,2019-11-26,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,ningbohuizecommoditycoltd|CN,,"NingBo Huize Commodity Co.,Ltd.",CN,2019-06-13,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,ningbolongwellbabyproductscoltd|CN,,"NINGBO LONGWELL BABY PRODUCTS CO., LTD",CN,2018-12-31,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,ningbomeinekebiotechtechnologycoltd|CN,,"Ningbo Meineke Biotech Technology Co., Ltd.",CN,2020-09-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,ningbopulisidailychemicalproductscoltd|CN,,"Ningbo Pulisi Daily Chemical Products Co., Ltd",CN,2019-06-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,ningboriwayindustrialcoltd|CN,,"Ningbo Riway Industrial Co., Ltd.",CN,2024-11-07,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,ningbosmartpharmaceuticalcoltd|CN,,"Ningbo Smart Pharmaceutical Co., Ltd.",CN,2011-04-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,ningbounichembiotechnologycoltd|CN,,"Ningbo Unichem Bio Technology Co., Ltd.",CN,2013-03-05,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,niveditachemicalspvtltd|IN,,Nivedita Chemicals Pvt. Ltd.,IN,2011-11-23,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,northeastpharmaceuticalgroupcoltd|CN,,"Northeast Pharmaceutical Group Co., Ltd",CN,2009-09-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,nowcoscoltd|KR,,"Nowcos Co., Ltd.",KR,2017-12-27,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,nowcosnots|KR,,Nowcos Nots,KR,2017-12-27,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,nowrezismailshukricompany|JO,,Nowrez & Ismail Shukri Company,JO,2024-07-03,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,noxbellcowcosmeticscoltd|CN,,"Nox Bellcow Cosmetics Co., Ltd.",CN,2017-12-27,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,omnilensprivatelimited|IN,,Omni Lens Private Limited,IN,2024-09-27,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,optopharmpteltd|SG,,Opto-Pharm Pte Ltd.,SG,2019-05-15,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,orchidlifesciences|IN,,ORCHID LIFESCIENCES,IN,2023-03-23,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,originitaliasrl|IT,,Originitalia SRL,IT,2024-10-01,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,outinfuturescorp|KR,,Outin Futures Corp,KR,2024-08-29,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,oxygendevelopmentcoltd|KR,,"OXYGEN DEVELOPMENT CO., LTD.",KR,2021-05-04,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,pabenjaminmanufacturingcompanylimited|?,,P.A. Benjamin Manufacturing Company Limited,?,2012-08-29,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,pandrugslimited|IN,,Pan Drugs Limited,IN,2015-12-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,pandrugsltd|IN,,Pan Drugs Ltd.,IN,2015-05-05,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,patcoscosmeticsindiaprivatelimited|IN,,Patcos Cosmetics (India) Private Limited,IN,2023-11-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,paxallmanufacturinginc|CA,,Pax-All Manufacturing Inc,CA,2012-02-23,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,pekingmedicinemanufactory|?,,Peking Medicine Manufactory,?,2014-03-04,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,petrahygienicsystemsintltd|CA,,Petra Hygienic Systems Int Ltd,CA,2019-03-25,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,pharmaplastsae|EG,,Pharmaplast S.A.E.,EG,2023-04-04,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,pharmatheninternationalsa|GR,,Pharmathen International S.A.,GR,2026-04-23,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,polaroisininternationalcoltd|TW,,"Polaroisin International Co., Ltd.",TW,2018-01-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,polimerosyserviciossa|?,,Polimeros y Servicios S.A.,?,2019-07-11,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,polydruglaboratoriespvtltd|IN,,Polydrug Laboratories Pvt. Ltd.,IN,2015-09-11,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,pritaminternationalprivatelimited|IN,,PRITAM INTERNATIONAL PRIVATE LIMITED,IN,2026-09-03,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,proandresl|ES,,Proandre SL,ES,2018-11-16,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,productosquimicosmonterreysadecv|MX,,Productos Quimicos Monterrey S.A. de C.V.,MX,2020-01-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,productosquimicosmonterreysa|MX,,"Productos Quimicos Monterrey, Sa",MX,2020-01-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,proquimessaproductosquimicosespecializadossa|CO,,Proquimes S A Productos Quimicos Especializados S A,CO,2020-12-03,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,prosanadistribucionessadecv|MX,,PROSANA DISTRIBUCIONES SA DE CV,MX,2017-07-12,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,prosintesissadecv|MX,,Prosintesis S.A. de C.V.,MX,2015-06-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,ptmegasuryamas|ID,,PT. MegaSurya Mas,ID,2020-06-18,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,pttawonjayamakassar|ID,,PT. Tawon Jaya Makassar,ID,2024-02-27,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,pushcleantechnologyplastiksanayiveticaretltdsirketi|TR,,Pushclean Technology Plastik Sanayi Ve Ticaret Ltd. Sirketi,TR,2025-06-05,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,qinhuangdaozizhupharmaceuticalcoltd|CN,,"Qinhuangdao Zizhu Pharmaceutical Co., Ltd.",CN,2017-03-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,radpharmscientific|AU,,Radpharm Scientific,AU,2009-09-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,reinelifescience|IN,,Reine Lifescience,IN,2018-03-30,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,reliancelifesciencesprivatelimited|IN,,Reliance Life Sciences Private Limited,IN,2026-07-09,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,rohtomentholatumvietnamcoltd|VN,,"Rohto-Mentholatum (Vietnam) Co., Ltd.",VN,2026-08-13,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,rosshealthcareinc|CA,,Ross Healthcare Inc.,CA,2017-11-30,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,rpglifescienceslimited|IN,,RPG Life Sciences Limited,IN,2013-06-11,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,rxhomeoprivatelimited|IN,,Rxhomeo Private Limited,IN,2019-05-22,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,salpharma|IN,,Sal Pharma,IN,2017-02-15,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,sanracebiotechnologycoltd|CN,,"Sanrace Biotechnology Co., Ltd.",CN,2026-09-21,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,santemanufacturinginc|CA,,Sante Manufacturing Inc.,CA,2026-04-27,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,sanumkehlbeckgmbhcokg|DE,,SANUM-Kehlbeck GmbH & Co. KG,DE,2013-07-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,saruhankimyavetemizlikurunlerisanayiticaretanonimsirketicorlusubesi|TR,,Saruhan Kimya Ve Temizlik Urunleri Sanayi Ticaret Anonim Sirketi Corlu Subesi,TR,2023-10-27,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,schrofnercosmeticsgmbh|AT,,Schrofner Cosmetics Gmbh,AT,2017-10-20,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,seedingslimited|?,,Seedings Limited,?,2013-08-31,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,seemainternational|IN,,Seema International,IN,2025-09-18,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,seindnicoltd|KR,,"Seindni Co., Ltd.",KR,2017-08-23,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,sentisspharmaprivateltd|IN,,Sentiss Pharma Private Ltd.,IN,2013-06-20,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,seoulcosmeticscoltd|KR,,"Seoul Cosmetics Co., Ltd.",KR,2023-06-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,shandongboyuanpharmaceuticalcoltd|CN,,"Shandong Boyuan Pharmaceutical Co., Ltd",CN,2024-07-15,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,shandongvianorbiotechcoltd|CN,,"Shandong Vianor Biotech Co., Ltd.",CN,2017-08-22,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,shanghaibiochemialandpharmaceuticalcoltd|CN,,Shanghai Biochemial And Pharmaceutical Co Ltd,CN,2009-09-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,shanghaicofunbiotechcorpltd|CN,,"Shanghai Co-Fun Biotech Corp., Ltd.",CN,2019-07-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,shanghaihuhuidailyusechemicalproductscoltd|CN,,"Shanghai Huhui Daily Use Chemical Products Co., Ltd.",CN,2013-04-03,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,shanghailifebeautycosmeticscoltd|CN,,"Shanghai Life-Beauty Cosmetics Co., Ltd.",CN,2014-03-28,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,shanghaino1biochemicalpharmaceuticalcoltd|CN,,"Shanghai No. 1 Biochemical & Pharmaceutical Co., Ltd.",CN,2009-09-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,shanghaiweieryadailychemicalsfactory|CN,,Shanghai Weierya Daily Chemicals Factory,CN,2017-09-14,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,shankarpharmacy|IN,,Shankar Pharmacy,IN,2021-06-16,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,shantoukangjiedailychemicalindustrycoltd|CN,,"Shantou Kangjie Daily Chemical Industry Co., Ltd",CN,2025-01-23,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,shantousezbaojieindustrycoltd|CN,,"Shantou S.E.Z Baojie Industry Co., Ltd.",CN,2025-04-09,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,shanweihonghuidailyappliancecoltd|CN,,"Shanwei Honghui Daily Appliance Co., Ltd.",CN,2017-11-02,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,shenzhenbenlijubiotechcoltd|CN,,"Shenzhen Benliju Bio-Tech Co., Ltd.",CN,2026-09-30,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,shenzhensentonsciencetechnologycoltd|CN,,"Shenzhen Senton Science & Technology Co.,Ltd.",CN,2017-11-21,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,shilpamedicarelimited|IN,,Shilpa Medicare Limited,IN,2021-02-16,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,shimogachemicals|IN,,Shimoga Chemicals,IN,2026-06-02,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,shoolinpharmachemllp|IN,,Shoolin Pharma Chem LLP,IN,2026-08-11,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,sichuanemeishanpharmaceuticalcoltd|CN,,"Sichuan Emeishan Pharmaceutical Co., Ltd.",CN,2018-09-28,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,sichuanfriendlypharmaceuticalcoltd|CN,,"Sichuan Friendly Pharmaceutical Co., Ltd.",CN,2018-03-22,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,sichuanpharmaceuticalcoltd|CN,,"Sichuan Pharmaceutical Co., Ltd.",CN,2012-05-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,sierrapharmaceuticalsincsadecv|MX,,Sierra Pharmaceuticals Inc Sa De Cv,MX,2021-01-27,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,sjinternationalenterprisespubliccompanylimited|TH,,S & J INTERNATIONAL ENTERPRISES PUBLIC COMPANY LIMITED,TH,2024-01-23,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,skinecoguardsadecv|MX,,Skin Ecoguard S.A. de C.V.,MX,2020-05-28,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,smruthiorganicslimited|IN,,Smruthi Organics Limited,IN,2013-06-03,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,societechimiquegrevis|FR,,Societe Chimique Grevis,FR,2009-09-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,soederag|CH,,Soeder AG,CH,2023-11-01,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,soleocosmeticcoltd|KR,,"Soleo Cosmetic CO.,LTD",KR,2018-11-26,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,soliteintcosmeticskft|HU,,Soliteint Cosmetics KFT,HU,2024-10-04,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,srikemlaboratoriesprivateltd|IN,,Srikem Laboratories Private Ltd.,IN,2016-07-06,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,srikrishnapharmaceuticalslimited|IN,,Sri Krishna Pharmaceuticals Limited,IN,2015-08-13,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,stericonpharmapvtltd|IN,,Stericon Pharma Pvt. Ltd.,IN,2011-01-13,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,sudesantemizlikurunleriveambalajsanayiticaretanonims|TR,,SUDESAN TEMIZLIK URUNLERI VE AMBALAJ SANAYI TICARET ANONIM S,TR,2023-10-18,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,suhanaerosol|IN,,Suhan Aerosol,IN,2023-03-30,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,sunpharmaceuticalindustrieslimitedkarkhadi|IN,,Sun Pharmaceutical Industries Limited - Karkhadi,IN,2014-03-12,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,sunpharmaceuticalindustriesltd|IN,,Sun Pharmaceutical Industries Ltd.,IN,2022-12-07,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,sunpharmaceuticalindustriesprevranbaxy|IN,,Sun Pharmaceutical Industries (prev. Ranbaxy),IN,2009-09-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,sunstarguangzhoultd|CN,,Sunstar Guangzhou Ltd.,CN,2020-01-21,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,superiorgloveworksltd|CA,,"SUPERIOR GLOVE WORKS, LTD.",CA,2022-09-27,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,suzhouno4pharmaceuticalfactorycoltd|CN,,"Suzhou No. 4 Pharmaceutical Factory Co., Ltd.",CN,2014-07-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,suzhoupharmaceuticaltechnologycoltd|CN,,"Suzhou Pharmaceutical Technology Co.,Ltd",CN,2016-10-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,taiwanthreemastpharmaceuticalcoltd|TW,,"Taiwan Three Mast Pharmaceutical Co., Ltd.",TW,2012-09-04,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,taizhoukanglinhealthprotectionproductscoltd|CN,,"Taizhou Kanglin Health Protection Products Co., Ltd.",CN,2013-01-15,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,taizhoukangpingmedicalscienceandtechnologycoltd|CN,,"Taizhou Kangping Medical Science And Technology Co., Ltd.",CN,2025-09-18,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,taizhoutaifapharmaceuticalscoltd|CN,,"Taizhou Taifa Pharmaceuticals Co., Ltd.",CN,2019-09-27,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,tanalizekozmetikvetemizlikurunlerisanayiveticaretas|TR,,Tan-Alize Kozmetik ve Temizlik Urunleri Sanayi ve Ticaret A.S.,TR,2026-06-22,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,tctnutraceuticalssdnbhd|MY,,TCT NUTRACEUTICALS SDN BHD,MY,2024-04-15,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,tevapharmaceuticalworksprivatelimitedcompany|HU,,Teva Pharmaceutical Works Private Limited Company,HU,2016-05-27,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,tianjinboaipharmaceuticalcoltd|CN,,Tianjin Boai Pharmaceutical Co. Ltd,CN,2010-09-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,tianjinboaipharmaceuticalltdco|CN,,Tianjin Boai Pharmaceutical Ltd. co.,CN,2010-09-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,tianjindarentangjingwanhongpharmaceuticalcoltd|CN,,"Tianjin Darentang Jingwanhong Pharmaceutical Co., Ltd.",CN,2024-08-19,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,tianjinkilopharmaceuticalscitechcoltd|CN,,"Tianjin Kilo Pharmaceutical Sci-tech Co., Ltd.",CN,2026-07-21,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,tianjinzhonganpharmaceuticalcoltd|CN,,"Tianjin Zhongan Pharmaceutical Co., Ltd.",CN,2016-02-11,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,topchemsrl|IT,,Topchem SRL,IT,2009-09-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,tspsolutionspteltd|SG,,TSP Solutions Pte. Ltd.,SG,2026-08-14,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,tycheindustriesltd|IN,,Tyche Industries Ltd.,IN,2025-01-02,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,unexolifesciencesprivatelimited|IN,,Unexo Life Sciences Private Limited,IN,2024-10-22,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,uniquechemicals|IN,,Unique Chemicals,IN,2013-06-28,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,unitedefabricationdemedicamentssa|?,,Unite de Fabrication de Medicaments SA,?,2015-02-03,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,vegalifesciences|IN,,Vega Life Sciences,IN,2020-04-14,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,veganicsknlimited|AU,,Veganic SKN Limited,AU,2026-01-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,vidainternationalinc|TW,,"Vida International, Inc.",TW,2019-03-11,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,vigneshlifesciencepvtltd|IN,,"Vignesh Life Science Pvt., Ltd",IN,2013-06-28,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,viksharatradinginvestmentltd|IN,,Vikshara Trading & Investment Ltd.,IN,2017-02-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,viporchemicalsprivateltd|IN,,Vipor Chemicals Private Ltd.,IN,2018-07-11,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,vistapharmaceuticalslimited|IN,,Vista Pharmaceuticals Limited,IN,2018-05-22,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,vitallaboratoriespvtltdplantii|IN,,Vital Laboratories Pvt Ltd Plant II,IN,2019-05-07,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,vitallaboratoriespvtltdplanti|IN,,Vital Laboratories Pvt Ltd Plant I,IN,2019-05-07,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,vitallaboratoriespvtltd|IN,,Vital Laboratories Pvt. Ltd.,IN,2019-05-07,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,windlashealthcareprivatelimited|IN,,Windlas Healthcare Private Limited,IN,2020-01-21,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,wizcurepharmaaprivatelimited|IN,,Wizcure Pharmaa Private Limited,IN,2025-12-23,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,wockhardtlimited|IN,,Wockhardt Limited,IN,2013-11-26,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,wockhardtltd|IN,,"Wockhardt, Ltd.",IN,2016-08-05,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,wonglapkwongmedicinecompanylimited|?,,Wong Lap Kwong Medicine Company Limited,?,2018-01-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,woorilifehealth|KR,,Woori Life & Health,KR,2023-12-27,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,wuhanchinesemoxibustiontechnologydevcoltd|CN,,"Wuhan Chinese Moxibustion Technology Dev. Co., Ltd.",CN,2017-10-19,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,wuhunuoweichemistrycoltd|CN,,"Wuhu Nuowei Chemistry Co., Ltd",CN,2025-01-24,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,wuximedicallnstrumentfactorycoltd|CN,,"Wuxi Medical lnstrument Factory Co., Ltd.",CN,2025-01-21,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,xiamenkangzhongyuanbiotechnologycoltd|CN,,"Xiamen Kang Zhongyuan Biotechnology Co., Ltd.",CN,2026-03-20,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,xiamenoriginbiotechcoltd|CN,,Xiamen Origin Biotech Co. Ltd.,CN,2016-05-13,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,xiamenwallybathmanufacturecoltd|CN,,"Xiamen Wally Bath Manufacture Co., Ltd.",CN,2023-11-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,xianlivingbondnonwovenproductscorpltd|CN,,"Xi'an Livingbond Nonwoven Products Corp., Ltd.",CN,2019-04-12,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,xiaoshanimpandexptradingco|CN,,XIAOSHAN IMP AND EXP TRADING CO,CN,2020-03-09,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,xinxiangpharmaceuticalcoltd|CN,,"Xinxiang Pharmaceutical Co., Ltd.",CN,2016-04-06,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,xinxiangtuoxinpharmaceuticalcoltd|CN,,Xinxiang Tuoxin Pharmaceutical Co. Ltd,CN,2016-04-06,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,xylochemindustries|IN,,Xylo Chem Industries,IN,2024-01-16,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,yagmaglabsprivatelimited|IN,,Yag Mag Labs Private Limited,IN,2011-09-13,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,yahonenterprisecoltd|VN,,"YAHON ENTERPRISE CO., LTD",VN,2024-07-11,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,yangzhouhengyuandailychemicalplasticcoltd|CN,,"Yangzhou Hengyuan Daily Chemical Plastic Co., Ltd",CN,2016-08-12,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,yangzhouhrplasticdailychemicalcoltd|CN,,"Yangzhou H&R Plastic Daily Chemical Co., Ltd.",CN,2026-02-13,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,yangzhousioncommoditycoltd|CN,,"Yangzhou Sion Commodity Co., Ltd.",CN,2025-01-31,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,yangzhousuxiangmedicalinstrumentcoltd|CN,,"YangZhou SuXiang Medical Instrument Co., Ltd.",CN,2024-07-01,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,yangzhouyuloupaperproductscoltd|CN,,"YANGZHOU YULOU PAPER PRODUCTS CO., LTD",CN,2025-08-26,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,yibinlihaobiotechnicalcoltd|CN,,"Yibin Lihao Bio-technical Co., Ltd.",CN,2020-01-15,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,yichengchemicalcorp|CN,,Yicheng Chemical Corp.,CN,2017-08-11,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,yichenggotopharmaceuticalscoltd|CN,,"Yicheng Goto Pharmaceuticals Co., Ltd",CN,2018-01-10,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,yinoinctradingcompany|CN,,"Yino, Inc. (Trading Company)",CN,2019-08-01,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,yunnanhandebiotechcoltd|CN,,"Yunnan Hande Bio-Tech Co., Ltd.",CN,2016-05-20,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,yuxingbiotechnologygroupcoltd|CN,,"Yuxing Biotechnology (Group) Co., Ltd.",CN,2016-07-08,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,yuyaoyijiadailychemicalcoltd|CN,,"Yuyao YiJia Daily Chemical Co., Ltd.",CN,2020-09-23,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,zhejiangbanglimedicalproductscoltd|CN,,"Zhejiang Bangli Medical Products Co., Ltd",CN,2016-09-09,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,zhejiangcasinganimalbyproductscoltd|CN,,"Zhejiang Casing Animal By-Products Co.,Ltd.",CN,2011-10-18,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,zhejianggaorongcosmeticcoltd|CN,,"Zhejiang Gaorong Cosmetic Co., Ltd",CN,2026-07-31,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,zhejiangjifudailychemicalcoltd|CN,,"Zhejiang Jifu Daily Chemical Co., Ltd.",CN,2026-08-04,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,zhejiangludaotechnologycoltd|CN,,"Zhejiang Ludao Technology Co., Ltd.",CN,2017-12-28,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,zhejiangqianfeienterprisecoltd|CN,,Zhejiang Qianfei Enterprise Co. Ltd.,CN,2015-11-24,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,zhejiangqimeicosmeticscoltd|CN,,"Zhejiang Qimei Cosmetics Co., Ltd.",CN,2024-11-07,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,zhejiangrifeshowcosmeticscoltd|CN,,"Zhejiang Rifeshow Cosmetics Co., Ltd.",CN,2023-02-13,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,zhejiangtengyunewmaterialtechnologycoltd|CN,,"Zhejiang Tengyu New Material Technology Co., Ltd.",CN,2022-10-28,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,zhejianguniqualitynursingproductstechnologycoltd|CN,,"Zhejiang Uniquality Nursing Products Technology Co., Ltd.",CN,2024-11-12,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,fda-liste-rouge,deja,zhuhaiaofutemedicaltechnologycoltd|CN,,"Zhuhai Aofute Medical Technology Co., Ltd.",CN,2019-11-13,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-10T13:50:57+01:00,regle-voisins,debut,61035382,magnesium sulfate,"SPASMAG INJECTABLE, solution injectable (IV) en ampoule","Manque aussi en ce moment : Belgique, Italie",,,
+2026-12-10T13:50:57+01:00,regle-voisins,debut,62069124,cefadroxil,"CEFADROXIL BIOGARAN 500 mg, gélule","Manque aussi en ce moment : Belgique, Espagne",,,
+2026-12-10T13:50:57+01:00,regle-voisins,debut,62229155,chlorhexidine,"DIASEPTYL 0,5 %, solution pour application cutanée","Manque aussi en ce moment : Belgique, Italie",,,
+2026-12-10T13:50:57+01:00,regle-voisins,debut,62279329,antigene surface hepatite,"ENGERIX B 20 microgrammes/1 mL, suspension injectable en seringue préremplie. Vaccin de l'hépatite B (ADNr), (adsorbé) (VHB)","Manque aussi en ce moment : Belgique, Italie",,,
+2026-12-10T13:50:57+01:00,regle-voisins,debut,62404793,anatoxine diphterique+anatoxine tetanique+antigene coquelucheux anatoxine+antigene coquelucheux hemagglutinine+antigene coquelucheux pertactine+virus poliomyelitique souche,"BOOSTRIXTETRA, suspension injectable en seringue préremplie. Vaccin diphtérique, tétanique, coquelucheux (acellulaire multicomposé) et poliomyélitique (inactivé), (adsorbé, à teneur réduite en antigènes)","Manque aussi en ce moment : Belgique, Italie",,,
+2026-12-10T13:50:57+01:00,regle-voisins,fin,63052537,adenosine,"ADENOSINE MEDISOL 6 mg/2 ml, solution injectable","Manque aussi en ce moment : Espagne, Italie",,,
+2026-12-10T13:50:57+01:00,regle-voisins,debut,64122611,fluticasone+vilanterol,"RELVAR ELLIPTA 92 microgrammes/22 microgrammes, poudre pour inhalation, en récipient unidose","Manque aussi en ce moment : Belgique, Italie",,,
+2026-12-10T13:50:57+01:00,regle-voisins,debut,64466174,fentanyl,"FENTANYL VIATRIS 100 microgrammes/2 ml, solution injectable en ampoule","Manque aussi en ce moment : Belgique, Italie",,,
+2026-12-10T13:50:57+01:00,regle-voisins,debut,64620665,erythromycine,"ERYTHROCINE 1 g, poudre pour solution à diluer pour perfusion","Manque aussi en ce moment : Belgique, Espagne",,,
+2026-12-10T13:50:57+01:00,regle-voisins,debut,65527071,immunoglobuline hepatite,"ZUTECTRA 500 UI, solution injectable en seringue préremplie","Manque aussi en ce moment : Belgique, Italie",,,
+2026-12-10T13:50:57+01:00,regle-voisins,debut,66387722,ticlopidine,"TICLOPIDINE EG 250 mg, comprimé pelliculé","Manque aussi en ce moment : Belgique, Italie",,,
+2026-12-10T13:50:57+01:00,regle-voisins,debut,66499899,methylthioninium,"CHLORURE DE METHYLTHIONINIUM PROVEBLUE 5 mg/ml, solution injectable","Manque aussi en ce moment : Belgique, Italie",,,
+2026-12-10T13:50:57+01:00,regle-voisins,debut,67537114,adenosine,"ADENOSINE HIKMA 6 mg/2 mL, solution injectable","Manque aussi en ce moment : Espagne, Italie",,,
+2026-12-10T13:50:57+01:00,regle-voisins,debut,68324489,iobitridol,"XENETIX 300 (300 mg d'Iode/mL), solution injectable","Manque aussi en ce moment : Belgique, Italie",,,
+2026-12-10T13:50:57+01:00,regle-voisins,debut,68520477,ispaghul+tegument,"PSYLIA, poudre effervescente pour suspension buvable en sachet","Manque aussi en ce moment : Belgique, Espagne",,,
+2026-12-10T13:50:57+01:00,regle-voisins,debut,69088419,acide fusidique,"FUCITHALMIC 1 POUR CENT, gel ophtalmique","Manque aussi en ce moment : Belgique, Espagne",,,
+2026-12-10T13:50:57+01:00,regle-voisins,debut,69451322,felodipine,"FELODIPINE SANDOZ L.P. 5 mg, comprimé pelliculé à libération prolongée","Manque aussi en ce moment : Belgique, Italie",,,
+2026-12-10T13:50:57+01:00,regle-voisins,debut,69588545,butylbromure,"SCOBUREN 20 mg/mL, solution injectable en ampoule","Manque aussi en ce moment : Belgique, Italie",,,
+2026-12-10T13:50:57+01:00,regle-voisins,debut,69700567,hydroxycarbamide,"HYDREA 500 mg, gélule","Manque aussi en ce moment : Belgique, Italie",,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,A01AA30,,A01AA30,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,A01AB09,miconazole,A01AB09,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,A02BC01,omeprazole,A02BC01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,A02BC02,pantoprazole,A02BC02,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,A02BC03,lansoprazole,A02BC03,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,A02BC05,esomeprazole,A02BC05,5,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,A02BX13,alginate+bicarbonate sodium,A02BX13,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,A03BB01,butylbromure,A03BB01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,A03FA03,domperidone,A03FA03,5,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,A05BA03,,A05BA03,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,A06AC01,ispaghul+ispaghul+tegument,A06AC01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,A06AD15,macrogol,A06AD15,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,A06AD65,bicarbonate sodium+chlorure potassium+chlorure sodium+macrogol,A06AD65,5,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,A07DA02,,A07DA02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,A07XA04,racecadotril,A07XA04,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,A10BB09,gliclazide,A10BB09,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,A10BJ05,dulaglutide,A10BJ05,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,A10BJ06,semaglutide,A10BJ06,6,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,A10BK02,canagliflozine,A10BK02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,A12AA04,calcium carbonate,A12AA04,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,A16AB22,avalglucosidase,A16AB22,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,A16AX04,nitisinone,A16AX04,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,B01AC04,clopidogrel,B01AC04,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,B01AC05,ticlopidine,B01AC05,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,B01AC06,acide acetylsalicylique,B01AC06,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,B01AC17,tirofiban,B01AC17,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,B01AD04,urokinase,B01AD04,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,B01AE07,dabigatran,B01AE07,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,B01AF01,rivaroxaban,B01AF01,4,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,B01AF02,apixaban,B01AF02,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,B02AA02,acide tranexamique,B02AA02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,B02BB01,fibrinogene,B02BB01,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,B02BD02,octocog,B02BD02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,B03AA07,ferreux,B03AA07,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,B03BA03,,B03BA03,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,B03XA01,epoetine alfa,B03XA01,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,B05AA01,albumine,B05AA01,5,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,B05BA02,huile olive raffinee+huile soja raffinee,B05BA02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,B05BA03,glucose,B05BA03,4,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,B05BA10,acetate magnesium+acetate potassium+acetate sodium+acide aspartique+acide glutamique+alanine+arginine+calcium chlorure+chlorure sodium+glucose+glycine+histidine+huile soja raffinee+hydroxyde sodium+isoleucine+leucine+lysine+methionine+monosodique phosphate+phenylalanine+proline+serine+threonine+triglycerides+tryptophane+valine+zinc,B05BA10,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,B05XA01,chlorure potassium,B05XA01,4,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,B05XA03,chlorure sodium,B05XA03,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,B05XA05,magnesium sulfate,B05XA05,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,B05XA06,dipotassique phosphate,B05XA06,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,B05XA09,glucose,B05XA09,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C01BC04,flecainide,C01BC04,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C01CA03,noradrenaline,C01CA03,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C01CX09,,C01CX09,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C01DX22,,C01DX22,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C01EB18,,C01EB18,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C02KX05,riociguat,C02KX05,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C03DA01,spironolactone,C03DA01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C03DA04,eplerenone,C03DA04,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C07AA05,propranolol,C07AA05,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C07AB02,metoprolol,C07AB02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C07AB07,bisoprolol,C07AB07,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C07AB12,nebivolol,C07AB12,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C07AG02,carvedilol,C07AG02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C07FB12,,C07FB12,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C08CA01,amlodipine,C08CA01,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C08CA02,felodipine,C08CA02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C08DB01,diltiazem,C08DB01,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C09AA04,perindopril,C09AA04,4,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C09AA05,ramipril,C09AA05,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C09BA03,hydrochlorothiazide+lisinopril,C09BA03,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C09BA04,indapamide+perindopril,C09BA04,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C09BB04,amlodipine+perindopril,C09BB04,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C09BX01,amlodipine+indapamide+perindopril,C09BX01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C09CA01,losartan,C09CA01,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C09CA04,irbesartan,C09CA04,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C09CA08,olmesartan,C09CA08,7,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C09DA01,hydrochlorothiazide+losartan,C09DA01,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C09DA03,hydrochlorothiazide+valsartan,C09DA03,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C09DA04,hydrochlorothiazide+irbesartan,C09DA04,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C09DA06,candesartan+hydrochlorothiazide,C09DA06,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C09DA08,hydrochlorothiazide+olmesartan,C09DA08,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C09DB02,amlodipine+olmesartan,C09DB02,4,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C09DX01,,C09DX01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C09DX03,,C09DX03,6,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C10AA01,simvastatine,C10AA01,5,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C10AA03,pravastatine,C10AA03,4,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C10AA05,atorvastatine,C10AA05,10,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C10AA07,rosuvastatine,C10AA07,10,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C10AB02,bezafibrate,C10AB02,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C10AX09,ezetimibe,C10AX09,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C10BA02,ezetimibe+simvastatine,C10BA02,5,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C10BA05,atorvastatine+ezetimibe,C10BA05,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C10BA06,ezetimibe+rosuvastatine,C10BA06,4,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,C10BA10,,C10BA10,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,D01AC09,,D01AC09,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,D01BA02,terbinafine,D01BA02,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,D05AX04,,D05AX04,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,D05AX52,betamethasone+calcipotriol,D05AX52,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,D06BB10,imiquimod,D06BB10,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,D06BB11,,D06BB11,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,D07AB02,hydrocortisone,D07AB02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,D07AD01,clobetasol,D07AD01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,D08AC02,chlorhexidine,D08AC02,4,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,D10AD53,,D10AD53,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,D10AF51,,D10AF51,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,D11AH01,tacrolimus,D11AH01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,D11AH02,,D11AH02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,D11AH04,alitretinoine,D11AH04,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,D11AX22,,D11AX22,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G02AD02,dinoprostone,G02AD02,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G02CB03,cabergoline,G02CB03,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G03AA09,desogestrel+ethinylestradiol,G03AA09,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G03AA10,,G03AA10,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G03AA12,,G03AA12,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G03AA18,,G03AA18,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G03AC10,,G03AC10,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G03BA03,testosterone,G03BA03,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G03CA03,estradiol,G03CA03,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G03CA04,estriol,G03CA04,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G03CC06,,G03CC06,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G03FA17,,G03FA17,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G03FB08,dydrogesterone+estradiol,G03FB08,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G03GA02,menotropine,G03GA02,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G03GA05,follitropine alfa,G03GA05,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G03GB02,clomifene,G03GB02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G04BD06,,G04BD06,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G04BD07,,G04BD07,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G04BD08,solifenacine,G04BD08,8,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G04BD11,fesoterodine,G04BD11,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G04BE03,sildenafil,G04BE03,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G04BE08,tadalafil,G04BE08,10,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G04BE10,,G04BE10,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G04CA02,tamsulosine,G04CA02,4,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G04CA04,silodosine,G04CA04,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G04CA53,solifenacine+tamsulosine,G04CA53,5,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,G04CB01,finasteride,G04CB01,4,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,H01AC01,somatropine,H01AC01,4,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,H01AX01,pegvisomant,H01AX01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,H01CC01,ganirelix,H01CC01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,H02AB02,dexamethasone,H02AB02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,H02AB04,methylprednisolone,H02AB04,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,H02AB08,triamcinolone,H02AB08,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,H03AA01,levothyroxine,H03AA01,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,H05AA02,teriparatide,H05AA02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,H05BX01,cinacalcet,H05BX01,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J01AA02,doxycycline,J01AA02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J01AA13,,J01AA13,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J01CA04,amoxicilline,J01CA04,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J01CE08,benzathine,J01CE08,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J01CR02,amoxicilline+clavulanate,J01CR02,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J01CR05,piperacilline+tazobactam,J01CR05,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J01DB05,cefadroxil,J01DB05,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J01DC02,cefuroxime,J01DC02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J01DD01,cefotaxime,J01DD01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J01DD02,ceftazidime,J01DD02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J01DF01,aztreonam,J01DF01,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J01DH02,meropenem,J01DH02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J01FA01,erythromycine,J01FA01,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J01FF01,clindamycine,J01FF01,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J01MA02,ciprofloxacine,J01MA02,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J01MA14,moxifloxacine,J01MA14,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J01XA02,teicoplanine,J01XA02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J01XB01,colistimethate,J01XB01,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J01XD03,,J01XD03,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J02AC01,fluconazole,J02AC01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J02AC02,itraconazole,J02AC02,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J02AC03,voriconazole,J02AC03,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J02AC04,posaconazole,J02AC04,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J05AB11,valaciclovir,J05AB11,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J05AF07,tenofovir,J05AF07,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J05AJ03,dolutegravir,J05AJ03,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J05AR03,emtricitabine+tenofovir,J05AR03,5,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J05AR06,efavirenz+emtricitabine+tenofovir,J05AR06,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J05AR19,emtricitabine+rilpivirine+tenofovir,J05AR19,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J05AR22,,J05AR22,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J06BA02,immunoglobuline normale,J06BA02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J06BB04,immunoglobuline hepatite,J06BB04,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J07AJ52,,J07AJ52,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J07AL02,polyoside pneumococcique serotype,J07AL02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J07BB02,antigenes+darwin+eis+inactive+missouri+pdm+souche+tokyo,J07BB02,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J07BC01,antigene surface hepatite,J07BC01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J07BP01,attenue+souche+virus chikungunya+vivant,J07BP01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,J07CA02,anatoxine diphterique+anatoxine tetanique+antigene coquelucheux anatoxine+antigene coquelucheux hemagglutinine+antigene coquelucheux pertactine+virus poliomyelitique souche,J07CA02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L01AA01,cyclophosphamide,L01AA01,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L01AA06,ifosfamide,L01AA06,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L01AA09,bendamustine,L01AA09,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L01BA01,methotrexate,L01BA01,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L01BA04,pemetrexed,L01BA04,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L01BC02,fluorouracile,L01BC02,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L01BC05,gemcitabine,L01BC05,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L01BC06,capecitabine,L01BC06,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L01CB01,etoposide,L01CB01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L01CD02,docetaxel,L01CD02,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L01CE02,irinotecan,L01CE02,4,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L01CX01,trabectedine,L01CX01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L01DB01,doxorubicine,L01DB01,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L01DB03,epirubicine,L01DB03,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L01DB07,mitoxantrone,L01DB07,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L01DC03,mitomycine,L01DC03,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L01EA01,imatinib,L01EA01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L01EB02,erlotinib,L01EB02,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L01EE03,binimetinib,L01EE03,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L01EX02,sorafenib,L01EX02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L01XA02,carboplatine,L01XA02,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L01XA03,oxaliplatine,L01XA03,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L01XD04,acide aminolevulinique,L01XD04,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L01XX05,hydroxycarbamide,L01XX05,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L02BB03,bicalutamide,L02BB03,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L02BG04,letrozole,L02BG04,4,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L02BX03,abiraterone,L02BX03,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L03AA02,filgrastim,L03AA02,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L03AA14,lipegfilgrastim,L03AA14,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L03AX03,bacterie,L03AX03,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L03AX16,plerixafor,L03AX16,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L04AB02,infliximab,L04AB02,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L04AB04,adalimumab,L04AB04,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L04AB05,certolizumab,L04AB05,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L04AC05,ustekinumab,L04AC05,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L04AC10,secukinumab,L04AC10,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L04AD02,tacrolimus,L04AD02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L04AX03,methotrexate,L04AX03,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L04AX04,lenalidomide,L04AX04,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,L04AX07,dimethyle,L04AX07,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,M01AB05,diclofenac,M01AB05,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,M01AE01,ibuprofene,M01AE01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,M01AE17,,M01AE17,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,M01AH01,celecoxib,M01AH01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,M01AH05,etoricoxib,M01AH05,7,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,M01AX05,glucosamine,M01AX05,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,M02AA13,ibuprofene,M02AA13,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,M03AC09,rocuronium,M03AC09,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,M04AA01,allopurinol,M04AA01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,M04AA03,febuxostat,M04AA03,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,M05BA03,pamidronate,M05BA03,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,M05BA04,alendronate,M05BA04,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,M05BA07,risedronate,M05BA07,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,M05BA08,acide zoledronique,M05BA08,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,M09AX01,hyaluronate,M09AX01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N01AH01,fentanyl,N01AH01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N01AH06,remifentanil,N01AH06,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N01AX07,etomidate,N01AX07,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N01AX10,propofol,N01AX10,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N01BA02,procaine,N01BA02,4,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N01BB04,prilocaine,N01BB04,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N01BB09,ropivacaine,N01BB09,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N01BB52,lidocaine+prilocaine,N01BB52,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N02AB02,,N02AB02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N02AB03,fentanyl,N02AB03,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N02AX02,tramadol,N02AX02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N02BA01,acide acetylsalicylique,N02BA01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N02BE01,paracetamol,N02BE01,4,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N02BF01,gabapentine,N02BF01,5,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N02BF02,pregabaline,N02BF02,5,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N02CC01,sumatriptan,N02CC01,18,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N02CC02,naratriptan,N02CC02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N02CC03,zolmitriptan,N02CC03,8,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N03AA02,phenobarbital,N03AA02,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N03AX11,topiramate,N03AX11,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N04BD02,rasagiline,N04BD02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N05AH03,olanzapine,N05AH03,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N05AH04,quetiapine,N05AH04,20,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N05AL05,amisulpride,N05AL05,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N05AX08,risperidone,N05AX08,5,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N05AX12,aripiprazole,N05AX12,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N05AX13,paliperidone,N05AX13,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N05BA06,lorazepam,N05BA06,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N05BA12,alprazolam,N05BA12,4,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N05BA18,loflazepate,N05BA18,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N05BA21,clotiazepam,N05BA21,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N05CD08,midazolam,N05CD08,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N05CF01,zopiclone,N05CF01,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N05CF02,zolpidem,N05CF02,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N06AB04,citalopram,N06AB04,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N06AB05,paroxetine,N06AB05,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N06AB06,sertraline,N06AB06,5,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N06AB08,fluvoxamine,N06AB08,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N06AB10,escitalopram,N06AB10,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N06AX11,mirtazapine,N06AX11,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N06AX12,,N06AX12,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N06AX16,venlafaxine,N06AX16,8,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N06AX21,duloxetine,N06AX21,10,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N06AX26,vortioxetine,N06AX26,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N06BA04,methylphenidate,N06BA04,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N06BA09,,N06BA09,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N06BA12,,N06BA12,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N06BC01,cafeine,N06BC01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N06DA02,donepezil,N06DA02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N06DA03,rivastigmine,N06DA03,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,N07CA01,betahistine,N07CA01,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,P01AX06,atovaquone,P01AX06,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,P01BB51,atovaquone+proguanil,P01BB51,6,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,P01BC02,mefloquine,P01BC02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,R01AD59,mometasone+olopatadine,R01AD59,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,R01BA52,,R01BA52,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,R03AK10,fluticasone+vilanterol,R03AK10,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,R03AK14,indacaterol+mometasone,R03AK14,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,R03AL03,umeclidinium+vilanterol,R03AL03,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,R03BA02,budesonide,R03BA02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,R03CA02,,R03CA02,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,R03CC02,salbutamol,R03CC02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,R03DC03,montelukast,R03DC03,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,R03DX10,benralizumab,R03DX10,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,R05DA09,dextromethorphane,R05DA09,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,R06AB54,,R06AB54,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,R06AE07,cetirizine,R06AE07,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,R06AE09,levocetirizine,R06AE09,5,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,R06AX13,loratadine,R06AX13,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,R06AX22,ebastine,R06AX22,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,R06AX27,desloratadine,R06AX27,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,S01AA12,tobramycine,S01AA12,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,S01AA13,acide fusidique,S01AA13,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,S01BC03,diclofenac,S01BC03,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,S01CA01,dexamethasone+oxytetracycline,S01CA01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,S01EB02,carbachol,S01EB02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,S01ED01,timolol,S01ED01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,S01ED51,dorzolamide+timolol,S01ED51,5,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,S01EE03,bimatoprost,S01EE03,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,S01EE04,travoprost,S01EE04,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,S01HA02,oxybuprocaine,S01HA02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,S01JA01,fluoresceine,S01JA01,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,V03AB06,,V03AB06,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,V03AB14,protamine,V03AB14,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,V03AB15,naloxone,V03AB15,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,V03AB17,methylthioninium,V03AB17,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,V03AC03,deferasirox,V03AC03,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,V03AE02,sevelamer,V03AE02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,V03AE10,cyclosilicate,V03AE10,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,V03AN01,oxygene,V03AN01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,V08AB05,iopromide,V08AB05,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,V08AB07,ioversol,V08AB07,3,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,V08AB11,iobitridol,V08AB11,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,V08CA02,dota+gadolinium,V08CA02,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,V08CA04,gadoteridol,V08CA04,2,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,V08CA08,gadobenate,V08CA08,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,V08CA12,,V08CA12,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,V09AA02,,V09AA02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,V09GA01,tetrakis,V09GA01,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,V09HA03,,V09HA03,1,,,
+2026-12-10T13:50:57+01:00,voisins:Belgique,debut,V10BX02,,V10BX02,1,,,
+2026-12-10T13:50:57+01:00,voisins:Espagne,fin,J01AA02,doxycycline,J01AA02,1,,,

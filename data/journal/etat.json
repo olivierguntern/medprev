@@ -1208,14 +1208,6 @@
 "publie": "13/11/2025",
 "valeur": "Remise"
 },
-"methylphenidate-eg-lp-36-mg-et-54-mg-comprime-a-liberation-prolongee-methylphenidate-chlorhydrate-de": {
-"cle": "methylphenidate",
-"debut": "10/06/2026",
-"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/methylphenidate-eg-lp-36-mg-et-54-mg-comprime-a-liberation-prolongee-methylphenidate-chlorhydrate-de",
-"nom": "Méthylphénidate EG LP 36 mg et 54 mg, comprimé à libération prolongée",
-"publie": "13/11/2025",
-"valeur": "Remise"
-},
 "methylphenidate-viatris-lp-comprime-a-liberation-prolongee-methylphenidate-chlorhydrate-de": {
 "cle": "methylphenidate",
 "debut": "16/06/2026",
@@ -2400,6 +2392,14 @@
 "publie": "19/07/2024",
 "valeur": "Remise"
 },
+"xurta-20-mg-et-40-mg-gelule-lisdexamfetamine-dimesilate-de": {
+"cle": "lisdexamfetamine",
+"debut": "23/11/2026",
+"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/xurta-20-mg-et-40-mg-gelule-lisdexamfetamine-dimesilate-de",
+"nom": "Xurta 20 mg et 40 mg, gélule",
+"publie": "10/12/2026",
+"valeur": "Tension"
+},
 "yellox-0-9-mg-ml-collyre-en-solution-bromfenac-sodique-sesquihydrate": {
 "cle": "bromfenac",
 "debut": "06/08/2026",
@@ -2471,6 +2471,3223 @@
 "nom": "Zyvoxid 100 mg/5 ml, granulés pour suspension buvable",
 "publie": "26/05/2026",
 "valeur": "Remise"
+}
+},
+"epidemie": {
+"syndromes-grippaux": {
+"cle": "",
+"debut": "2026-11-30",
+"lien": "https://www.sentiweb.fr",
+"nom": "Syndromes grippaux en hausse rapide",
+"valeur": "137 contre 82"
+}
+},
+"fda-liste-rouge": {
+"8046255canadainc|CA": {
+"cle": "",
+"debut": "2019-10-09",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "8046255 Canada Inc.",
+"valeur": "CA"
+},
+"aadivighneshchempvtltd|IN": {
+"cle": "",
+"debut": "2014-05-05",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Aadivighnesh Chem PVT. LTD.",
+"valeur": "IN"
+},
+"aartidrugsltd|IN": {
+"cle": "",
+"debut": "2015-03-23",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Aarti Drugs Ltd",
+"valeur": "IN"
+},
+"advancezincteklimited|AU": {
+"cle": "",
+"debut": "2026-01-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Advance Zinctek Limited",
+"valeur": "AU"
+},
+"aghairltd|CA": {
+"cle": "",
+"debut": "2022-10-28",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "AG Hair Ltd.",
+"valeur": "CA"
+},
+"akronformulationsindiaprivatelimited|IN": {
+"cle": "",
+"debut": "2024-11-26",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "AKRON FORMULATIONS INDIA PRIVATE LIMITED",
+"valeur": "IN"
+},
+"alchymarsicmsmprivatelimited|IN": {
+"cle": "",
+"debut": "2026-05-19",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Alchymars ICM SM Private Limited",
+"valeur": "IN"
+},
+"alcoholeradezapopansadecv|MX": {
+"cle": "",
+"debut": "2024-02-14",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "ALCOHOLERA DE ZAPOPAN S.A. DE C.V.",
+"valeur": "MX"
+},
+"aleedainc|CA": {
+"cle": "",
+"debut": "2012-05-29",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Aleeda Inc",
+"valeur": "CA"
+},
+"allegrinispa|IT": {
+"cle": "",
+"debut": "2024-02-14",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Allegrini Spa",
+"valeur": "IT"
+},
+"almonhealthcareprivatelimited|IN": {
+"cle": "",
+"debut": "2026-06-09",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Almon Healthcare Private Limited",
+"valeur": "IN"
+},
+"amantahealthcareltd|IN": {
+"cle": "",
+"debut": "2014-03-12",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Amanta Healthcare Ltd.",
+"valeur": "IN"
+},
+"amaroscoltd|KR": {
+"cle": "",
+"debut": "2017-08-23",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Amaros Co., Ltd",
+"valeur": "KR"
+},
+"amliontoothpastemfgsdn|MY": {
+"cle": "",
+"debut": "2023-08-17",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "AmLion Toothpaste Mfg Sdn",
+"valeur": "MY"
+},
+"ammanpharmaceuticalindustries|JO": {
+"cle": "",
+"debut": "2023-04-28",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "AMMAN PHARMACEUTICAL INDUSTRIES",
+"valeur": "JO"
+},
+"amsalchempvtltd|IN": {
+"cle": "",
+"debut": "2013-04-11",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Amsal Chem Pvt. Ltd.",
+"valeur": "IN"
+},
+"anicarepharmaceuticalspvtltd|IN": {
+"cle": "",
+"debut": "2023-07-12",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Anicare Pharmaceuticals Pvt Ltd.",
+"valeur": "IN"
+},
+"ansa|TR": {
+"cle": "",
+"debut": "2009-09-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Ansa",
+"valeur": "TR"
+},
+"aromasparaelalmasa|?": {
+"cle": "",
+"debut": "2024-02-29",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Aromas Para El Alma S.A.",
+"valeur": "?"
+},
+"arubaaloebalmnv|AW": {
+"cle": "",
+"debut": "2024-04-15",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Aruba Aloe Balm N.V.",
+"valeur": "AW"
+},
+"asadamillingcoltd|JP": {
+"cle": "",
+"debut": "2013-02-13",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Asada Milling Co., Ltd.",
+"valeur": "JP"
+},
+"asanumacorporationsagamiharafactory|JP": {
+"cle": "",
+"debut": "2026-01-09",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Asanuma Corporation - Sagamihara Factory",
+"valeur": "JP"
+},
+"aspenbiopharmalabspvtltd|IN": {
+"cle": "",
+"debut": "2025-01-15",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Aspen Biopharma Labs Pvt., Ltd.",
+"valeur": "IN"
+},
+"aspensasterileoperationsptyltd|ZA": {
+"cle": "",
+"debut": "2025-02-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Aspen SA Sterile Operations (Pty) Ltd.",
+"valeur": "ZA"
+},
+"astralsteritechprivateltd|IN": {
+"cle": "",
+"debut": "2023-10-26",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Astral SteriTech Private Ltd.",
+"valeur": "IN"
+},
+"attixpharmaceuticalsinc|CA": {
+"cle": "",
+"debut": "2015-02-18",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Attix Pharmaceuticals Inc.",
+"valeur": "CA"
+},
+"attixpharmaceuticalsxiamen|CN": {
+"cle": "",
+"debut": "2016-05-13",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Attix Pharmaceuticals (Xiamen)",
+"valeur": "CN"
+},
+"aurolabtrust|IN": {
+"cle": "",
+"debut": "2026-08-28",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Aurolab Trust",
+"valeur": "IN"
+},
+"ausmeticsdailychemicalsguangzhoucoltd|CN": {
+"cle": "",
+"debut": "2016-12-20",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Ausmetics Daily Chemicals (Guangzhou) Co. Ltd.",
+"valeur": "CN"
+},
+"avariahealthbeautycorp|CA": {
+"cle": "",
+"debut": "2023-04-14",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Avaria Health & Beauty Corp.",
+"valeur": "CA"
+},
+"aztexenterprisesltd|CA": {
+"cle": "",
+"debut": "2017-10-19",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Aztex Enterprises Ltd.",
+"valeur": "CA"
+},
+"babikianhealthcareproductscjsc|AM": {
+"cle": "",
+"debut": "2026-06-22",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Babikian Healthcare Products, CJSC",
+"valeur": "AM"
+},
+"babikianhealthcareproducts|AM": {
+"cle": "",
+"debut": "2026-06-22",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "BABIKIAN HEALTHCARE PRODUCTS",
+"valeur": "AM"
+},
+"badrivishalchemicalspharmaceuticals|IN": {
+"cle": "",
+"debut": "2016-12-19",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Badrivishal Chemicals & Pharmaceuticals",
+"valeur": "IN"
+},
+"baoyingcountyfukangmedicalappliancecoltd|CN": {
+"cle": "",
+"debut": "2016-09-20",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Baoying County Fukang Medical Appliance Co., Ltd.",
+"valeur": "CN"
+},
+"baroxcoltd|KR": {
+"cle": "",
+"debut": "2018-11-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Barox Co., Ltd.",
+"valeur": "KR"
+},
+"baxterhealthcare|CA": {
+"cle": "",
+"debut": "2014-04-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Baxter Healthcare",
+"valeur": "CA"
+},
+"bbcgrouplimited|CN": {
+"cle": "",
+"debut": "2020-09-23",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "BBC Group Limited",
+"valeur": "CN"
+},
+"bbcossrl|IT": {
+"cle": "",
+"debut": "2017-11-27",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "BBCOS srl",
+"valeur": "IT"
+},
+"beannechemicalco|TW": {
+"cle": "",
+"debut": "2012-09-28",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Beanne Chemical Co.",
+"valeur": "TW"
+},
+"beijingrimengbiologicaltechnologycoltd|CN": {
+"cle": "",
+"debut": "2018-01-24",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Beijing Rimeng Biological Technology Co. Ltd.",
+"valeur": "CN"
+},
+"beijingshunxinmeihuabiotechnicalcoltd|CN": {
+"cle": "",
+"debut": "2014-07-22",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Beijing Shunxin Meihua Bio-technical Co., Ltd.",
+"valeur": "CN"
+},
+"beijingtaiyangpharmaceuticalindustrycompanyltd|CN": {
+"cle": "",
+"debut": "2016-04-29",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Beijing Taiyang Pharmaceutical Industry Company Ltd",
+"valeur": "CN"
+},
+"beijingxinggulvsantechnologycoltd|CN": {
+"cle": "",
+"debut": "2022-08-01",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Beijing Xinggu Lvsan Technology Co., Ltd",
+"valeur": "CN"
+},
+"bepharmaceuticalsprivateltd|IN": {
+"cle": "",
+"debut": "2015-08-21",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "BE Pharmaceuticals Private Ltd.",
+"valeur": "IN"
+},
+"betafarmaspa|IT": {
+"cle": "",
+"debut": "2023-08-11",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Betafarma SPA",
+"valeur": "IT"
+},
+"betonesadecv|MX": {
+"cle": "",
+"debut": "2024-03-11",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Betone, S.A. de C.V.",
+"valeur": "MX"
+},
+"bhargavaphytolabprivatelimited|IN": {
+"cle": "",
+"debut": "2024-11-15",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Bhargava Phytolab Private Limited",
+"valeur": "IN"
+},
+"bibproductionpackagingbv|NL": {
+"cle": "",
+"debut": "2018-08-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "BiB Production & Packaging B.V.",
+"valeur": "NL"
+},
+"bicooyacosmeticslimited|CN": {
+"cle": "",
+"debut": "2017-06-29",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Bicooya Cosmetics Limited",
+"valeur": "CN"
+},
+"billbeautyandhealthproductsltd|CA": {
+"cle": "",
+"debut": "2018-07-24",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Bill Beauty and Health Products Ltd.",
+"valeur": "CA"
+},
+"bingbingpharmaceuticalhubeicoltd|CN": {
+"cle": "",
+"debut": "2019-08-22",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Bingbing Pharmaceutical (Hubei) Co., Ltd",
+"valeur": "CN"
+},
+"bioasiaworldwidesdnbhd|MY": {
+"cle": "",
+"debut": "2025-02-20",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Bioasia Worldwide Sdn Bhd",
+"valeur": "MY"
+},
+"biotekindia|IN": {
+"cle": "",
+"debut": "2021-03-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Biotek India",
+"valeur": "IN"
+},
+"bjainpharmaceuticalsprivatelimited|IN": {
+"cle": "",
+"debut": "2019-01-17",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "B. JAIN PHARMACEUTICALS PRIVATE LIMITED",
+"valeur": "IN"
+},
+"bluetechchemicalslimited|CN": {
+"cle": "",
+"debut": "2010-09-17",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Bluetech Chemicals Limited",
+"valeur": "CN"
+},
+"boaixindafoodcoltd|CN": {
+"cle": "",
+"debut": "2010-09-17",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Boai Xinda Food Co., Ltd.",
+"valeur": "CN"
+},
+"bodywellnaturalskincareinc|CA": {
+"cle": "",
+"debut": "2024-02-05",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Bodywell Natural Skin Care Inc.",
+"valeur": "CA"
+},
+"brandsinternationalcorporation|CA": {
+"cle": "",
+"debut": "2024-10-28",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Brands International Corporation",
+"valeur": "CA"
+},
+"brassicapharmaprivateltd|IN": {
+"cle": "",
+"debut": "2024-01-30",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Brassica Pharma Private Ltd",
+"valeur": "IN"
+},
+"brsas|FR": {
+"cle": "",
+"debut": "2018-01-17",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "BR SAS",
+"valeur": "FR"
+},
+"cantonlaboratoriesprivateltd|IN": {
+"cle": "",
+"debut": "2014-04-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Canton Laboratories Private Ltd.",
+"valeur": "IN"
+},
+"caomedicalequipmentcoltd|CN": {
+"cle": "",
+"debut": "2018-11-26",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "CAO Medical Equipment Co., Ltd.",
+"valeur": "CN"
+},
+"cartibrasbeneficiadoradeprodutosanimaisltda|BR": {
+"cle": "",
+"debut": "2020-04-13",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Cartibras Beneficiadora De Produtos Animais Ltda",
+"valeur": "BR"
+},
+"casmaracosmeticssa|ES": {
+"cle": "",
+"debut": "2017-10-12",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Casmara Cosmetics, S.A.",
+"valeur": "ES"
+},
+"catwalkcosmeticlaboratoriesptyltd|ZA": {
+"cle": "",
+"debut": "2024-11-18",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Catwalk Cosmetic Laboratories Pty Ltd.",
+"valeur": "ZA"
+},
+"cbschemlimited|?": {
+"cle": "",
+"debut": "2013-08-31",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "CBSCHEM LIMITED",
+"valeur": "?"
+},
+"cellexcinternationalinc|CA": {
+"cle": "",
+"debut": "2017-06-02",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Cellex-C International Inc.",
+"valeur": "CA"
+},
+"cellinkab|SE": {
+"cle": "",
+"debut": "2021-10-22",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Cellink AB",
+"valeur": "SE"
+},
+"centrientpharmaceuticalsindiaprivatelimited|IN": {
+"cle": "",
+"debut": "2022-11-21",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Centrient Pharmaceuticals India Private Limited",
+"valeur": "IN"
+},
+"centurionlaboratoriesprivatelimited|IN": {
+"cle": "",
+"debut": "2019-03-11",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Centurion Laboratories Private Limited",
+"valeur": "IN"
+},
+"cercikozmetikveotelekipmanlaripazarlamaicvedisticaretlimitedsirketi|TR": {
+"cle": "",
+"debut": "2023-10-27",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Cerci Kozmetik Ve Otel Ekipmanlari Pazarlama Ic Ve Dis Ticaret Limited Sirketi",
+"valeur": "TR"
+},
+"cgalimited|?": {
+"cle": "",
+"debut": "2019-11-21",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "CGA Limited",
+"valeur": "?"
+},
+"changshuhuagangpharmaceuticalscoltd|CN": {
+"cle": "",
+"debut": "2013-09-30",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Changshu Huagang Pharmaceuticals Co., Ltd",
+"valeur": "CN"
+},
+"changzhouanyuanimportexport|CN": {
+"cle": "",
+"debut": "2017-08-11",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Changzhou Anyuan Import & Export",
+"valeur": "CN"
+},
+"changzhoujintanqianyaopharmaceuticalrawmaterials|CN": {
+"cle": "",
+"debut": "2017-05-04",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Changzhou Jintan Qianyao Pharmaceutical Raw Materials",
+"valeur": "CN"
+},
+"changzhousplcompanyltd|CN": {
+"cle": "",
+"debut": "2009-09-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Changzhou SPL Company, Ltd.",
+"valeur": "CN"
+},
+"chanyathingmedicinefactory|?": {
+"cle": "",
+"debut": "2015-12-03",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Chan Yat Hing Medicine Factory",
+"valeur": "?"
+},
+"chemlandcoltd|KR": {
+"cle": "",
+"debut": "2019-12-17",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Chemland Co., Ltd.",
+"valeur": "KR"
+},
+"chengdubrilliantbiopharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2025-07-09",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Chengdu Brilliant Biopharmaceutical Co., Ltd.",
+"valeur": "CN"
+},
+"chengduinnovationpharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2025-01-17",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "CHENGDU INNOVATION PHARMACEUTICAL CO.,LTD",
+"valeur": "CN"
+},
+"chengdushengnuobiopharmcoltd|CN": {
+"cle": "",
+"debut": "2026-09-19",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Chengdu Shengnuo Biopharm Co., Ltd.",
+"valeur": "CN"
+},
+"chiaghltd|GR": {
+"cle": "",
+"debut": "2013-05-06",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "CHIA GH LTD.",
+"valeur": "GR"
+},
+"chinaresourcessanjiumedicalpharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2014-09-03",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "China Resources Sanjiu Medical & Pharmaceutical Co., Ltd.",
+"valeur": "CN"
+},
+"chinaresourceszizhupharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2017-03-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "China Resources Zizhu Pharmaceutical Co., Ltd.",
+"valeur": "CN"
+},
+"chongqingimperialbiochemco|CN": {
+"cle": "",
+"debut": "2009-09-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Chongqing Imperial Bio Chem Co",
+"valeur": "CN"
+},
+"chongqinglummypharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2016-04-19",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Chongqing Lummy Pharmaceutical Co. Ltd.",
+"valeur": "CN"
+},
+"chongqingpaiquiangagribyproductcoltd|CN": {
+"cle": "",
+"debut": "2009-09-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Chongqing Paiquiang Agribyproduct Co., Ltd",
+"valeur": "CN"
+},
+"chunwoopharmaceuticalcoltd|KR": {
+"cle": "",
+"debut": "2023-09-22",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Chunwoo Pharmaceutical Co., Ltd.",
+"valeur": "KR"
+},
+"cisbiobioassays|FR": {
+"cle": "",
+"debut": "2009-09-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "CISBIO BIOASSAYS",
+"valeur": "FR"
+},
+"cixizhixinbirdcleancareproductcoltd|CN": {
+"cle": "",
+"debut": "2016-11-22",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Cixi Zhixin Bird Clean-Care Product Co., Ltd.",
+"valeur": "CN"
+},
+"cloversaptyltd|ZA": {
+"cle": "",
+"debut": "2010-09-17",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Clover S.A. (Pty)Ltd",
+"valeur": "ZA"
+},
+"cmhpprivatelimited|IN": {
+"cle": "",
+"debut": "2023-03-06",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "CMHP Private Limited",
+"valeur": "IN"
+},
+"cmicosmeticmanufacturersinc|CA": {
+"cle": "",
+"debut": "2015-09-28",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "CMI Cosmetic Manufacturers Inc.",
+"valeur": "CA"
+},
+"cohesionbiotecprivatelimited|IN": {
+"cle": "",
+"debut": "2026-10-27",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "COHESION BIOTEC PRIVATE LIMITED",
+"valeur": "IN"
+},
+"compagnieorisindustrielpib|FR": {
+"cle": "",
+"debut": "2009-09-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Compagnie Oris Industrie Lpib",
+"valeur": "FR"
+},
+"contacareophthalmicsdiagnostics|IN": {
+"cle": "",
+"debut": "2019-02-20",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Contacare Ophthalmics & Diagnostics",
+"valeur": "IN"
+},
+"coralpharmaceuticalsltd|?": {
+"cle": "",
+"debut": "2019-09-25",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Coral Pharmaceuticals LTD",
+"valeur": "?"
+},
+"corporativoserysisderldecv|MX": {
+"cle": "",
+"debut": "2020-01-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Corporativo Serysi, S. De R.L. De C.V.",
+"valeur": "MX"
+},
+"cosmaceuticalresearchlabinc|CA": {
+"cle": "",
+"debut": "2025-03-20",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Cosmaceutical Research Lab Inc.",
+"valeur": "CA"
+},
+"cosmelabcoltd|KR": {
+"cle": "",
+"debut": "2019-11-12",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Cosmelab Co Ltd",
+"valeur": "KR"
+},
+"cosmeticmanufacturersaustptyltd|AU": {
+"cle": "",
+"debut": "2026-01-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Cosmetic Manufacturers (Aust) Pty Ltd.",
+"valeur": "AU"
+},
+"cosmobiocoltd|KR": {
+"cle": "",
+"debut": "2021-09-20",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Cosmo Bio Co., Ltd.",
+"valeur": "KR"
+},
+"ctdreamcoltd|KR": {
+"cle": "",
+"debut": "2024-04-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "C&T Dream Co., Ltd.",
+"valeur": "KR"
+},
+"daburindialimited|IN": {
+"cle": "",
+"debut": "2026-06-05",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Dabur India Limited",
+"valeur": "IN"
+},
+"daitokaseikogyocoltd|JP": {
+"cle": "",
+"debut": "2017-10-25",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Daito Kasei Kogyo Co., Ltd.",
+"valeur": "JP"
+},
+"deltalaboratoriesptyltd|AU": {
+"cle": "",
+"debut": "2017-09-28",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Delta Laboratories Pty Ltd",
+"valeur": "AU"
+},
+"dentalkosmetikgmbhcokg|DE": {
+"cle": "",
+"debut": "2020-01-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Dental-Kosmetik GmbH & Co. KG",
+"valeur": "DE"
+},
+"deqingjiaroudailychemicalcoltd|CN": {
+"cle": "",
+"debut": "2024-02-13",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Deqing Jiarou Daily Chemical Co., Ltd",
+"valeur": "CN"
+},
+"dermamealcoltd|KR": {
+"cle": "",
+"debut": "2019-07-19",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "DERMAMEAL CO., LTD.",
+"valeur": "KR"
+},
+"dermapharmas|DK": {
+"cle": "",
+"debut": "2020-03-09",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "DermaPharm A/S",
+"valeur": "DK"
+},
+"deservinghealthinternationalcorp|CA": {
+"cle": "",
+"debut": "2017-11-02",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Deserving Health International Corp",
+"valeur": "CA"
+},
+"dibarnutricionalsderldecv|MX": {
+"cle": "",
+"debut": "2020-11-06",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Dibar Nutricional S. de R.L. de C.V.",
+"valeur": "MX"
+},
+"diorakimyasanayiveticaretlimitedsirketi|TR": {
+"cle": "",
+"debut": "2024-10-16",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Diora Kimya Sanayi ve Ticaret Limited Sirketi",
+"valeur": "TR"
+},
+"dongguanjervayindustrialcoltd|CN": {
+"cle": "",
+"debut": "2023-01-19",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Dongguan Jervay Industrial Co.,LTD",
+"valeur": "CN"
+},
+"drretterecretterwladyslaw|PL": {
+"cle": "",
+"debut": "2022-03-04",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Dr Retter Ec Retter Wladyslaw",
+"valeur": "PL"
+},
+"dyserssal|ES": {
+"cle": "",
+"debut": "2009-09-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Dysers S.A.L.",
+"valeur": "ES"
+},
+"eksamillssadecv|MX": {
+"cle": "",
+"debut": "2022-08-16",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Eksa Mills S.A. de C.V.",
+"valeur": "MX"
+},
+"emcurepharmaceuticalslimited|IN": {
+"cle": "",
+"debut": "2015-07-13",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Emcure Pharmaceuticals Limited",
+"valeur": "IN"
+},
+"engeneicpty|AU": {
+"cle": "",
+"debut": "2026-12-01",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "ENGENEIC PTY",
+"valeur": "AU"
+},
+"enpranicoltd|KR": {
+"cle": "",
+"debut": "2019-07-15",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Enprani Co., Ltd.",
+"valeur": "KR"
+},
+"enviroservechemicalscleanersltd|CA": {
+"cle": "",
+"debut": "2024-04-01",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "EnviroServe Chemicals & Cleaners Ltd.",
+"valeur": "CA"
+},
+"erkulkozmetiksanayiveticaretas|TR": {
+"cle": "",
+"debut": "2026-03-17",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Erkul Kozmetik Sanayi ve Ticaret A.S.",
+"valeur": "TR"
+},
+"essndglobal|IN": {
+"cle": "",
+"debut": "2020-01-31",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "ESSND GLOBAL",
+"valeur": "IN"
+},
+"estercoltd|KR": {
+"cle": "",
+"debut": "2024-02-20",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Ester Co., Ltd.",
+"valeur": "KR"
+},
+"europharmaconceptslimited|IE": {
+"cle": "",
+"debut": "2018-02-22",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Europharma Concepts Limited",
+"valeur": "IE"
+},
+"everlaanorganicsinc|CA": {
+"cle": "",
+"debut": "2025-05-23",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Everlaan Organics Inc",
+"valeur": "CA"
+},
+"excelvision|FR": {
+"cle": "",
+"debut": "2026-04-27",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Excel Vision",
+"valeur": "FR"
+},
+"fancystageunipessoallda|PT": {
+"cle": "",
+"debut": "2023-05-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "FANCYSTAGE, UNIPESSOAL, LDA.",
+"valeur": "PT"
+},
+"farmaquimiasadecv|MX": {
+"cle": "",
+"debut": "2012-02-23",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Farma Quimia S.A. de C.V.",
+"valeur": "MX"
+},
+"feifahmedicalmanufacturingpteltd|SG": {
+"cle": "",
+"debut": "2026-11-06",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Fei Fah Medical Manufacturing Pte. Ltd.",
+"valeur": "SG"
+},
+"fercypersonalcareproductscoltd|CN": {
+"cle": "",
+"debut": "2012-05-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Fercy Personal Care Products Co., Ltd",
+"valeur": "CN"
+},
+"ficosotaltd|BG": {
+"cle": "",
+"debut": "2020-01-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "FICOSOTA LTD",
+"valeur": "BG"
+},
+"firsoncoltd|KR": {
+"cle": "",
+"debut": "2017-05-11",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Firson Co., Ltd.",
+"valeur": "KR"
+},
+"firstchamcoltd|KR": {
+"cle": "",
+"debut": "2024-03-25",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "FirstCham Co., Ltd.",
+"valeur": "KR"
+},
+"fleminglaboratorieslimited|IN": {
+"cle": "",
+"debut": "2017-10-20",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Fleming Laboratories Limited",
+"valeur": "IN"
+},
+"flowchempharmaprivatelimited|IN": {
+"cle": "",
+"debut": "2026-01-22",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Flowchem Pharma Private Limited",
+"valeur": "IN"
+},
+"foshanbioursbiosciencescoltd|CN": {
+"cle": "",
+"debut": "2020-10-22",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Foshan Biours Biosciences Co., Ltd.",
+"valeur": "CN"
+},
+"foshanflyingmedicalproductscoltd|CN": {
+"cle": "",
+"debut": "2017-05-23",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Foshan Flying Medical Products Co., Ltd.",
+"valeur": "CN"
+},
+"foshanjinxiongtechnologycoltd|CN": {
+"cle": "",
+"debut": "2018-02-14",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Foshan Jinxiong Technology Co., Ltd.",
+"valeur": "CN"
+},
+"foshanmiweicosmeticscoltd|CN": {
+"cle": "",
+"debut": "2026-02-13",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Foshan Miwei Cosmetics Co., Ltd.",
+"valeur": "CN"
+},
+"foshanyiyinghygieneproductscoltd|CN": {
+"cle": "",
+"debut": "2025-08-27",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Foshan Yiying Hygiene Products Co., Ltd",
+"valeur": "CN"
+},
+"friendsuniontianjinenterprisesltd|CN": {
+"cle": "",
+"debut": "2010-09-17",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "FriendsUnion(Tianjin) enterprises ltd.",
+"valeur": "CN"
+},
+"furleybioextractssdnbhd|MY": {
+"cle": "",
+"debut": "2021-05-07",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Furley Bioextracts SDN BHD",
+"valeur": "MY"
+},
+"fuzhoudifengbiotechcoltd|CN": {
+"cle": "",
+"debut": "2023-08-31",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Fuzhou Difeng Bio-Tech Co., Ltd.",
+"valeur": "CN"
+},
+"geminipackagingltd|CA": {
+"cle": "",
+"debut": "2015-12-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Gemini Packaging Ltd.",
+"valeur": "CA"
+},
+"gfaproductionxiamencoltd|CN": {
+"cle": "",
+"debut": "2024-06-12",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "GFA Production Xiamen Co., Ltd.",
+"valeur": "CN"
+},
+"glandchemicalsprivatelimited|IN": {
+"cle": "",
+"debut": "2018-08-01",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Gland Chemicals Private Limited",
+"valeur": "IN"
+},
+"glenmarkpharmaceuticalslimited|IN": {
+"cle": "",
+"debut": "2022-10-25",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Glenmark Pharmaceuticals Limited",
+"valeur": "IN"
+},
+"glicerinasindustrialessadecv|MX": {
+"cle": "",
+"debut": "2024-01-16",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Glicerinas Industriales, S.A de C.V",
+"valeur": "MX"
+},
+"glintcosmeticsprivateltd|IN": {
+"cle": "",
+"debut": "2019-04-17",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Glint Cosmetics Private Ltd",
+"valeur": "IN"
+},
+"globalcosmeticschinacompanylimited|CN": {
+"cle": "",
+"debut": "2024-02-16",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Global Cosmetics (China) Company Limited",
+"valeur": "CN"
+},
+"globalpharmahealthcareprivatelimited|IN": {
+"cle": "",
+"debut": "2023-01-03",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Global Pharma Healthcare Private Limited",
+"valeur": "IN"
+},
+"globaltreatsrl|RO": {
+"cle": "",
+"debut": "2020-03-17",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Global Treat Srl",
+"valeur": "RO"
+},
+"greencrosscorpeumseongplant|KR": {
+"cle": "",
+"debut": "2021-12-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Green Cross Corp_Eumseong Plant",
+"valeur": "KR"
+},
+"greenpharmaceuticalcoltd|KR": {
+"cle": "",
+"debut": "2023-07-17",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Green Pharmaceutical Co., Ltd.",
+"valeur": "KR"
+},
+"guangdongbangzemedicinecoltd|CN": {
+"cle": "",
+"debut": "2026-08-07",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Guangdong Bangze Medicine Co., Ltd",
+"valeur": "CN"
+},
+"guangdongpharmaceuticalfactory1|CN": {
+"cle": "",
+"debut": "2009-09-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Guangdong Pharmaceutical Factory #1",
+"valeur": "CN"
+},
+"guangdongrenheguozhuangbiotechnologycoltd|CN": {
+"cle": "",
+"debut": "2025-11-12",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Guangdong Renhe Guozhuang Biotechnology Co., Ltd.",
+"valeur": "CN"
+},
+"guangdongzhanjiangjiminpharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2017-08-21",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Guangdong Zhanjiang Jimin Pharmaceutical Co., Ltd.",
+"valeur": "CN"
+},
+"guangxiyulinpharmaceuticalgroupcoltd|CN": {
+"cle": "",
+"debut": "2025-09-26",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Guangxi Yulin Pharmaceutical Group Co. Ltd.",
+"valeur": "CN"
+},
+"guangzhoubaiyunshanpharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2017-10-25",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Guangzhou Baiyunshan Pharmaceutical Co., Ltd.",
+"valeur": "CN"
+},
+"guangzhoufantesybiotechnologycoltd|CN": {
+"cle": "",
+"debut": "2026-11-25",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Guangzhou Fantesy Biotechnology Co., Ltd.",
+"valeur": "CN"
+},
+"guangzhoufouresscientificcoltd|CN": {
+"cle": "",
+"debut": "2024-10-17",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Guangzhou Four E's Scientific Co., Ltd",
+"valeur": "CN"
+},
+"guangzhouhaishibiologicaltechnologycoltd|CN": {
+"cle": "",
+"debut": "2016-03-14",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Guangzhou Haishi Biological Technology Co., Ltd.",
+"valeur": "CN"
+},
+"guangzhoutincimaterialstechnologycoltd|CN": {
+"cle": "",
+"debut": "2019-11-27",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Guangzhou Tinci Materials Technology Co., Ltd.",
+"valeur": "CN"
+},
+"gulfpharmaceuticalindustriesjulphar|?": {
+"cle": "",
+"debut": "2012-01-31",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Gulf Pharmaceutical Industries - Julphar",
+"valeur": "?"
+},
+"gulsahuretimkozmetiksanayianonimsirketi|TR": {
+"cle": "",
+"debut": "2021-03-29",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Gulsah Uretim Kozmetik Sanayi Anonim Sirketi",
+"valeur": "TR"
+},
+"hampshirechemicalsltd|GB": {
+"cle": "",
+"debut": "2009-09-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Hampshire Chemicals, Ltd.",
+"valeur": "GB"
+},
+"hanbulcosmeticscoltd|KR": {
+"cle": "",
+"debut": "2018-03-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Hanbul Cosmetics Co., Ltd",
+"valeur": "KR"
+},
+"handockcosmeticscoltd|KR": {
+"cle": "",
+"debut": "2023-07-24",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Handock Cosmetics Co., Ltd.",
+"valeur": "KR"
+},
+"hangzhoubadidailyusechemicalcompany|CN": {
+"cle": "",
+"debut": "2019-07-30",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Hangzhou Badi Daily Use Chemical Company",
+"valeur": "CN"
+},
+"hangzhouglamcosbiotechcoltd|CN": {
+"cle": "",
+"debut": "2024-09-30",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Hangzhou Glamcos Biotech Co., Ltd.",
+"valeur": "CN"
+},
+"hangzhouguoguangtouringcommoditycoltd|CN": {
+"cle": "",
+"debut": "2018-10-05",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Hangzhou Guoguang Touring Commodity Co.,Ltd.",
+"valeur": "CN"
+},
+"hangzhouhuijibiotechnologycoltd|CN": {
+"cle": "",
+"debut": "2024-11-15",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Hangzhou Huiji Biotechnology Co., Ltd.",
+"valeur": "CN"
+},
+"hangzhoukariccommoditiescoltd|CN": {
+"cle": "",
+"debut": "2018-07-16",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Hangzhou Karic Commodities Co., Ltd.",
+"valeur": "CN"
+},
+"hangzhoulinkeweierdailychemicalscoltd|CN": {
+"cle": "",
+"debut": "2020-03-09",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Hangzhou Linkeweier Daily Chemicals Co., Ltd.",
+"valeur": "CN"
+},
+"hangzhousunkingnonwovenscoltd|CN": {
+"cle": "",
+"debut": "2018-12-11",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Hangzhou SunKing Nonwovens Co., Ltd.",
+"valeur": "CN"
+},
+"hangzhouyiqibiotechnologycoltd|CN": {
+"cle": "",
+"debut": "2026-01-30",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Hangzhou Yiqi Biotechnology Co., Ltd",
+"valeur": "CN"
+},
+"hangzhouzhongboindustrialcoltd|CN": {
+"cle": "",
+"debut": "2018-09-28",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Hangzhou Zhongbo Industrial Co., Ltd.",
+"valeur": "CN"
+},
+"harbinjixianglongbiotechcoltd|CN": {
+"cle": "",
+"debut": "2026-02-27",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Harbin Jixianglong Biotech Co., Ltd.",
+"valeur": "CN"
+},
+"healthbiotechlimited|IN": {
+"cle": "",
+"debut": "2018-04-03",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Health Biotech Limited",
+"valeur": "IN"
+},
+"healwellhomeoprivatelimited|IN": {
+"cle": "",
+"debut": "2025-03-31",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Healwell Homeo Private Limited",
+"valeur": "IN"
+},
+"helioralaboratoriesptyltd|AU": {
+"cle": "",
+"debut": "2022-10-28",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Heliora Laboratories Pty Ltd.",
+"valeur": "AU"
+},
+"henankangdimedicaldevicescoltd|CN": {
+"cle": "",
+"debut": "2019-10-25",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Henan Kangdi Medical Devices Co. Ltd",
+"valeur": "CN"
+},
+"herbionpakistanpvtltd|PK": {
+"cle": "",
+"debut": "2020-04-22",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Herbion Pakistan (Pvt.) Ltd.",
+"valeur": "PK"
+},
+"homeocaninc|CA": {
+"cle": "",
+"debut": "2017-05-03",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Homeocan Inc",
+"valeur": "CA"
+},
+"homeolabusainc|CA": {
+"cle": "",
+"debut": "2017-05-03",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Homeolab USA Inc.",
+"valeur": "CA"
+},
+"hongkongprosthodonticsmedicinelimited|?": {
+"cle": "",
+"debut": "2023-05-03",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Hong Kong Prosthodontics Medicine Limited",
+"valeur": "?"
+},
+"howardmedicalinternational|?": {
+"cle": "",
+"debut": "2021-01-25",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Howard Medical International",
+"valeur": "?"
+},
+"huaianzonghengbiotechcoltd|CN": {
+"cle": "",
+"debut": "2019-11-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Huaian Zongheng Bio-Tech Co., Ltd",
+"valeur": "CN"
+},
+"hubeidanaopharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2017-11-01",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Hubei Danao Pharmaceutical Co., Ltd.",
+"valeur": "CN"
+},
+"hubeigotohealthcarecoltd|CN": {
+"cle": "",
+"debut": "2018-01-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Hubei Goto Healthcare Co., Ltd.",
+"valeur": "CN"
+},
+"hubeikangzhengpharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2021-11-04",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Hubei Kangzheng Pharmaceutical Co., Ltd.",
+"valeur": "CN"
+},
+"hunannorchempharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2017-10-18",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Hunan Norchem Pharmaceutical Co. Ltd.",
+"valeur": "CN"
+},
+"huonscoltd|KR": {
+"cle": "",
+"debut": "2026-04-03",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Huons Co., Ltd.",
+"valeur": "KR"
+},
+"huzhouaupowersanitarycommodity|CN": {
+"cle": "",
+"debut": "2016-08-05",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Huzhou Aupower Sanitary Commodity",
+"valeur": "CN"
+},
+"idopharm|KR": {
+"cle": "",
+"debut": "2026-03-31",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "IDO PHARM",
+"valeur": "KR"
+},
+"imperialpalacecommoditydongguancoltd|CN": {
+"cle": "",
+"debut": "2025-01-23",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Imperial Palace Commodity (Dongguan) Co., Ltd.",
+"valeur": "CN"
+},
+"indianachemport|IN": {
+"cle": "",
+"debut": "2021-12-13",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Indiana Chem-Port",
+"valeur": "IN"
+},
+"industriacosmeticakentsa|?": {
+"cle": "",
+"debut": "2023-10-31",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Industria Cosmetica Kent SA",
+"valeur": "?"
+},
+"intaspharmaceuticalslimited|IN": {
+"cle": "",
+"debut": "2023-06-01",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Intas Pharmaceuticals Limited",
+"valeur": "IN"
+},
+"internationalcosmeticslimited|?": {
+"cle": "",
+"debut": "2017-11-28",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "International Cosmetics Limited",
+"valeur": "?"
+},
+"internationallaboratoriescorplimited|TH": {
+"cle": "",
+"debut": "2023-08-07",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "International Laboratories Corp., Limited",
+"valeur": "TH"
+},
+"jabonespardosa|ES": {
+"cle": "",
+"debut": "2013-10-01",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Jabones Pardo S.A.",
+"valeur": "ES"
+},
+"jabonesyproductosespecializadossadecv|MX": {
+"cle": "",
+"debut": "2018-08-01",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Jabones Y Productos Especializados SA de CV",
+"valeur": "MX"
+},
+"jagsonpalpharmaceuticalsltd|IN": {
+"cle": "",
+"debut": "2025-01-17",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Jagsonpal Pharmaceuticals Ltd.",
+"valeur": "IN"
+},
+"jalcocosmeticsptyltd|AU": {
+"cle": "",
+"debut": "2018-03-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Jalco Cosmetics Pty Ltd.",
+"valeur": "AU"
+},
+"jaychemindustriesltd|NZ": {
+"cle": "",
+"debut": "2014-12-22",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Jaychem Industries Ltd",
+"valeur": "NZ"
+},
+"jhssvendgaardlaboratorieslimited|IN": {
+"cle": "",
+"debut": "2020-01-02",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "JHS SVENDGAARD LABORATORIES LIMITED",
+"valeur": "IN"
+},
+"jiangmennowadaysdailygoodscoltd|CN": {
+"cle": "",
+"debut": "2017-06-07",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Jiangmen Nowadays Daily Goods Co., Ltd.",
+"valeur": "CN"
+},
+"jiangmenshuizirunsanitaryarticlescoltd|CN": {
+"cle": "",
+"debut": "2026-04-20",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "JIANGMEN SHUIZIRUN SANITARY ARTICLES CO., LTD",
+"valeur": "CN"
+},
+"jiangsumeifanbiotechnologycoltd|CN": {
+"cle": "",
+"debut": "2024-04-01",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Jiangsu Meifan Biotechnology Co., Ltd.",
+"valeur": "CN"
+},
+"jiangsuyonganpharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2017-11-27",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Jiangsu YongAn Pharmaceutical Co., Ltd",
+"valeur": "CN"
+},
+"jiangxiirischemicalcoltd|CN": {
+"cle": "",
+"debut": "2022-09-20",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Jiangxi Iris Chemical Co., Ltd",
+"valeur": "CN"
+},
+"jilinshulansyntheticpharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2018-03-01",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Jilin Shulan Synthetic Pharmaceutical Co. Ltd.",
+"valeur": "CN"
+},
+"jinanjindapharmaceuticalchemistrycoltd|CN": {
+"cle": "",
+"debut": "2015-11-25",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Jinan Jinda Pharmaceutical Chemistry Co., Ltd.",
+"valeur": "CN"
+},
+"jtcosmeticschemicalspvtltd|IN": {
+"cle": "",
+"debut": "2018-06-11",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "JT Cosmetics & Chemicals Pvt Ltd.",
+"valeur": "IN"
+},
+"kamuddrugspvtltd|IN": {
+"cle": "",
+"debut": "2013-07-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Kamud Drugs Pvt. Ltd.",
+"valeur": "IN"
+},
+"kanebocosmeticsinc|JP": {
+"cle": "",
+"debut": "2013-05-06",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Kanebo Cosmetics Inc.",
+"valeur": "JP"
+},
+"kardeslerucanyaglarsanayianonimsirketi|TR": {
+"cle": "",
+"debut": "2025-01-14",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Kardesler Ucan Yaglar Sanayi Anonim Sirketi",
+"valeur": "TR"
+},
+"kboeunpharmaceuticalcoltd|KR": {
+"cle": "",
+"debut": "2023-08-11",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "K.Boeun Pharmaceutical Co.,Ltd.",
+"valeur": "KR"
+},
+"kenilhealthcareprivatelimited|IN": {
+"cle": "",
+"debut": "2025-04-04",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "KENIL HEALTHCARE PRIVATE LIMITED",
+"valeur": "IN"
+},
+"kenprimacosmeceuticalssdnbhd|MY": {
+"cle": "",
+"debut": "2024-05-02",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Ken Prima Cosmeceuticals, Sdn. Bhd.",
+"valeur": "MY"
+},
+"kilitchhealthcareindialimited|IN": {
+"cle": "",
+"debut": "2023-10-23",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Kilitch Healthcare India Limited",
+"valeur": "IN"
+},
+"kimchemicalsprivateltd|IN": {
+"cle": "",
+"debut": "2017-08-21",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Kim Chemicals Private Ltd.",
+"valeur": "IN"
+},
+"kjiindustrialcoltd|KR": {
+"cle": "",
+"debut": "2013-09-04",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "K J I Industrial Co., Ltd.",
+"valeur": "KR"
+},
+"kolmarkoreacoltd|KR": {
+"cle": "",
+"debut": "2019-11-01",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Kolmar Korea Co. Ltd.",
+"valeur": "KR"
+},
+"konduskarlaboratoriespvtltd|IN": {
+"cle": "",
+"debut": "2013-07-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Konduskar Laboratories Pvt Ltd",
+"valeur": "IN"
+},
+"kopallepharmachemicalspvtltd|IN": {
+"cle": "",
+"debut": "2018-06-22",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Kopalle Pharma Chemicals Pvt Ltd.",
+"valeur": "IN"
+},
+"kunshanchemicalspharmaceuticalfactory|CN": {
+"cle": "",
+"debut": "2009-09-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Kunshan Chemicals & Pharmaceutical Factory",
+"valeur": "CN"
+},
+"laboratoriaqualipharnv|BE": {
+"cle": "",
+"debut": "2011-01-18",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Laboratoria Qualiphar NV",
+"valeur": "BE"
+},
+"laboratoriopharmainternationalsrl|?": {
+"cle": "",
+"debut": "2021-06-16",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Laboratorio Pharma International SRL",
+"valeur": "?"
+},
+"laboratoriosjalomasadecv|MX": {
+"cle": "",
+"debut": "2026-04-23",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Laboratorios Jaloma S.A. de C.V.",
+"valeur": "MX"
+},
+"laboratorioslabocontindustrialsrl|?": {
+"cle": "",
+"debut": "2018-02-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Laboratorios Labocont Industrial SRL",
+"valeur": "?"
+},
+"laboratorioslooftalmica|?": {
+"cle": "",
+"debut": "2010-05-14",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Laboratorios L.O. Oftalmi, C.A.",
+"valeur": "?"
+},
+"lakechemicalsprivatelimited|IN": {
+"cle": "",
+"debut": "2020-01-27",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Lake Chemicals Private Limited",
+"valeur": "IN"
+},
+"lakechemicalspvtltd|IN": {
+"cle": "",
+"debut": "2020-01-27",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Lake Chemicals Pvt Ltd.",
+"valeur": "IN"
+},
+"lakechemicals|IN": {
+"cle": "",
+"debut": "2020-01-27",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Lake Chemicals",
+"valeur": "IN"
+},
+"landyinternational|CN": {
+"cle": "",
+"debut": "2024-05-24",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Landy International",
+"valeur": "CN"
+},
+"lccltd|KR": {
+"cle": "",
+"debut": "2023-05-03",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "LCC Ltd.",
+"valeur": "KR"
+},
+"leopharmaceuticalproducts|DK": {
+"cle": "",
+"debut": "2011-03-01",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Leo Pharmaceutical Products",
+"valeur": "DK"
+},
+"lesimportationsherbasanteinc|CA": {
+"cle": "",
+"debut": "2024-01-26",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Les Importations Herbasante Inc.",
+"valeur": "CA"
+},
+"lichtfareastsingaporepteltd|SG": {
+"cle": "",
+"debut": "2014-03-28",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Licht Far East (Singapore) Pte Ltd",
+"valeur": "SG"
+},
+"lignestbarthsas|FR": {
+"cle": "",
+"debut": "2013-07-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Ligne St. Barth SAS",
+"valeur": "FR"
+},
+"lijiangyinghuabiochemicalandpharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2018-02-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Lijiang Yinghua Biochemical and Pharmaceutical Co., Ltd.",
+"valeur": "CN"
+},
+"limapergherindustriaecomerciosa|BR": {
+"cle": "",
+"debut": "2016-07-15",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Lima & Pergher Industria e Comercio S/A",
+"valeur": "BR"
+},
+"linghaizhanwangbiotechnologycoltd|CN": {
+"cle": "",
+"debut": "2025-02-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Linghai ZhanWang Biotechnology Co., Ltd",
+"valeur": "CN"
+},
+"livlongnutraceuticalslimited|IN": {
+"cle": "",
+"debut": "2021-06-16",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Liv Long Nutraceuticals Limited",
+"valeur": "IN"
+},
+"livlongnutraceuticals|IN": {
+"cle": "",
+"debut": "2021-06-16",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Livlong Nutraceuticals",
+"valeur": "IN"
+},
+"longbowfirstaidproductsmanufactory|CN": {
+"cle": "",
+"debut": "2018-08-17",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Longbow First Aid Products Manufactory",
+"valeur": "CN"
+},
+"luenfookmedicinesdnbhd|MY": {
+"cle": "",
+"debut": "2019-03-29",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Luen Fook Medicine Sdn. Bhd.",
+"valeur": "MY"
+},
+"luenwahhkmedicineltd|?": {
+"cle": "",
+"debut": "2018-01-18",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Luen Wah (HK) Medicine Ltd",
+"valeur": "?"
+},
+"luenyickpharmaceuticalcoltd|?": {
+"cle": "",
+"debut": "2014-03-04",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Luen Yick Pharmaceutical Co. Ltd.",
+"valeur": "?"
+},
+"lumeneoy|FI": {
+"cle": "",
+"debut": "2023-01-05",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Lumene Oy",
+"valeur": "FI"
+},
+"lumisglobalpharmaceuticalscoltd|CN": {
+"cle": "",
+"debut": "2017-02-15",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Lumis Global Pharmaceuticals Co. Ltd.",
+"valeur": "CN"
+},
+"macauunionpharmaceuticallimited|?": {
+"cle": "",
+"debut": "2026-03-24",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Macau-Union Pharmaceutical Limited",
+"valeur": "?"
+},
+"madhuinstrumentsprivatelimited|IN": {
+"cle": "",
+"debut": "2023-05-31",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Madhu Instruments Private Limited",
+"valeur": "IN"
+},
+"mahendrachemicals|IN": {
+"cle": "",
+"debut": "2017-08-25",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Mahendra Chemicals",
+"valeur": "IN"
+},
+"makrakozmetikadoo|SI": {
+"cle": "",
+"debut": "2024-09-25",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "MAKRA KOZMETIKA D.O.O.",
+"valeur": "SI"
+},
+"mayonspharmaceuticalsprivateltd|IN": {
+"cle": "",
+"debut": "2020-07-13",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Mayon's Pharmaceuticals Private Ltd",
+"valeur": "IN"
+},
+"mbbproductionmexicosderldecv|MX": {
+"cle": "",
+"debut": "2023-01-30",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "MBB Production Mexico S. de R.L. de C.V.",
+"valeur": "MX"
+},
+"mccallummanufacturinglimited|GB": {
+"cle": "",
+"debut": "2024-01-30",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "McCallum Manufacturing Limited",
+"valeur": "GB"
+},
+"medilanehealthcareprivatelimited|IN": {
+"cle": "",
+"debut": "2026-11-12",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Medilane Healthcare Private Limited",
+"valeur": "IN"
+},
+"medofficesaglikendustrianonimsirketi|TR": {
+"cle": "",
+"debut": "2024-10-04",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "MedOffice Saglik Endustri Anonim Sirketi",
+"valeur": "TR"
+},
+"mierslaboratoriesltd|NZ": {
+"cle": "",
+"debut": "2025-10-27",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Miers Laboratories Ltd.",
+"valeur": "NZ"
+},
+"mingfaiindustrialshenzhencoltd|CN": {
+"cle": "",
+"debut": "2017-12-21",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Ming Fai Industrial (Shenzhen) Co LTD",
+"valeur": "CN"
+},
+"mirfeelkoreacoltd|KR": {
+"cle": "",
+"debut": "2022-03-24",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Mirfeel Korea Co., Ltd",
+"valeur": "KR"
+},
+"mlscoltd|KR": {
+"cle": "",
+"debut": "2023-09-12",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "MLS Co., Ltd",
+"valeur": "KR"
+},
+"mmchealthcareltd|IN": {
+"cle": "",
+"debut": "2024-09-06",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "MMC HEALTHCARE LTD.",
+"valeur": "IN"
+},
+"msjagsonpalexportsindiapvtltd|IN": {
+"cle": "",
+"debut": "2025-01-17",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "M/S Jagsonpal Exports India Pvt. Ltd.",
+"valeur": "IN"
+},
+"mustafanevzatilacsanayiasyenibosnasubesi|TR": {
+"cle": "",
+"debut": "2013-04-16",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Mustafa Nevzat Ilac Sanayi, A.S. - Yenibosna Subesi",
+"valeur": "TR"
+},
+"mylanlaboratorieslimited|IN": {
+"cle": "",
+"debut": "2024-12-19",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Mylan Laboratories Limited",
+"valeur": "IN"
+},
+"nanjingchengongpharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2026-10-01",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Nanjing Chengong Pharmaceutical Co., Ltd.",
+"valeur": "CN"
+},
+"nanjinghanxinpharmaceuticaltechnologycoltdbranch1|CN": {
+"cle": "",
+"debut": "2026-06-22",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Nanjing Han Xin Pharmaceutical Technology Co., Ltd. Branch 1",
+"valeur": "CN"
+},
+"nanjinghanxinpharmaceuticaltechnologycoltd|CN": {
+"cle": "",
+"debut": "2026-06-22",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Nanjing Hanxin Pharmaceutical Technology Co., Ltd.",
+"valeur": "CN"
+},
+"nanjingmaohaibiotechco|CN": {
+"cle": "",
+"debut": "2011-10-18",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Nanjing Maohai Biotech Co.",
+"valeur": "CN"
+},
+"nanjingpharmaceuticalfactorycoltd|CN": {
+"cle": "",
+"debut": "2018-09-13",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Nanjing Pharmaceutical Factory Co., Ltd.",
+"valeur": "CN"
+},
+"nanomaterialessadecv|MX": {
+"cle": "",
+"debut": "2021-01-12",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Nanomateriales, SA de CV",
+"valeur": "MX"
+},
+"nansanhkpharmaceuticalfactoryltd|?": {
+"cle": "",
+"debut": "2018-01-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Nan San (HK) Pharmaceutical Factory Ltd.",
+"valeur": "?"
+},
+"nantongfuruidapackagingproductscoltd|CN": {
+"cle": "",
+"debut": "2023-10-26",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Nantong Furuida Packaging Products Co., Ltd.",
+"valeur": "CN"
+},
+"nantongstripmedicalsupplycoltd|CN": {
+"cle": "",
+"debut": "2013-03-27",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Nantong Strip Medical Supply Co Ltd",
+"valeur": "CN"
+},
+"naturalbeautycareptyltd|AU": {
+"cle": "",
+"debut": "2021-03-23",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Natural Beauty Care Pty Ltd",
+"valeur": "AU"
+},
+"naturalcosmic|KR": {
+"cle": "",
+"debut": "2021-09-20",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "NATURAL COSMIC",
+"valeur": "KR"
+},
+"naturenaturecoltd|KR": {
+"cle": "",
+"debut": "2018-10-31",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Nature & Nature Co., Ltd.",
+"valeur": "KR"
+},
+"nevaglobalgrupsanayiicvedisticaretanonimsirketi|TR": {
+"cle": "",
+"debut": "2025-02-12",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Neva Global Grup Sanayi Ic Ve Dis Ticaret Anonim Sirketi",
+"valeur": "TR"
+},
+"newworldhealthcareprivatelimited|IN": {
+"cle": "",
+"debut": "2020-03-02",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "NEW WORLD HEALTHCARE PRIVATE LIMITED",
+"valeur": "IN"
+},
+"ningbobstcleanandcareproductscoltd|CN": {
+"cle": "",
+"debut": "2019-11-26",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Ningbo BST Clean and Care Products Co., Ltd",
+"valeur": "CN"
+},
+"ningbohuizecommoditycoltd|CN": {
+"cle": "",
+"debut": "2019-06-13",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "NingBo Huize Commodity Co.,Ltd.",
+"valeur": "CN"
+},
+"ningbolongwellbabyproductscoltd|CN": {
+"cle": "",
+"debut": "2018-12-31",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "NINGBO LONGWELL BABY PRODUCTS CO., LTD",
+"valeur": "CN"
+},
+"ningbomeinekebiotechtechnologycoltd|CN": {
+"cle": "",
+"debut": "2020-09-17",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Ningbo Meineke Biotech Technology Co., Ltd.",
+"valeur": "CN"
+},
+"ningbopulisidailychemicalproductscoltd|CN": {
+"cle": "",
+"debut": "2019-06-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Ningbo Pulisi Daily Chemical Products Co., Ltd",
+"valeur": "CN"
+},
+"ningboriwayindustrialcoltd|CN": {
+"cle": "",
+"debut": "2024-11-07",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Ningbo Riway Industrial Co., Ltd.",
+"valeur": "CN"
+},
+"ningbosmartpharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2011-04-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Ningbo Smart Pharmaceutical Co., Ltd.",
+"valeur": "CN"
+},
+"ningbounichembiotechnologycoltd|CN": {
+"cle": "",
+"debut": "2013-03-05",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Ningbo Unichem Bio Technology Co., Ltd.",
+"valeur": "CN"
+},
+"niveditachemicalspvtltd|IN": {
+"cle": "",
+"debut": "2011-11-23",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Nivedita Chemicals Pvt. Ltd.",
+"valeur": "IN"
+},
+"northeastpharmaceuticalgroupcoltd|CN": {
+"cle": "",
+"debut": "2009-09-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Northeast Pharmaceutical Group Co., Ltd",
+"valeur": "CN"
+},
+"nowcoscoltd|KR": {
+"cle": "",
+"debut": "2017-12-27",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Nowcos Co., Ltd.",
+"valeur": "KR"
+},
+"nowcosnots|KR": {
+"cle": "",
+"debut": "2017-12-27",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Nowcos Nots",
+"valeur": "KR"
+},
+"nowrezismailshukricompany|JO": {
+"cle": "",
+"debut": "2024-07-03",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Nowrez & Ismail Shukri Company",
+"valeur": "JO"
+},
+"noxbellcowcosmeticscoltd|CN": {
+"cle": "",
+"debut": "2017-12-27",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Nox Bellcow Cosmetics Co., Ltd.",
+"valeur": "CN"
+},
+"omnilensprivatelimited|IN": {
+"cle": "",
+"debut": "2024-09-27",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Omni Lens Private Limited",
+"valeur": "IN"
+},
+"optopharmpteltd|SG": {
+"cle": "",
+"debut": "2019-05-15",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Opto-Pharm Pte Ltd.",
+"valeur": "SG"
+},
+"orchidlifesciences|IN": {
+"cle": "",
+"debut": "2023-03-23",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "ORCHID LIFESCIENCES",
+"valeur": "IN"
+},
+"originitaliasrl|IT": {
+"cle": "",
+"debut": "2024-10-01",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Originitalia SRL",
+"valeur": "IT"
+},
+"outinfuturescorp|KR": {
+"cle": "",
+"debut": "2024-08-29",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Outin Futures Corp",
+"valeur": "KR"
+},
+"oxygendevelopmentcoltd|KR": {
+"cle": "",
+"debut": "2021-05-04",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "OXYGEN DEVELOPMENT CO., LTD.",
+"valeur": "KR"
+},
+"pabenjaminmanufacturingcompanylimited|?": {
+"cle": "",
+"debut": "2012-08-29",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "P.A. Benjamin Manufacturing Company Limited",
+"valeur": "?"
+},
+"pandrugslimited|IN": {
+"cle": "",
+"debut": "2015-12-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Pan Drugs Limited",
+"valeur": "IN"
+},
+"pandrugsltd|IN": {
+"cle": "",
+"debut": "2015-05-05",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Pan Drugs Ltd.",
+"valeur": "IN"
+},
+"patcoscosmeticsindiaprivatelimited|IN": {
+"cle": "",
+"debut": "2023-11-17",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Patcos Cosmetics (India) Private Limited",
+"valeur": "IN"
+},
+"paxallmanufacturinginc|CA": {
+"cle": "",
+"debut": "2012-02-23",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Pax-All Manufacturing Inc",
+"valeur": "CA"
+},
+"pekingmedicinemanufactory|?": {
+"cle": "",
+"debut": "2014-03-04",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Peking Medicine Manufactory",
+"valeur": "?"
+},
+"petrahygienicsystemsintltd|CA": {
+"cle": "",
+"debut": "2019-03-25",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Petra Hygienic Systems Int Ltd",
+"valeur": "CA"
+},
+"pharmaplastsae|EG": {
+"cle": "",
+"debut": "2023-04-04",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Pharmaplast S.A.E.",
+"valeur": "EG"
+},
+"pharmatheninternationalsa|GR": {
+"cle": "",
+"debut": "2026-04-23",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Pharmathen International S.A.",
+"valeur": "GR"
+},
+"polaroisininternationalcoltd|TW": {
+"cle": "",
+"debut": "2018-01-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Polaroisin International Co., Ltd.",
+"valeur": "TW"
+},
+"polimerosyserviciossa|?": {
+"cle": "",
+"debut": "2019-07-11",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Polimeros y Servicios S.A.",
+"valeur": "?"
+},
+"polydruglaboratoriespvtltd|IN": {
+"cle": "",
+"debut": "2015-09-11",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Polydrug Laboratories Pvt. Ltd.",
+"valeur": "IN"
+},
+"pritaminternationalprivatelimited|IN": {
+"cle": "",
+"debut": "2026-09-03",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "PRITAM INTERNATIONAL PRIVATE LIMITED",
+"valeur": "IN"
+},
+"proandresl|ES": {
+"cle": "",
+"debut": "2018-11-16",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Proandre SL",
+"valeur": "ES"
+},
+"productosquimicosmonterreysadecv|MX": {
+"cle": "",
+"debut": "2020-01-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Productos Quimicos Monterrey S.A. de C.V.",
+"valeur": "MX"
+},
+"productosquimicosmonterreysa|MX": {
+"cle": "",
+"debut": "2020-01-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Productos Quimicos Monterrey, Sa",
+"valeur": "MX"
+},
+"proquimessaproductosquimicosespecializadossa|CO": {
+"cle": "",
+"debut": "2020-12-03",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Proquimes S A Productos Quimicos Especializados S A",
+"valeur": "CO"
+},
+"prosanadistribucionessadecv|MX": {
+"cle": "",
+"debut": "2017-07-12",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "PROSANA DISTRIBUCIONES SA DE CV",
+"valeur": "MX"
+},
+"prosintesissadecv|MX": {
+"cle": "",
+"debut": "2015-06-17",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Prosintesis S.A. de C.V.",
+"valeur": "MX"
+},
+"ptmegasuryamas|ID": {
+"cle": "",
+"debut": "2020-06-18",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "PT. MegaSurya Mas",
+"valeur": "ID"
+},
+"pttawonjayamakassar|ID": {
+"cle": "",
+"debut": "2024-02-27",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "PT. Tawon Jaya Makassar",
+"valeur": "ID"
+},
+"pushcleantechnologyplastiksanayiveticaretltdsirketi|TR": {
+"cle": "",
+"debut": "2025-06-05",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Pushclean Technology Plastik Sanayi Ve Ticaret Ltd. Sirketi",
+"valeur": "TR"
+},
+"qinhuangdaozizhupharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2017-03-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Qinhuangdao Zizhu Pharmaceutical Co., Ltd.",
+"valeur": "CN"
+},
+"radpharmscientific|AU": {
+"cle": "",
+"debut": "2009-09-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Radpharm Scientific",
+"valeur": "AU"
+},
+"reinelifescience|IN": {
+"cle": "",
+"debut": "2018-03-30",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Reine Lifescience",
+"valeur": "IN"
+},
+"reliancelifesciencesprivatelimited|IN": {
+"cle": "",
+"debut": "2026-07-09",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Reliance Life Sciences Private Limited",
+"valeur": "IN"
+},
+"rohtomentholatumvietnamcoltd|VN": {
+"cle": "",
+"debut": "2026-08-13",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Rohto-Mentholatum (Vietnam) Co., Ltd.",
+"valeur": "VN"
+},
+"rosshealthcareinc|CA": {
+"cle": "",
+"debut": "2017-11-30",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Ross Healthcare Inc.",
+"valeur": "CA"
+},
+"rpglifescienceslimited|IN": {
+"cle": "",
+"debut": "2013-06-11",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "RPG Life Sciences Limited",
+"valeur": "IN"
+},
+"rxhomeoprivatelimited|IN": {
+"cle": "",
+"debut": "2019-05-22",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Rxhomeo Private Limited",
+"valeur": "IN"
+},
+"salpharma|IN": {
+"cle": "",
+"debut": "2017-02-15",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Sal Pharma",
+"valeur": "IN"
+},
+"sanracebiotechnologycoltd|CN": {
+"cle": "",
+"debut": "2026-09-21",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Sanrace Biotechnology Co., Ltd.",
+"valeur": "CN"
+},
+"santemanufacturinginc|CA": {
+"cle": "",
+"debut": "2026-04-27",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Sante Manufacturing Inc.",
+"valeur": "CA"
+},
+"sanumkehlbeckgmbhcokg|DE": {
+"cle": "",
+"debut": "2013-07-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "SANUM-Kehlbeck GmbH & Co. KG",
+"valeur": "DE"
+},
+"saruhankimyavetemizlikurunlerisanayiticaretanonimsirketicorlusubesi|TR": {
+"cle": "",
+"debut": "2023-10-27",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Saruhan Kimya Ve Temizlik Urunleri Sanayi Ticaret Anonim Sirketi Corlu Subesi",
+"valeur": "TR"
+},
+"schrofnercosmeticsgmbh|AT": {
+"cle": "",
+"debut": "2017-10-20",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Schrofner Cosmetics Gmbh",
+"valeur": "AT"
+},
+"seedingslimited|?": {
+"cle": "",
+"debut": "2013-08-31",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Seedings Limited",
+"valeur": "?"
+},
+"seemainternational|IN": {
+"cle": "",
+"debut": "2025-09-18",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Seema International",
+"valeur": "IN"
+},
+"seindnicoltd|KR": {
+"cle": "",
+"debut": "2017-08-23",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Seindni Co., Ltd.",
+"valeur": "KR"
+},
+"sentisspharmaprivateltd|IN": {
+"cle": "",
+"debut": "2013-06-20",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Sentiss Pharma Private Ltd.",
+"valeur": "IN"
+},
+"seoulcosmeticscoltd|KR": {
+"cle": "",
+"debut": "2023-06-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Seoul Cosmetics Co., Ltd.",
+"valeur": "KR"
+},
+"shandongboyuanpharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2024-07-15",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Shandong Boyuan Pharmaceutical Co., Ltd",
+"valeur": "CN"
+},
+"shandongvianorbiotechcoltd|CN": {
+"cle": "",
+"debut": "2017-08-22",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Shandong Vianor Biotech Co., Ltd.",
+"valeur": "CN"
+},
+"shanghaibiochemialandpharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2009-09-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Shanghai Biochemial And Pharmaceutical Co Ltd",
+"valeur": "CN"
+},
+"shanghaicofunbiotechcorpltd|CN": {
+"cle": "",
+"debut": "2019-07-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Shanghai Co-Fun Biotech Corp., Ltd.",
+"valeur": "CN"
+},
+"shanghaihuhuidailyusechemicalproductscoltd|CN": {
+"cle": "",
+"debut": "2013-04-03",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Shanghai Huhui Daily Use Chemical Products Co., Ltd.",
+"valeur": "CN"
+},
+"shanghailifebeautycosmeticscoltd|CN": {
+"cle": "",
+"debut": "2014-03-28",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Shanghai Life-Beauty Cosmetics Co., Ltd.",
+"valeur": "CN"
+},
+"shanghaino1biochemicalpharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2009-09-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Shanghai No. 1 Biochemical & Pharmaceutical Co., Ltd.",
+"valeur": "CN"
+},
+"shanghaiweieryadailychemicalsfactory|CN": {
+"cle": "",
+"debut": "2017-09-14",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Shanghai Weierya Daily Chemicals Factory",
+"valeur": "CN"
+},
+"shankarpharmacy|IN": {
+"cle": "",
+"debut": "2021-06-16",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Shankar Pharmacy",
+"valeur": "IN"
+},
+"shantoukangjiedailychemicalindustrycoltd|CN": {
+"cle": "",
+"debut": "2025-01-23",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Shantou Kangjie Daily Chemical Industry Co., Ltd",
+"valeur": "CN"
+},
+"shantousezbaojieindustrycoltd|CN": {
+"cle": "",
+"debut": "2025-04-09",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Shantou S.E.Z Baojie Industry Co., Ltd.",
+"valeur": "CN"
+},
+"shanweihonghuidailyappliancecoltd|CN": {
+"cle": "",
+"debut": "2017-11-02",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Shanwei Honghui Daily Appliance Co., Ltd.",
+"valeur": "CN"
+},
+"shenzhenbenlijubiotechcoltd|CN": {
+"cle": "",
+"debut": "2026-09-30",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Shenzhen Benliju Bio-Tech Co., Ltd.",
+"valeur": "CN"
+},
+"shenzhensentonsciencetechnologycoltd|CN": {
+"cle": "",
+"debut": "2017-11-21",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Shenzhen Senton Science & Technology Co.,Ltd.",
+"valeur": "CN"
+},
+"shilpamedicarelimited|IN": {
+"cle": "",
+"debut": "2021-02-16",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Shilpa Medicare Limited",
+"valeur": "IN"
+},
+"shimogachemicals|IN": {
+"cle": "",
+"debut": "2026-06-02",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Shimoga Chemicals",
+"valeur": "IN"
+},
+"shoolinpharmachemllp|IN": {
+"cle": "",
+"debut": "2026-08-11",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Shoolin Pharma Chem LLP",
+"valeur": "IN"
+},
+"sichuanemeishanpharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2018-09-28",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Sichuan Emeishan Pharmaceutical Co., Ltd.",
+"valeur": "CN"
+},
+"sichuanfriendlypharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2018-03-22",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Sichuan Friendly Pharmaceutical Co., Ltd.",
+"valeur": "CN"
+},
+"sichuanpharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2012-05-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Sichuan Pharmaceutical Co., Ltd.",
+"valeur": "CN"
+},
+"sierrapharmaceuticalsincsadecv|MX": {
+"cle": "",
+"debut": "2021-01-27",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Sierra Pharmaceuticals Inc Sa De Cv",
+"valeur": "MX"
+},
+"sjinternationalenterprisespubliccompanylimited|TH": {
+"cle": "",
+"debut": "2024-01-23",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "S & J INTERNATIONAL ENTERPRISES PUBLIC COMPANY LIMITED",
+"valeur": "TH"
+},
+"skinecoguardsadecv|MX": {
+"cle": "",
+"debut": "2020-05-28",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Skin Ecoguard S.A. de C.V.",
+"valeur": "MX"
+},
+"smruthiorganicslimited|IN": {
+"cle": "",
+"debut": "2013-06-03",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Smruthi Organics Limited",
+"valeur": "IN"
+},
+"societechimiquegrevis|FR": {
+"cle": "",
+"debut": "2009-09-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Societe Chimique Grevis",
+"valeur": "FR"
+},
+"soederag|CH": {
+"cle": "",
+"debut": "2023-11-01",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Soeder AG",
+"valeur": "CH"
+},
+"soleocosmeticcoltd|KR": {
+"cle": "",
+"debut": "2018-11-26",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Soleo Cosmetic CO.,LTD",
+"valeur": "KR"
+},
+"soliteintcosmeticskft|HU": {
+"cle": "",
+"debut": "2024-10-04",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Soliteint Cosmetics KFT",
+"valeur": "HU"
+},
+"srikemlaboratoriesprivateltd|IN": {
+"cle": "",
+"debut": "2016-07-06",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Srikem Laboratories Private Ltd.",
+"valeur": "IN"
+},
+"srikrishnapharmaceuticalslimited|IN": {
+"cle": "",
+"debut": "2015-08-13",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Sri Krishna Pharmaceuticals Limited",
+"valeur": "IN"
+},
+"stericonpharmapvtltd|IN": {
+"cle": "",
+"debut": "2011-01-13",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Stericon Pharma Pvt. Ltd.",
+"valeur": "IN"
+},
+"sudesantemizlikurunleriveambalajsanayiticaretanonims|TR": {
+"cle": "",
+"debut": "2023-10-18",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "SUDESAN TEMIZLIK URUNLERI VE AMBALAJ SANAYI TICARET ANONIM S",
+"valeur": "TR"
+},
+"suhanaerosol|IN": {
+"cle": "",
+"debut": "2023-03-30",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Suhan Aerosol",
+"valeur": "IN"
+},
+"sunpharmaceuticalindustrieslimitedkarkhadi|IN": {
+"cle": "",
+"debut": "2014-03-12",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Sun Pharmaceutical Industries Limited - Karkhadi",
+"valeur": "IN"
+},
+"sunpharmaceuticalindustriesltd|IN": {
+"cle": "",
+"debut": "2022-12-07",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Sun Pharmaceutical Industries Ltd.",
+"valeur": "IN"
+},
+"sunpharmaceuticalindustriesprevranbaxy|IN": {
+"cle": "",
+"debut": "2009-09-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Sun Pharmaceutical Industries (prev. Ranbaxy)",
+"valeur": "IN"
+},
+"sunstarguangzhoultd|CN": {
+"cle": "",
+"debut": "2020-01-21",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Sunstar Guangzhou Ltd.",
+"valeur": "CN"
+},
+"superiorgloveworksltd|CA": {
+"cle": "",
+"debut": "2022-09-27",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "SUPERIOR GLOVE WORKS, LTD.",
+"valeur": "CA"
+},
+"suzhouno4pharmaceuticalfactorycoltd|CN": {
+"cle": "",
+"debut": "2014-07-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Suzhou No. 4 Pharmaceutical Factory Co., Ltd.",
+"valeur": "CN"
+},
+"suzhoupharmaceuticaltechnologycoltd|CN": {
+"cle": "",
+"debut": "2016-10-17",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Suzhou Pharmaceutical Technology Co.,Ltd",
+"valeur": "CN"
+},
+"taiwanthreemastpharmaceuticalcoltd|TW": {
+"cle": "",
+"debut": "2012-09-04",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Taiwan Three Mast Pharmaceutical Co., Ltd.",
+"valeur": "TW"
+},
+"taizhoukanglinhealthprotectionproductscoltd|CN": {
+"cle": "",
+"debut": "2013-01-15",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Taizhou Kanglin Health Protection Products Co., Ltd.",
+"valeur": "CN"
+},
+"taizhoukangpingmedicalscienceandtechnologycoltd|CN": {
+"cle": "",
+"debut": "2025-09-18",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Taizhou Kangping Medical Science And Technology Co., Ltd.",
+"valeur": "CN"
+},
+"taizhoutaifapharmaceuticalscoltd|CN": {
+"cle": "",
+"debut": "2019-09-27",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Taizhou Taifa Pharmaceuticals Co., Ltd.",
+"valeur": "CN"
+},
+"tanalizekozmetikvetemizlikurunlerisanayiveticaretas|TR": {
+"cle": "",
+"debut": "2026-06-22",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Tan-Alize Kozmetik ve Temizlik Urunleri Sanayi ve Ticaret A.S.",
+"valeur": "TR"
+},
+"tctnutraceuticalssdnbhd|MY": {
+"cle": "",
+"debut": "2024-04-15",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "TCT NUTRACEUTICALS SDN BHD",
+"valeur": "MY"
+},
+"tevapharmaceuticalworksprivatelimitedcompany|HU": {
+"cle": "",
+"debut": "2016-05-27",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Teva Pharmaceutical Works Private Limited Company",
+"valeur": "HU"
+},
+"tianjinboaipharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2010-09-17",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Tianjin Boai Pharmaceutical Co. Ltd",
+"valeur": "CN"
+},
+"tianjinboaipharmaceuticalltdco|CN": {
+"cle": "",
+"debut": "2010-09-17",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Tianjin Boai Pharmaceutical Ltd. co.",
+"valeur": "CN"
+},
+"tianjindarentangjingwanhongpharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2024-08-19",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Tianjin Darentang Jingwanhong Pharmaceutical Co., Ltd.",
+"valeur": "CN"
+},
+"tianjinkilopharmaceuticalscitechcoltd|CN": {
+"cle": "",
+"debut": "2026-07-21",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Tianjin Kilo Pharmaceutical Sci-tech Co., Ltd.",
+"valeur": "CN"
+},
+"tianjinzhonganpharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2016-02-11",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Tianjin Zhongan Pharmaceutical Co., Ltd.",
+"valeur": "CN"
+},
+"topchemsrl|IT": {
+"cle": "",
+"debut": "2009-09-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Topchem SRL",
+"valeur": "IT"
+},
+"tspsolutionspteltd|SG": {
+"cle": "",
+"debut": "2026-08-14",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "TSP Solutions Pte. Ltd.",
+"valeur": "SG"
+},
+"tycheindustriesltd|IN": {
+"cle": "",
+"debut": "2025-01-02",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Tyche Industries Ltd.",
+"valeur": "IN"
+},
+"unexolifesciencesprivatelimited|IN": {
+"cle": "",
+"debut": "2024-10-22",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Unexo Life Sciences Private Limited",
+"valeur": "IN"
+},
+"uniquechemicals|IN": {
+"cle": "",
+"debut": "2013-06-28",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Unique Chemicals",
+"valeur": "IN"
+},
+"unitedefabricationdemedicamentssa|?": {
+"cle": "",
+"debut": "2015-02-03",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Unite de Fabrication de Medicaments SA",
+"valeur": "?"
+},
+"vegalifesciences|IN": {
+"cle": "",
+"debut": "2020-04-14",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Vega Life Sciences",
+"valeur": "IN"
+},
+"veganicsknlimited|AU": {
+"cle": "",
+"debut": "2026-01-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Veganic SKN Limited",
+"valeur": "AU"
+},
+"vidainternationalinc|TW": {
+"cle": "",
+"debut": "2019-03-11",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Vida International, Inc.",
+"valeur": "TW"
+},
+"vigneshlifesciencepvtltd|IN": {
+"cle": "",
+"debut": "2013-06-28",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Vignesh Life Science Pvt., Ltd",
+"valeur": "IN"
+},
+"viksharatradinginvestmentltd|IN": {
+"cle": "",
+"debut": "2017-02-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Vikshara Trading & Investment Ltd.",
+"valeur": "IN"
+},
+"viporchemicalsprivateltd|IN": {
+"cle": "",
+"debut": "2018-07-11",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Vipor Chemicals Private Ltd.",
+"valeur": "IN"
+},
+"vistapharmaceuticalslimited|IN": {
+"cle": "",
+"debut": "2018-05-22",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Vista Pharmaceuticals Limited",
+"valeur": "IN"
+},
+"vitallaboratoriespvtltdplantii|IN": {
+"cle": "",
+"debut": "2019-05-07",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Vital Laboratories Pvt Ltd Plant II",
+"valeur": "IN"
+},
+"vitallaboratoriespvtltdplanti|IN": {
+"cle": "",
+"debut": "2019-05-07",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Vital Laboratories Pvt Ltd Plant I",
+"valeur": "IN"
+},
+"vitallaboratoriespvtltd|IN": {
+"cle": "",
+"debut": "2019-05-07",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Vital Laboratories Pvt. Ltd.",
+"valeur": "IN"
+},
+"windlashealthcareprivatelimited|IN": {
+"cle": "",
+"debut": "2020-01-21",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Windlas Healthcare Private Limited",
+"valeur": "IN"
+},
+"wizcurepharmaaprivatelimited|IN": {
+"cle": "",
+"debut": "2025-12-23",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Wizcure Pharmaa Private Limited",
+"valeur": "IN"
+},
+"wockhardtlimited|IN": {
+"cle": "",
+"debut": "2013-11-26",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Wockhardt Limited",
+"valeur": "IN"
+},
+"wockhardtltd|IN": {
+"cle": "",
+"debut": "2016-08-05",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Wockhardt, Ltd.",
+"valeur": "IN"
+},
+"wonglapkwongmedicinecompanylimited|?": {
+"cle": "",
+"debut": "2018-01-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Wong Lap Kwong Medicine Company Limited",
+"valeur": "?"
+},
+"woorilifehealth|KR": {
+"cle": "",
+"debut": "2023-12-27",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Woori Life & Health",
+"valeur": "KR"
+},
+"wuhanchinesemoxibustiontechnologydevcoltd|CN": {
+"cle": "",
+"debut": "2017-10-19",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Wuhan Chinese Moxibustion Technology Dev. Co., Ltd.",
+"valeur": "CN"
+},
+"wuhunuoweichemistrycoltd|CN": {
+"cle": "",
+"debut": "2025-01-24",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Wuhu Nuowei Chemistry Co., Ltd",
+"valeur": "CN"
+},
+"wuximedicallnstrumentfactorycoltd|CN": {
+"cle": "",
+"debut": "2025-01-21",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Wuxi Medical lnstrument Factory Co., Ltd.",
+"valeur": "CN"
+},
+"xiamenkangzhongyuanbiotechnologycoltd|CN": {
+"cle": "",
+"debut": "2026-03-20",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Xiamen Kang Zhongyuan Biotechnology Co., Ltd.",
+"valeur": "CN"
+},
+"xiamenoriginbiotechcoltd|CN": {
+"cle": "",
+"debut": "2016-05-13",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Xiamen Origin Biotech Co. Ltd.",
+"valeur": "CN"
+},
+"xiamenwallybathmanufacturecoltd|CN": {
+"cle": "",
+"debut": "2023-11-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Xiamen Wally Bath Manufacture Co., Ltd.",
+"valeur": "CN"
+},
+"xianlivingbondnonwovenproductscorpltd|CN": {
+"cle": "",
+"debut": "2019-04-12",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Xi'an Livingbond Nonwoven Products Corp., Ltd.",
+"valeur": "CN"
+},
+"xiaoshanimpandexptradingco|CN": {
+"cle": "",
+"debut": "2020-03-09",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "XIAOSHAN IMP AND EXP TRADING CO",
+"valeur": "CN"
+},
+"xinxiangpharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2016-04-06",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Xinxiang Pharmaceutical Co., Ltd.",
+"valeur": "CN"
+},
+"xinxiangtuoxinpharmaceuticalcoltd|CN": {
+"cle": "",
+"debut": "2016-04-06",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Xinxiang Tuoxin Pharmaceutical Co. Ltd",
+"valeur": "CN"
+},
+"xylochemindustries|IN": {
+"cle": "",
+"debut": "2024-01-16",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Xylo Chem Industries",
+"valeur": "IN"
+},
+"yagmaglabsprivatelimited|IN": {
+"cle": "",
+"debut": "2011-09-13",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Yag Mag Labs Private Limited",
+"valeur": "IN"
+},
+"yahonenterprisecoltd|VN": {
+"cle": "",
+"debut": "2024-07-11",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "YAHON ENTERPRISE CO., LTD",
+"valeur": "VN"
+},
+"yangzhouhengyuandailychemicalplasticcoltd|CN": {
+"cle": "",
+"debut": "2016-08-12",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Yangzhou Hengyuan Daily Chemical Plastic Co., Ltd",
+"valeur": "CN"
+},
+"yangzhouhrplasticdailychemicalcoltd|CN": {
+"cle": "",
+"debut": "2026-02-13",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Yangzhou H&R Plastic Daily Chemical Co., Ltd.",
+"valeur": "CN"
+},
+"yangzhousioncommoditycoltd|CN": {
+"cle": "",
+"debut": "2025-01-31",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Yangzhou Sion Commodity Co., Ltd.",
+"valeur": "CN"
+},
+"yangzhousuxiangmedicalinstrumentcoltd|CN": {
+"cle": "",
+"debut": "2024-07-01",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "YangZhou SuXiang Medical Instrument Co., Ltd.",
+"valeur": "CN"
+},
+"yangzhouyuloupaperproductscoltd|CN": {
+"cle": "",
+"debut": "2025-08-26",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "YANGZHOU YULOU PAPER PRODUCTS CO., LTD",
+"valeur": "CN"
+},
+"yibinlihaobiotechnicalcoltd|CN": {
+"cle": "",
+"debut": "2020-01-15",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Yibin Lihao Bio-technical Co., Ltd.",
+"valeur": "CN"
+},
+"yichengchemicalcorp|CN": {
+"cle": "",
+"debut": "2017-08-11",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Yicheng Chemical Corp.",
+"valeur": "CN"
+},
+"yichenggotopharmaceuticalscoltd|CN": {
+"cle": "",
+"debut": "2018-01-10",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Yicheng Goto Pharmaceuticals Co., Ltd",
+"valeur": "CN"
+},
+"yinoinctradingcompany|CN": {
+"cle": "",
+"debut": "2019-08-01",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Yino, Inc. (Trading Company)",
+"valeur": "CN"
+},
+"yunnanhandebiotechcoltd|CN": {
+"cle": "",
+"debut": "2016-05-20",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Yunnan Hande Bio-Tech Co., Ltd.",
+"valeur": "CN"
+},
+"yuxingbiotechnologygroupcoltd|CN": {
+"cle": "",
+"debut": "2016-07-08",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Yuxing Biotechnology (Group) Co., Ltd.",
+"valeur": "CN"
+},
+"yuyaoyijiadailychemicalcoltd|CN": {
+"cle": "",
+"debut": "2020-09-23",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Yuyao YiJia Daily Chemical Co., Ltd.",
+"valeur": "CN"
+},
+"zhejiangbanglimedicalproductscoltd|CN": {
+"cle": "",
+"debut": "2016-09-09",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Zhejiang Bangli Medical Products Co., Ltd",
+"valeur": "CN"
+},
+"zhejiangcasinganimalbyproductscoltd|CN": {
+"cle": "",
+"debut": "2011-10-18",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Zhejiang Casing Animal By-Products Co.,Ltd.",
+"valeur": "CN"
+},
+"zhejianggaorongcosmeticcoltd|CN": {
+"cle": "",
+"debut": "2026-07-31",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Zhejiang Gaorong Cosmetic Co., Ltd",
+"valeur": "CN"
+},
+"zhejiangjifudailychemicalcoltd|CN": {
+"cle": "",
+"debut": "2026-08-04",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Zhejiang Jifu Daily Chemical Co., Ltd.",
+"valeur": "CN"
+},
+"zhejiangludaotechnologycoltd|CN": {
+"cle": "",
+"debut": "2017-12-28",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Zhejiang Ludao Technology Co., Ltd.",
+"valeur": "CN"
+},
+"zhejiangqianfeienterprisecoltd|CN": {
+"cle": "",
+"debut": "2015-11-24",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Zhejiang Qianfei Enterprise Co. Ltd.",
+"valeur": "CN"
+},
+"zhejiangqimeicosmeticscoltd|CN": {
+"cle": "",
+"debut": "2024-11-07",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Zhejiang Qimei Cosmetics Co., Ltd.",
+"valeur": "CN"
+},
+"zhejiangrifeshowcosmeticscoltd|CN": {
+"cle": "",
+"debut": "2023-02-13",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Zhejiang Rifeshow Cosmetics Co., Ltd.",
+"valeur": "CN"
+},
+"zhejiangtengyunewmaterialtechnologycoltd|CN": {
+"cle": "",
+"debut": "2022-10-28",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Zhejiang Tengyu New Material Technology Co., Ltd.",
+"valeur": "CN"
+},
+"zhejianguniqualitynursingproductstechnologycoltd|CN": {
+"cle": "",
+"debut": "2024-11-12",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Zhejiang Uniquality Nursing Products Technology Co., Ltd.",
+"valeur": "CN"
+},
+"zhuhaiaofutemedicaltechnologycoltd|CN": {
+"cle": "",
+"debut": "2019-11-13",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Zhuhai Aofute Medical Technology Co., Ltd.",
+"valeur": "CN"
 }
 },
 "modele": {
@@ -3276,10 +6493,35 @@
 "nom": "OXYTOCINE PANPHARMA 5 UI/1 ml, solution injectable",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
+"61035382": {
+"cle": "magnesium sulfate",
+"nom": "SPASMAG INJECTABLE, solution injectable (IV) en ampoule",
+"valeur": "Manque aussi en ce moment : Belgique, Italie"
+},
+"62069124": {
+"cle": "cefadroxil",
+"nom": "CEFADROXIL BIOGARAN 500 mg, gélule",
+"valeur": "Manque aussi en ce moment : Belgique, Espagne"
+},
+"62229155": {
+"cle": "chlorhexidine",
+"nom": "DIASEPTYL 0,5 %, solution pour application cutanée",
+"valeur": "Manque aussi en ce moment : Belgique, Italie"
+},
+"62279329": {
+"cle": "antigene surface hepatite",
+"nom": "ENGERIX B 20 microgrammes/1 mL, suspension injectable en seringue préremplie. Vaccin de l'hépatite B (ADNr), (adsorbé) (VHB)",
+"valeur": "Manque aussi en ce moment : Belgique, Italie"
+},
+"62404793": {
+"cle": "anatoxine diphterique+anatoxine tetanique+antigene coquelucheux anatoxine+antigene coquelucheux hemagglutinine+antigene coquelucheux pertactine+virus poliomyelitique souche",
+"nom": "BOOSTRIXTETRA, suspension injectable en seringue préremplie. Vaccin diphtérique, tétanique, coquelucheux (acellulaire multicomposé) et poliomyélitique (inactivé), (adsorbé, à teneur réduite en antigènes)",
+"valeur": "Manque aussi en ce moment : Belgique, Italie"
+},
 "62469613": {
 "cle": "itraconazole",
 "nom": "SPORANOX 100 mg, gélule",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
+"valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "62789435": {
 "cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
@@ -3289,37 +6531,52 @@
 "62823503": {
 "cle": "ioversol",
 "nom": "OPTIJECT 350 mg d'I/mL, solution injectable ou pour perfusion",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
-},
-"63052537": {
-"cle": "adenosine",
-"nom": "ADENOSINE MEDISOL 6 mg/2 ml, solution injectable",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
+"valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "63156183": {
 "cle": "antigenes+darwin+eis+inactive+missouri+pdm+souche+tokyo",
 "nom": "INFLUVAC, suspension injectable en seringue préremplie. Vaccin grippal inactivé à antigènes de surface",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
+"valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "64008337": {
 "cle": "foscarnet",
 "nom": "FOSCARNET KABI 24 mg/ml, solution pour perfusion",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
+"64122611": {
+"cle": "fluticasone+vilanterol",
+"nom": "RELVAR ELLIPTA 92 microgrammes/22 microgrammes, poudre pour inhalation, en récipient unidose",
+"valeur": "Manque aussi en ce moment : Belgique, Italie"
+},
 "64130871": {
 "cle": "aceclofenac",
 "nom": "ACECLOFENAC BIOGARAN 100 mg, comprimé pelliculé",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
+},
+"64466174": {
+"cle": "fentanyl",
+"nom": "FENTANYL VIATRIS 100 microgrammes/2 ml, solution injectable en ampoule",
+"valeur": "Manque aussi en ce moment : Belgique, Italie"
 },
 "64530520": {
 "cle": "ibandronique+irinotecan",
 "nom": "BONDRONAT 6 mg, solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
+"64620665": {
+"cle": "erythromycine",
+"nom": "ERYTHROCINE 1 g, poudre pour solution à diluer pour perfusion",
+"valeur": "Manque aussi en ce moment : Belgique, Espagne"
+},
 "64868034": {
 "cle": "trimipramine",
 "nom": "SURMONTIL 100 mg, comprimé pelliculé sécable",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
+},
+"65527071": {
+"cle": "immunoglobuline hepatite",
+"nom": "ZUTECTRA 500 UI, solution injectable en seringue préremplie",
+"valeur": "Manque aussi en ce moment : Belgique, Italie"
 },
 "65639871": {
 "cle": "ivacaftor+lumacaftor",
@@ -3341,10 +6598,20 @@
 "nom": "NAABAK 4,9 POUR CENT, collyre en solution",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
+"66387722": {
+"cle": "ticlopidine",
+"nom": "TICLOPIDINE EG 250 mg, comprimé pelliculé",
+"valeur": "Manque aussi en ce moment : Belgique, Italie"
+},
+"66499899": {
+"cle": "methylthioninium",
+"nom": "CHLORURE DE METHYLTHIONINIUM PROVEBLUE 5 mg/ml, solution injectable",
+"valeur": "Manque aussi en ce moment : Belgique, Italie"
+},
 "66752509": {
 "cle": "pemetrexed",
 "nom": "PEMETREXED STRAGEN 25 mg/mL, solution à diluer pour perfusion",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
+"valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "67044648": {
 "cle": "palonosetron",
@@ -3354,42 +6621,77 @@
 "67179877": {
 "cle": "solifenacine+tamsulosine",
 "nom": "VECALMYS 6 mg/0,4 mg, comprimé à libération modifiée",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
+"valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "67267195": {
 "cle": "dexmedetomidine",
 "nom": "DEXMÉDÉTOMIDINE VIATRIS 100 microgrammes/mL, solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
+"67537114": {
+"cle": "adenosine",
+"nom": "ADENOSINE HIKMA 6 mg/2 mL, solution injectable",
+"valeur": "Manque aussi en ce moment : Espagne, Italie"
+},
 "67984396": {
 "cle": "huile olive raffinee+huile soja raffinee",
 "nom": "CLINOLEIC 20 %, émulsion pour perfusion",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
+"valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
+},
+"68324489": {
+"cle": "iobitridol",
+"nom": "XENETIX 300 (300 mg d'Iode/mL), solution injectable",
+"valeur": "Manque aussi en ce moment : Belgique, Italie"
+},
+"68520477": {
+"cle": "ispaghul+tegument",
+"nom": "PSYLIA, poudre effervescente pour suspension buvable en sachet",
+"valeur": "Manque aussi en ce moment : Belgique, Espagne"
+},
+"69088419": {
+"cle": "acide fusidique",
+"nom": "FUCITHALMIC 1 POUR CENT, gel ophtalmique",
+"valeur": "Manque aussi en ce moment : Belgique, Espagne"
 },
 "69241562": {
 "cle": "polyoside neisseria meningitidis",
 "nom": "NIMENRIX, poudre et solvant pour solution injectable. Vaccin méningococcique conjugué des groupes A, C, W135 et Y",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
+"69451322": {
+"cle": "felodipine",
+"nom": "FELODIPINE SANDOZ L.P. 5 mg, comprimé pelliculé à libération prolongée",
+"valeur": "Manque aussi en ce moment : Belgique, Italie"
+},
 "69501024": {
 "cle": "ciprofloxacine",
 "nom": "CILOXAN 0,3 POUR CENT, collyre",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
+},
+"69588545": {
+"cle": "butylbromure",
+"nom": "SCOBUREN 20 mg/mL, solution injectable en ampoule",
+"valeur": "Manque aussi en ce moment : Belgique, Italie"
 },
 "69673433": {
 "cle": "amlodipine+ramipril",
 "nom": "PREMINOR 5 mg/5 mg, gélule",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
+"69700567": {
+"cle": "hydroxycarbamide",
+"nom": "HYDREA 500 mg, gélule",
+"valeur": "Manque aussi en ce moment : Belgique, Italie"
+},
 "69768123": {
 "cle": "fibrinogene",
 "nom": "FIBRYGA 1 g, poudre et solvant pour solution injectable/pour perfusion",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
+"valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "69980852": {
 "cle": "miconazole",
 "nom": "LORAMYC 50 mg, comprimé buccogingival muco-adhésif",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
+"valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 }
 },
 "ventes": {
@@ -3401,12 +6703,1684 @@
 "67756752": {
 "cle": "dexamethasone+neomycine",
 "nom": "CHIBRO CADRON, collyre en flacon",
-"valeur": "Ventes en France : 1 500 boîtes par mois d'avril à juin 2026, contre 30 817 d'habitude ; Manque aussi en ce moment : Espagne, Italie"
+"valeur": "Ventes en France : 1 500 boîtes par mois d'avril à juin 2026, contre 30 817 d'habitude ; Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "68078991": {
 "cle": "captopril+hydrochlorothiazide",
 "nom": "CAPTOPRIL/HYDROCHLOROTHIAZIDE VIATRIS 50 mg/25 mg, comprimé sécable",
 "valeur": "Ventes en France : 1 023 boîtes par mois d'avril à juin 2026, contre 5 551 d'habitude"
+}
+},
+"voisins:Belgique": {
+"A01AA30": {
+"cle": "",
+"nom": "A01AA30",
+"valeur": "1"
+},
+"A01AB09": {
+"cle": "miconazole",
+"nom": "A01AB09",
+"valeur": "1"
+},
+"A02BC01": {
+"cle": "omeprazole",
+"nom": "A02BC01",
+"valeur": "1"
+},
+"A02BC02": {
+"cle": "pantoprazole",
+"nom": "A02BC02",
+"valeur": "2"
+},
+"A02BC03": {
+"cle": "lansoprazole",
+"nom": "A02BC03",
+"valeur": "1"
+},
+"A02BC05": {
+"cle": "esomeprazole",
+"nom": "A02BC05",
+"valeur": "5"
+},
+"A02BX13": {
+"cle": "alginate+bicarbonate sodium",
+"nom": "A02BX13",
+"valeur": "1"
+},
+"A03BB01": {
+"cle": "butylbromure",
+"nom": "A03BB01",
+"valeur": "1"
+},
+"A03FA03": {
+"cle": "domperidone",
+"nom": "A03FA03",
+"valeur": "5"
+},
+"A05BA03": {
+"cle": "",
+"nom": "A05BA03",
+"valeur": "1"
+},
+"A06AC01": {
+"cle": "ispaghul+ispaghul+tegument",
+"nom": "A06AC01",
+"valeur": "1"
+},
+"A06AD15": {
+"cle": "macrogol",
+"nom": "A06AD15",
+"valeur": "1"
+},
+"A06AD65": {
+"cle": "bicarbonate sodium+chlorure potassium+chlorure sodium+macrogol",
+"nom": "A06AD65",
+"valeur": "5"
+},
+"A07DA02": {
+"cle": "",
+"nom": "A07DA02",
+"valeur": "1"
+},
+"A07XA04": {
+"cle": "racecadotril",
+"nom": "A07XA04",
+"valeur": "1"
+},
+"A10BB09": {
+"cle": "gliclazide",
+"nom": "A10BB09",
+"valeur": "2"
+},
+"A10BJ05": {
+"cle": "dulaglutide",
+"nom": "A10BJ05",
+"valeur": "1"
+},
+"A10BJ06": {
+"cle": "semaglutide",
+"nom": "A10BJ06",
+"valeur": "6"
+},
+"A10BK02": {
+"cle": "canagliflozine",
+"nom": "A10BK02",
+"valeur": "1"
+},
+"A12AA04": {
+"cle": "calcium carbonate",
+"nom": "A12AA04",
+"valeur": "1"
+},
+"A16AB22": {
+"cle": "avalglucosidase",
+"nom": "A16AB22",
+"valeur": "2"
+},
+"A16AX04": {
+"cle": "nitisinone",
+"nom": "A16AX04",
+"valeur": "1"
+},
+"B01AC04": {
+"cle": "clopidogrel",
+"nom": "B01AC04",
+"valeur": "3"
+},
+"B01AC05": {
+"cle": "ticlopidine",
+"nom": "B01AC05",
+"valeur": "1"
+},
+"B01AC06": {
+"cle": "acide acetylsalicylique",
+"nom": "B01AC06",
+"valeur": "1"
+},
+"B01AC17": {
+"cle": "tirofiban",
+"nom": "B01AC17",
+"valeur": "2"
+},
+"B01AD04": {
+"cle": "urokinase",
+"nom": "B01AD04",
+"valeur": "2"
+},
+"B01AE07": {
+"cle": "dabigatran",
+"nom": "B01AE07",
+"valeur": "3"
+},
+"B01AF01": {
+"cle": "rivaroxaban",
+"nom": "B01AF01",
+"valeur": "4"
+},
+"B01AF02": {
+"cle": "apixaban",
+"nom": "B01AF02",
+"valeur": "3"
+},
+"B02AA02": {
+"cle": "acide tranexamique",
+"nom": "B02AA02",
+"valeur": "1"
+},
+"B02BB01": {
+"cle": "fibrinogene",
+"nom": "B02BB01",
+"valeur": "3"
+},
+"B02BD02": {
+"cle": "octocog",
+"nom": "B02BD02",
+"valeur": "1"
+},
+"B03AA07": {
+"cle": "ferreux",
+"nom": "B03AA07",
+"valeur": "1"
+},
+"B03BA03": {
+"cle": "",
+"nom": "B03BA03",
+"valeur": "2"
+},
+"B03XA01": {
+"cle": "epoetine alfa",
+"nom": "B03XA01",
+"valeur": "2"
+},
+"B05AA01": {
+"cle": "albumine",
+"nom": "B05AA01",
+"valeur": "5"
+},
+"B05BA02": {
+"cle": "huile olive raffinee+huile soja raffinee",
+"nom": "B05BA02",
+"valeur": "1"
+},
+"B05BA03": {
+"cle": "glucose",
+"nom": "B05BA03",
+"valeur": "4"
+},
+"B05BA10": {
+"cle": "acetate magnesium+acetate potassium+acetate sodium+acide aspartique+acide glutamique+alanine+arginine+calcium chlorure+chlorure sodium+glucose+glycine+histidine+huile soja raffinee+hydroxyde sodium+isoleucine+leucine+lysine+methionine+monosodique phosphate+phenylalanine+proline+serine+threonine+triglycerides+tryptophane+valine+zinc",
+"nom": "B05BA10",
+"valeur": "1"
+},
+"B05XA01": {
+"cle": "chlorure potassium",
+"nom": "B05XA01",
+"valeur": "4"
+},
+"B05XA03": {
+"cle": "chlorure sodium",
+"nom": "B05XA03",
+"valeur": "2"
+},
+"B05XA05": {
+"cle": "magnesium sulfate",
+"nom": "B05XA05",
+"valeur": "1"
+},
+"B05XA06": {
+"cle": "dipotassique phosphate",
+"nom": "B05XA06",
+"valeur": "1"
+},
+"B05XA09": {
+"cle": "glucose",
+"nom": "B05XA09",
+"valeur": "1"
+},
+"C01BC04": {
+"cle": "flecainide",
+"nom": "C01BC04",
+"valeur": "2"
+},
+"C01CA03": {
+"cle": "noradrenaline",
+"nom": "C01CA03",
+"valeur": "1"
+},
+"C01CX09": {
+"cle": "",
+"nom": "C01CX09",
+"valeur": "1"
+},
+"C01DX22": {
+"cle": "",
+"nom": "C01DX22",
+"valeur": "1"
+},
+"C01EB18": {
+"cle": "",
+"nom": "C01EB18",
+"valeur": "1"
+},
+"C02KX05": {
+"cle": "riociguat",
+"nom": "C02KX05",
+"valeur": "1"
+},
+"C03DA01": {
+"cle": "spironolactone",
+"nom": "C03DA01",
+"valeur": "1"
+},
+"C03DA04": {
+"cle": "eplerenone",
+"nom": "C03DA04",
+"valeur": "1"
+},
+"C07AA05": {
+"cle": "propranolol",
+"nom": "C07AA05",
+"valeur": "2"
+},
+"C07AB02": {
+"cle": "metoprolol",
+"nom": "C07AB02",
+"valeur": "1"
+},
+"C07AB07": {
+"cle": "bisoprolol",
+"nom": "C07AB07",
+"valeur": "1"
+},
+"C07AB12": {
+"cle": "nebivolol",
+"nom": "C07AB12",
+"valeur": "1"
+},
+"C07AG02": {
+"cle": "carvedilol",
+"nom": "C07AG02",
+"valeur": "1"
+},
+"C07FB12": {
+"cle": "",
+"nom": "C07FB12",
+"valeur": "2"
+},
+"C08CA01": {
+"cle": "amlodipine",
+"nom": "C08CA01",
+"valeur": "3"
+},
+"C08CA02": {
+"cle": "felodipine",
+"nom": "C08CA02",
+"valeur": "1"
+},
+"C08DB01": {
+"cle": "diltiazem",
+"nom": "C08DB01",
+"valeur": "2"
+},
+"C09AA04": {
+"cle": "perindopril",
+"nom": "C09AA04",
+"valeur": "4"
+},
+"C09AA05": {
+"cle": "ramipril",
+"nom": "C09AA05",
+"valeur": "1"
+},
+"C09BA03": {
+"cle": "hydrochlorothiazide+lisinopril",
+"nom": "C09BA03",
+"valeur": "2"
+},
+"C09BA04": {
+"cle": "indapamide+perindopril",
+"nom": "C09BA04",
+"valeur": "3"
+},
+"C09BB04": {
+"cle": "amlodipine+perindopril",
+"nom": "C09BB04",
+"valeur": "3"
+},
+"C09BX01": {
+"cle": "amlodipine+indapamide+perindopril",
+"nom": "C09BX01",
+"valeur": "1"
+},
+"C09CA01": {
+"cle": "losartan",
+"nom": "C09CA01",
+"valeur": "2"
+},
+"C09CA04": {
+"cle": "irbesartan",
+"nom": "C09CA04",
+"valeur": "1"
+},
+"C09CA08": {
+"cle": "olmesartan",
+"nom": "C09CA08",
+"valeur": "7"
+},
+"C09DA01": {
+"cle": "hydrochlorothiazide+losartan",
+"nom": "C09DA01",
+"valeur": "2"
+},
+"C09DA03": {
+"cle": "hydrochlorothiazide+valsartan",
+"nom": "C09DA03",
+"valeur": "2"
+},
+"C09DA04": {
+"cle": "hydrochlorothiazide+irbesartan",
+"nom": "C09DA04",
+"valeur": "2"
+},
+"C09DA06": {
+"cle": "candesartan+hydrochlorothiazide",
+"nom": "C09DA06",
+"valeur": "1"
+},
+"C09DA08": {
+"cle": "hydrochlorothiazide+olmesartan",
+"nom": "C09DA08",
+"valeur": "2"
+},
+"C09DB02": {
+"cle": "amlodipine+olmesartan",
+"nom": "C09DB02",
+"valeur": "4"
+},
+"C09DX01": {
+"cle": "",
+"nom": "C09DX01",
+"valeur": "1"
+},
+"C09DX03": {
+"cle": "",
+"nom": "C09DX03",
+"valeur": "6"
+},
+"C10AA01": {
+"cle": "simvastatine",
+"nom": "C10AA01",
+"valeur": "5"
+},
+"C10AA03": {
+"cle": "pravastatine",
+"nom": "C10AA03",
+"valeur": "4"
+},
+"C10AA05": {
+"cle": "atorvastatine",
+"nom": "C10AA05",
+"valeur": "10"
+},
+"C10AA07": {
+"cle": "rosuvastatine",
+"nom": "C10AA07",
+"valeur": "10"
+},
+"C10AB02": {
+"cle": "bezafibrate",
+"nom": "C10AB02",
+"valeur": "2"
+},
+"C10AX09": {
+"cle": "ezetimibe",
+"nom": "C10AX09",
+"valeur": "1"
+},
+"C10BA02": {
+"cle": "ezetimibe+simvastatine",
+"nom": "C10BA02",
+"valeur": "5"
+},
+"C10BA05": {
+"cle": "atorvastatine+ezetimibe",
+"nom": "C10BA05",
+"valeur": "1"
+},
+"C10BA06": {
+"cle": "ezetimibe+rosuvastatine",
+"nom": "C10BA06",
+"valeur": "4"
+},
+"C10BA10": {
+"cle": "",
+"nom": "C10BA10",
+"valeur": "1"
+},
+"D01AC09": {
+"cle": "",
+"nom": "D01AC09",
+"valeur": "1"
+},
+"D01BA02": {
+"cle": "terbinafine",
+"nom": "D01BA02",
+"valeur": "3"
+},
+"D05AX04": {
+"cle": "",
+"nom": "D05AX04",
+"valeur": "1"
+},
+"D05AX52": {
+"cle": "betamethasone+calcipotriol",
+"nom": "D05AX52",
+"valeur": "1"
+},
+"D06BB10": {
+"cle": "imiquimod",
+"nom": "D06BB10",
+"valeur": "1"
+},
+"D06BB11": {
+"cle": "",
+"nom": "D06BB11",
+"valeur": "1"
+},
+"D07AB02": {
+"cle": "hydrocortisone",
+"nom": "D07AB02",
+"valeur": "1"
+},
+"D07AD01": {
+"cle": "clobetasol",
+"nom": "D07AD01",
+"valeur": "1"
+},
+"D08AC02": {
+"cle": "chlorhexidine",
+"nom": "D08AC02",
+"valeur": "4"
+},
+"D10AD53": {
+"cle": "",
+"nom": "D10AD53",
+"valeur": "2"
+},
+"D10AF51": {
+"cle": "",
+"nom": "D10AF51",
+"valeur": "1"
+},
+"D11AH01": {
+"cle": "tacrolimus",
+"nom": "D11AH01",
+"valeur": "1"
+},
+"D11AH02": {
+"cle": "",
+"nom": "D11AH02",
+"valeur": "1"
+},
+"D11AH04": {
+"cle": "alitretinoine",
+"nom": "D11AH04",
+"valeur": "1"
+},
+"D11AX22": {
+"cle": "",
+"nom": "D11AX22",
+"valeur": "1"
+},
+"G02AD02": {
+"cle": "dinoprostone",
+"nom": "G02AD02",
+"valeur": "2"
+},
+"G02CB03": {
+"cle": "cabergoline",
+"nom": "G02CB03",
+"valeur": "1"
+},
+"G03AA09": {
+"cle": "desogestrel+ethinylestradiol",
+"nom": "G03AA09",
+"valeur": "2"
+},
+"G03AA10": {
+"cle": "",
+"nom": "G03AA10",
+"valeur": "1"
+},
+"G03AA12": {
+"cle": "",
+"nom": "G03AA12",
+"valeur": "3"
+},
+"G03AA18": {
+"cle": "",
+"nom": "G03AA18",
+"valeur": "1"
+},
+"G03AC10": {
+"cle": "",
+"nom": "G03AC10",
+"valeur": "1"
+},
+"G03BA03": {
+"cle": "testosterone",
+"nom": "G03BA03",
+"valeur": "2"
+},
+"G03CA03": {
+"cle": "estradiol",
+"nom": "G03CA03",
+"valeur": "2"
+},
+"G03CA04": {
+"cle": "estriol",
+"nom": "G03CA04",
+"valeur": "1"
+},
+"G03CC06": {
+"cle": "",
+"nom": "G03CC06",
+"valeur": "1"
+},
+"G03FA17": {
+"cle": "",
+"nom": "G03FA17",
+"valeur": "1"
+},
+"G03FB08": {
+"cle": "dydrogesterone+estradiol",
+"nom": "G03FB08",
+"valeur": "1"
+},
+"G03GA02": {
+"cle": "menotropine",
+"nom": "G03GA02",
+"valeur": "2"
+},
+"G03GA05": {
+"cle": "follitropine alfa",
+"nom": "G03GA05",
+"valeur": "1"
+},
+"G03GB02": {
+"cle": "clomifene",
+"nom": "G03GB02",
+"valeur": "1"
+},
+"G04BD06": {
+"cle": "",
+"nom": "G04BD06",
+"valeur": "1"
+},
+"G04BD07": {
+"cle": "",
+"nom": "G04BD07",
+"valeur": "3"
+},
+"G04BD08": {
+"cle": "solifenacine",
+"nom": "G04BD08",
+"valeur": "8"
+},
+"G04BD11": {
+"cle": "fesoterodine",
+"nom": "G04BD11",
+"valeur": "3"
+},
+"G04BE03": {
+"cle": "sildenafil",
+"nom": "G04BE03",
+"valeur": "1"
+},
+"G04BE08": {
+"cle": "tadalafil",
+"nom": "G04BE08",
+"valeur": "10"
+},
+"G04BE10": {
+"cle": "",
+"nom": "G04BE10",
+"valeur": "1"
+},
+"G04CA02": {
+"cle": "tamsulosine",
+"nom": "G04CA02",
+"valeur": "4"
+},
+"G04CA04": {
+"cle": "silodosine",
+"nom": "G04CA04",
+"valeur": "1"
+},
+"G04CA53": {
+"cle": "solifenacine+tamsulosine",
+"nom": "G04CA53",
+"valeur": "5"
+},
+"G04CB01": {
+"cle": "finasteride",
+"nom": "G04CB01",
+"valeur": "4"
+},
+"H01AC01": {
+"cle": "somatropine",
+"nom": "H01AC01",
+"valeur": "4"
+},
+"H01AX01": {
+"cle": "pegvisomant",
+"nom": "H01AX01",
+"valeur": "1"
+},
+"H01CC01": {
+"cle": "ganirelix",
+"nom": "H01CC01",
+"valeur": "1"
+},
+"H02AB02": {
+"cle": "dexamethasone",
+"nom": "H02AB02",
+"valeur": "1"
+},
+"H02AB04": {
+"cle": "methylprednisolone",
+"nom": "H02AB04",
+"valeur": "2"
+},
+"H02AB08": {
+"cle": "triamcinolone",
+"nom": "H02AB08",
+"valeur": "1"
+},
+"H03AA01": {
+"cle": "levothyroxine",
+"nom": "H03AA01",
+"valeur": "2"
+},
+"H05AA02": {
+"cle": "teriparatide",
+"nom": "H05AA02",
+"valeur": "1"
+},
+"H05BX01": {
+"cle": "cinacalcet",
+"nom": "H05BX01",
+"valeur": "3"
+},
+"J01AA02": {
+"cle": "doxycycline",
+"nom": "J01AA02",
+"valeur": "1"
+},
+"J01AA13": {
+"cle": "",
+"nom": "J01AA13",
+"valeur": "1"
+},
+"J01CA04": {
+"cle": "amoxicilline",
+"nom": "J01CA04",
+"valeur": "3"
+},
+"J01CE08": {
+"cle": "benzathine",
+"nom": "J01CE08",
+"valeur": "1"
+},
+"J01CR02": {
+"cle": "amoxicilline+clavulanate",
+"nom": "J01CR02",
+"valeur": "2"
+},
+"J01CR05": {
+"cle": "piperacilline+tazobactam",
+"nom": "J01CR05",
+"valeur": "3"
+},
+"J01DB05": {
+"cle": "cefadroxil",
+"nom": "J01DB05",
+"valeur": "1"
+},
+"J01DC02": {
+"cle": "cefuroxime",
+"nom": "J01DC02",
+"valeur": "1"
+},
+"J01DD01": {
+"cle": "cefotaxime",
+"nom": "J01DD01",
+"valeur": "1"
+},
+"J01DD02": {
+"cle": "ceftazidime",
+"nom": "J01DD02",
+"valeur": "1"
+},
+"J01DF01": {
+"cle": "aztreonam",
+"nom": "J01DF01",
+"valeur": "2"
+},
+"J01DH02": {
+"cle": "meropenem",
+"nom": "J01DH02",
+"valeur": "1"
+},
+"J01FA01": {
+"cle": "erythromycine",
+"nom": "J01FA01",
+"valeur": "2"
+},
+"J01FF01": {
+"cle": "clindamycine",
+"nom": "J01FF01",
+"valeur": "2"
+},
+"J01MA02": {
+"cle": "ciprofloxacine",
+"nom": "J01MA02",
+"valeur": "2"
+},
+"J01MA14": {
+"cle": "moxifloxacine",
+"nom": "J01MA14",
+"valeur": "2"
+},
+"J01XA02": {
+"cle": "teicoplanine",
+"nom": "J01XA02",
+"valeur": "1"
+},
+"J01XB01": {
+"cle": "colistimethate",
+"nom": "J01XB01",
+"valeur": "2"
+},
+"J01XD03": {
+"cle": "",
+"nom": "J01XD03",
+"valeur": "1"
+},
+"J02AC01": {
+"cle": "fluconazole",
+"nom": "J02AC01",
+"valeur": "1"
+},
+"J02AC02": {
+"cle": "itraconazole",
+"nom": "J02AC02",
+"valeur": "2"
+},
+"J02AC03": {
+"cle": "voriconazole",
+"nom": "J02AC03",
+"valeur": "1"
+},
+"J02AC04": {
+"cle": "posaconazole",
+"nom": "J02AC04",
+"valeur": "1"
+},
+"J05AB11": {
+"cle": "valaciclovir",
+"nom": "J05AB11",
+"valeur": "1"
+},
+"J05AF07": {
+"cle": "tenofovir",
+"nom": "J05AF07",
+"valeur": "1"
+},
+"J05AJ03": {
+"cle": "dolutegravir",
+"nom": "J05AJ03",
+"valeur": "1"
+},
+"J05AR03": {
+"cle": "emtricitabine+tenofovir",
+"nom": "J05AR03",
+"valeur": "5"
+},
+"J05AR06": {
+"cle": "efavirenz+emtricitabine+tenofovir",
+"nom": "J05AR06",
+"valeur": "3"
+},
+"J05AR19": {
+"cle": "emtricitabine+rilpivirine+tenofovir",
+"nom": "J05AR19",
+"valeur": "1"
+},
+"J05AR22": {
+"cle": "",
+"nom": "J05AR22",
+"valeur": "1"
+},
+"J06BA02": {
+"cle": "immunoglobuline normale",
+"nom": "J06BA02",
+"valeur": "1"
+},
+"J06BB04": {
+"cle": "immunoglobuline hepatite",
+"nom": "J06BB04",
+"valeur": "1"
+},
+"J07AJ52": {
+"cle": "",
+"nom": "J07AJ52",
+"valeur": "1"
+},
+"J07AL02": {
+"cle": "polyoside pneumococcique serotype",
+"nom": "J07AL02",
+"valeur": "1"
+},
+"J07BB02": {
+"cle": "antigenes+darwin+eis+inactive+missouri+pdm+souche+tokyo",
+"nom": "J07BB02",
+"valeur": "2"
+},
+"J07BC01": {
+"cle": "antigene surface hepatite",
+"nom": "J07BC01",
+"valeur": "1"
+},
+"J07BP01": {
+"cle": "attenue+souche+virus chikungunya+vivant",
+"nom": "J07BP01",
+"valeur": "1"
+},
+"J07CA02": {
+"cle": "anatoxine diphterique+anatoxine tetanique+antigene coquelucheux anatoxine+antigene coquelucheux hemagglutinine+antigene coquelucheux pertactine+virus poliomyelitique souche",
+"nom": "J07CA02",
+"valeur": "1"
+},
+"L01AA01": {
+"cle": "cyclophosphamide",
+"nom": "L01AA01",
+"valeur": "2"
+},
+"L01AA06": {
+"cle": "ifosfamide",
+"nom": "L01AA06",
+"valeur": "1"
+},
+"L01AA09": {
+"cle": "bendamustine",
+"nom": "L01AA09",
+"valeur": "1"
+},
+"L01BA01": {
+"cle": "methotrexate",
+"nom": "L01BA01",
+"valeur": "2"
+},
+"L01BA04": {
+"cle": "pemetrexed",
+"nom": "L01BA04",
+"valeur": "1"
+},
+"L01BC02": {
+"cle": "fluorouracile",
+"nom": "L01BC02",
+"valeur": "2"
+},
+"L01BC05": {
+"cle": "gemcitabine",
+"nom": "L01BC05",
+"valeur": "1"
+},
+"L01BC06": {
+"cle": "capecitabine",
+"nom": "L01BC06",
+"valeur": "1"
+},
+"L01CB01": {
+"cle": "etoposide",
+"nom": "L01CB01",
+"valeur": "1"
+},
+"L01CD02": {
+"cle": "docetaxel",
+"nom": "L01CD02",
+"valeur": "3"
+},
+"L01CE02": {
+"cle": "irinotecan",
+"nom": "L01CE02",
+"valeur": "4"
+},
+"L01CX01": {
+"cle": "trabectedine",
+"nom": "L01CX01",
+"valeur": "1"
+},
+"L01DB01": {
+"cle": "doxorubicine",
+"nom": "L01DB01",
+"valeur": "2"
+},
+"L01DB03": {
+"cle": "epirubicine",
+"nom": "L01DB03",
+"valeur": "3"
+},
+"L01DB07": {
+"cle": "mitoxantrone",
+"nom": "L01DB07",
+"valeur": "1"
+},
+"L01DC03": {
+"cle": "mitomycine",
+"nom": "L01DC03",
+"valeur": "1"
+},
+"L01EA01": {
+"cle": "imatinib",
+"nom": "L01EA01",
+"valeur": "1"
+},
+"L01EB02": {
+"cle": "erlotinib",
+"nom": "L01EB02",
+"valeur": "2"
+},
+"L01EE03": {
+"cle": "binimetinib",
+"nom": "L01EE03",
+"valeur": "1"
+},
+"L01EX02": {
+"cle": "sorafenib",
+"nom": "L01EX02",
+"valeur": "1"
+},
+"L01XA02": {
+"cle": "carboplatine",
+"nom": "L01XA02",
+"valeur": "2"
+},
+"L01XA03": {
+"cle": "oxaliplatine",
+"nom": "L01XA03",
+"valeur": "1"
+},
+"L01XD04": {
+"cle": "acide aminolevulinique",
+"nom": "L01XD04",
+"valeur": "2"
+},
+"L01XX05": {
+"cle": "hydroxycarbamide",
+"nom": "L01XX05",
+"valeur": "1"
+},
+"L02BB03": {
+"cle": "bicalutamide",
+"nom": "L02BB03",
+"valeur": "1"
+},
+"L02BG04": {
+"cle": "letrozole",
+"nom": "L02BG04",
+"valeur": "4"
+},
+"L02BX03": {
+"cle": "abiraterone",
+"nom": "L02BX03",
+"valeur": "1"
+},
+"L03AA02": {
+"cle": "filgrastim",
+"nom": "L03AA02",
+"valeur": "2"
+},
+"L03AA14": {
+"cle": "lipegfilgrastim",
+"nom": "L03AA14",
+"valeur": "1"
+},
+"L03AX03": {
+"cle": "bacterie",
+"nom": "L03AX03",
+"valeur": "1"
+},
+"L03AX16": {
+"cle": "plerixafor",
+"nom": "L03AX16",
+"valeur": "2"
+},
+"L04AB02": {
+"cle": "infliximab",
+"nom": "L04AB02",
+"valeur": "3"
+},
+"L04AB04": {
+"cle": "adalimumab",
+"nom": "L04AB04",
+"valeur": "3"
+},
+"L04AB05": {
+"cle": "certolizumab",
+"nom": "L04AB05",
+"valeur": "3"
+},
+"L04AC05": {
+"cle": "ustekinumab",
+"nom": "L04AC05",
+"valeur": "3"
+},
+"L04AC10": {
+"cle": "secukinumab",
+"nom": "L04AC10",
+"valeur": "2"
+},
+"L04AD02": {
+"cle": "tacrolimus",
+"nom": "L04AD02",
+"valeur": "1"
+},
+"L04AX03": {
+"cle": "methotrexate",
+"nom": "L04AX03",
+"valeur": "2"
+},
+"L04AX04": {
+"cle": "lenalidomide",
+"nom": "L04AX04",
+"valeur": "3"
+},
+"L04AX07": {
+"cle": "dimethyle",
+"nom": "L04AX07",
+"valeur": "1"
+},
+"M01AB05": {
+"cle": "diclofenac",
+"nom": "M01AB05",
+"valeur": "2"
+},
+"M01AE01": {
+"cle": "ibuprofene",
+"nom": "M01AE01",
+"valeur": "1"
+},
+"M01AE17": {
+"cle": "",
+"nom": "M01AE17",
+"valeur": "1"
+},
+"M01AH01": {
+"cle": "celecoxib",
+"nom": "M01AH01",
+"valeur": "1"
+},
+"M01AH05": {
+"cle": "etoricoxib",
+"nom": "M01AH05",
+"valeur": "7"
+},
+"M01AX05": {
+"cle": "glucosamine",
+"nom": "M01AX05",
+"valeur": "1"
+},
+"M02AA13": {
+"cle": "ibuprofene",
+"nom": "M02AA13",
+"valeur": "1"
+},
+"M03AC09": {
+"cle": "rocuronium",
+"nom": "M03AC09",
+"valeur": "2"
+},
+"M04AA01": {
+"cle": "allopurinol",
+"nom": "M04AA01",
+"valeur": "1"
+},
+"M04AA03": {
+"cle": "febuxostat",
+"nom": "M04AA03",
+"valeur": "1"
+},
+"M05BA03": {
+"cle": "pamidronate",
+"nom": "M05BA03",
+"valeur": "1"
+},
+"M05BA04": {
+"cle": "alendronate",
+"nom": "M05BA04",
+"valeur": "1"
+},
+"M05BA07": {
+"cle": "risedronate",
+"nom": "M05BA07",
+"valeur": "1"
+},
+"M05BA08": {
+"cle": "acide zoledronique",
+"nom": "M05BA08",
+"valeur": "3"
+},
+"M09AX01": {
+"cle": "hyaluronate",
+"nom": "M09AX01",
+"valeur": "1"
+},
+"N01AH01": {
+"cle": "fentanyl",
+"nom": "N01AH01",
+"valeur": "1"
+},
+"N01AH06": {
+"cle": "remifentanil",
+"nom": "N01AH06",
+"valeur": "1"
+},
+"N01AX07": {
+"cle": "etomidate",
+"nom": "N01AX07",
+"valeur": "1"
+},
+"N01AX10": {
+"cle": "propofol",
+"nom": "N01AX10",
+"valeur": "1"
+},
+"N01BA02": {
+"cle": "procaine",
+"nom": "N01BA02",
+"valeur": "4"
+},
+"N01BB04": {
+"cle": "prilocaine",
+"nom": "N01BB04",
+"valeur": "2"
+},
+"N01BB09": {
+"cle": "ropivacaine",
+"nom": "N01BB09",
+"valeur": "3"
+},
+"N01BB52": {
+"cle": "lidocaine+prilocaine",
+"nom": "N01BB52",
+"valeur": "1"
+},
+"N02AB02": {
+"cle": "",
+"nom": "N02AB02",
+"valeur": "1"
+},
+"N02AB03": {
+"cle": "fentanyl",
+"nom": "N02AB03",
+"valeur": "1"
+},
+"N02AX02": {
+"cle": "tramadol",
+"nom": "N02AX02",
+"valeur": "1"
+},
+"N02BA01": {
+"cle": "acide acetylsalicylique",
+"nom": "N02BA01",
+"valeur": "1"
+},
+"N02BE01": {
+"cle": "paracetamol",
+"nom": "N02BE01",
+"valeur": "4"
+},
+"N02BF01": {
+"cle": "gabapentine",
+"nom": "N02BF01",
+"valeur": "5"
+},
+"N02BF02": {
+"cle": "pregabaline",
+"nom": "N02BF02",
+"valeur": "5"
+},
+"N02CC01": {
+"cle": "sumatriptan",
+"nom": "N02CC01",
+"valeur": "18"
+},
+"N02CC02": {
+"cle": "naratriptan",
+"nom": "N02CC02",
+"valeur": "1"
+},
+"N02CC03": {
+"cle": "zolmitriptan",
+"nom": "N02CC03",
+"valeur": "8"
+},
+"N03AA02": {
+"cle": "phenobarbital",
+"nom": "N03AA02",
+"valeur": "3"
+},
+"N03AX11": {
+"cle": "topiramate",
+"nom": "N03AX11",
+"valeur": "1"
+},
+"N04BD02": {
+"cle": "rasagiline",
+"nom": "N04BD02",
+"valeur": "1"
+},
+"N05AH03": {
+"cle": "olanzapine",
+"nom": "N05AH03",
+"valeur": "1"
+},
+"N05AH04": {
+"cle": "quetiapine",
+"nom": "N05AH04",
+"valeur": "20"
+},
+"N05AL05": {
+"cle": "amisulpride",
+"nom": "N05AL05",
+"valeur": "2"
+},
+"N05AX08": {
+"cle": "risperidone",
+"nom": "N05AX08",
+"valeur": "5"
+},
+"N05AX12": {
+"cle": "aripiprazole",
+"nom": "N05AX12",
+"valeur": "2"
+},
+"N05AX13": {
+"cle": "paliperidone",
+"nom": "N05AX13",
+"valeur": "2"
+},
+"N05BA06": {
+"cle": "lorazepam",
+"nom": "N05BA06",
+"valeur": "1"
+},
+"N05BA12": {
+"cle": "alprazolam",
+"nom": "N05BA12",
+"valeur": "4"
+},
+"N05BA18": {
+"cle": "loflazepate",
+"nom": "N05BA18",
+"valeur": "1"
+},
+"N05BA21": {
+"cle": "clotiazepam",
+"nom": "N05BA21",
+"valeur": "1"
+},
+"N05CD08": {
+"cle": "midazolam",
+"nom": "N05CD08",
+"valeur": "2"
+},
+"N05CF01": {
+"cle": "zopiclone",
+"nom": "N05CF01",
+"valeur": "2"
+},
+"N05CF02": {
+"cle": "zolpidem",
+"nom": "N05CF02",
+"valeur": "3"
+},
+"N06AB04": {
+"cle": "citalopram",
+"nom": "N06AB04",
+"valeur": "1"
+},
+"N06AB05": {
+"cle": "paroxetine",
+"nom": "N06AB05",
+"valeur": "2"
+},
+"N06AB06": {
+"cle": "sertraline",
+"nom": "N06AB06",
+"valeur": "5"
+},
+"N06AB08": {
+"cle": "fluvoxamine",
+"nom": "N06AB08",
+"valeur": "1"
+},
+"N06AB10": {
+"cle": "escitalopram",
+"nom": "N06AB10",
+"valeur": "3"
+},
+"N06AX11": {
+"cle": "mirtazapine",
+"nom": "N06AX11",
+"valeur": "3"
+},
+"N06AX12": {
+"cle": "",
+"nom": "N06AX12",
+"valeur": "2"
+},
+"N06AX16": {
+"cle": "venlafaxine",
+"nom": "N06AX16",
+"valeur": "8"
+},
+"N06AX21": {
+"cle": "duloxetine",
+"nom": "N06AX21",
+"valeur": "10"
+},
+"N06AX26": {
+"cle": "vortioxetine",
+"nom": "N06AX26",
+"valeur": "1"
+},
+"N06BA04": {
+"cle": "methylphenidate",
+"nom": "N06BA04",
+"valeur": "2"
+},
+"N06BA09": {
+"cle": "",
+"nom": "N06BA09",
+"valeur": "1"
+},
+"N06BA12": {
+"cle": "",
+"nom": "N06BA12",
+"valeur": "1"
+},
+"N06BC01": {
+"cle": "cafeine",
+"nom": "N06BC01",
+"valeur": "1"
+},
+"N06DA02": {
+"cle": "donepezil",
+"nom": "N06DA02",
+"valeur": "1"
+},
+"N06DA03": {
+"cle": "rivastigmine",
+"nom": "N06DA03",
+"valeur": "2"
+},
+"N07CA01": {
+"cle": "betahistine",
+"nom": "N07CA01",
+"valeur": "3"
+},
+"P01AX06": {
+"cle": "atovaquone",
+"nom": "P01AX06",
+"valeur": "1"
+},
+"P01BB51": {
+"cle": "atovaquone+proguanil",
+"nom": "P01BB51",
+"valeur": "6"
+},
+"P01BC02": {
+"cle": "mefloquine",
+"nom": "P01BC02",
+"valeur": "1"
+},
+"R01AD59": {
+"cle": "mometasone+olopatadine",
+"nom": "R01AD59",
+"valeur": "1"
+},
+"R01BA52": {
+"cle": "",
+"nom": "R01BA52",
+"valeur": "1"
+},
+"R03AK10": {
+"cle": "fluticasone+vilanterol",
+"nom": "R03AK10",
+"valeur": "2"
+},
+"R03AK14": {
+"cle": "indacaterol+mometasone",
+"nom": "R03AK14",
+"valeur": "1"
+},
+"R03AL03": {
+"cle": "umeclidinium+vilanterol",
+"nom": "R03AL03",
+"valeur": "1"
+},
+"R03BA02": {
+"cle": "budesonide",
+"nom": "R03BA02",
+"valeur": "1"
+},
+"R03CA02": {
+"cle": "",
+"nom": "R03CA02",
+"valeur": "2"
+},
+"R03CC02": {
+"cle": "salbutamol",
+"nom": "R03CC02",
+"valeur": "1"
+},
+"R03DC03": {
+"cle": "montelukast",
+"nom": "R03DC03",
+"valeur": "1"
+},
+"R03DX10": {
+"cle": "benralizumab",
+"nom": "R03DX10",
+"valeur": "1"
+},
+"R05DA09": {
+"cle": "dextromethorphane",
+"nom": "R05DA09",
+"valeur": "1"
+},
+"R06AB54": {
+"cle": "",
+"nom": "R06AB54",
+"valeur": "1"
+},
+"R06AE07": {
+"cle": "cetirizine",
+"nom": "R06AE07",
+"valeur": "1"
+},
+"R06AE09": {
+"cle": "levocetirizine",
+"nom": "R06AE09",
+"valeur": "5"
+},
+"R06AX13": {
+"cle": "loratadine",
+"nom": "R06AX13",
+"valeur": "1"
+},
+"R06AX22": {
+"cle": "ebastine",
+"nom": "R06AX22",
+"valeur": "2"
+},
+"R06AX27": {
+"cle": "desloratadine",
+"nom": "R06AX27",
+"valeur": "2"
+},
+"S01AA12": {
+"cle": "tobramycine",
+"nom": "S01AA12",
+"valeur": "1"
+},
+"S01AA13": {
+"cle": "acide fusidique",
+"nom": "S01AA13",
+"valeur": "1"
+},
+"S01BC03": {
+"cle": "diclofenac",
+"nom": "S01BC03",
+"valeur": "1"
+},
+"S01CA01": {
+"cle": "dexamethasone+oxytetracycline",
+"nom": "S01CA01",
+"valeur": "1"
+},
+"S01EB02": {
+"cle": "carbachol",
+"nom": "S01EB02",
+"valeur": "1"
+},
+"S01ED01": {
+"cle": "timolol",
+"nom": "S01ED01",
+"valeur": "1"
+},
+"S01ED51": {
+"cle": "dorzolamide+timolol",
+"nom": "S01ED51",
+"valeur": "5"
+},
+"S01EE03": {
+"cle": "bimatoprost",
+"nom": "S01EE03",
+"valeur": "1"
+},
+"S01EE04": {
+"cle": "travoprost",
+"nom": "S01EE04",
+"valeur": "3"
+},
+"S01HA02": {
+"cle": "oxybuprocaine",
+"nom": "S01HA02",
+"valeur": "1"
+},
+"S01JA01": {
+"cle": "fluoresceine",
+"nom": "S01JA01",
+"valeur": "2"
+},
+"V03AB06": {
+"cle": "",
+"nom": "V03AB06",
+"valeur": "1"
+},
+"V03AB14": {
+"cle": "protamine",
+"nom": "V03AB14",
+"valeur": "1"
+},
+"V03AB15": {
+"cle": "naloxone",
+"nom": "V03AB15",
+"valeur": "1"
+},
+"V03AB17": {
+"cle": "methylthioninium",
+"nom": "V03AB17",
+"valeur": "1"
+},
+"V03AC03": {
+"cle": "deferasirox",
+"nom": "V03AC03",
+"valeur": "1"
+},
+"V03AE02": {
+"cle": "sevelamer",
+"nom": "V03AE02",
+"valeur": "1"
+},
+"V03AE10": {
+"cle": "cyclosilicate",
+"nom": "V03AE10",
+"valeur": "1"
+},
+"V03AN01": {
+"cle": "oxygene",
+"nom": "V03AN01",
+"valeur": "1"
+},
+"V08AB05": {
+"cle": "iopromide",
+"nom": "V08AB05",
+"valeur": "1"
+},
+"V08AB07": {
+"cle": "ioversol",
+"nom": "V08AB07",
+"valeur": "3"
+},
+"V08AB11": {
+"cle": "iobitridol",
+"nom": "V08AB11",
+"valeur": "2"
+},
+"V08CA02": {
+"cle": "dota+gadolinium",
+"nom": "V08CA02",
+"valeur": "2"
+},
+"V08CA04": {
+"cle": "gadoteridol",
+"nom": "V08CA04",
+"valeur": "2"
+},
+"V08CA08": {
+"cle": "gadobenate",
+"nom": "V08CA08",
+"valeur": "1"
+},
+"V08CA12": {
+"cle": "",
+"nom": "V08CA12",
+"valeur": "1"
+},
+"V09AA02": {
+"cle": "",
+"nom": "V09AA02",
+"valeur": "1"
+},
+"V09GA01": {
+"cle": "tetrakis",
+"nom": "V09GA01",
+"valeur": "1"
+},
+"V09HA03": {
+"cle": "",
+"nom": "V09HA03",
+"valeur": "1"
+},
+"V10BX02": {
+"cle": "",
+"nom": "V10BX02",
+"valeur": "1"
 }
 },
 "voisins:Espagne": {
@@ -4133,7 +9107,7 @@
 "H01AC01": {
 "cle": "somatropine",
 "nom": "H01AC01",
-"valeur": "2"
+"valeur": "1"
 },
 "H01BA02": {
 "cle": "desmopressine",
@@ -4174,11 +9148,6 @@
 "cle": "cinacalcet",
 "nom": "H05BX01",
 "valeur": "3"
-},
-"J01AA02": {
-"cle": "doxycycline",
-"nom": "J01AA02",
-"valeur": "1"
 },
 "J01AA12": {
 "cle": "tigecycline",
@@ -4463,7 +9432,7 @@
 "L01BA04": {
 "cle": "pemetrexed",
 "nom": "L01BA04",
-"valeur": "3"
+"valeur": "2"
 },
 "L01BC01": {
 "cle": "cytarabine",
@@ -4663,7 +9632,7 @@
 "L03AA02": {
 "cle": "filgrastim",
 "nom": "L03AA02",
-"valeur": "3"
+"valeur": "2"
 },
 "L03AB03": {
 "cle": "interferon gamma",
@@ -4863,7 +9832,7 @@
 "N02BF02": {
 "cle": "pregabaline",
 "nom": "N02BF02",
-"valeur": "8"
+"valeur": "7"
 },
 "N02CC01": {
 "cle": "sumatriptan",
@@ -5028,7 +9997,7 @@
 "N06AB04": {
 "cle": "citalopram",
 "nom": "N06AB04",
-"valeur": "4"
+"valeur": "3"
 },
 "N06AB05": {
 "cle": "paroxetine",
@@ -5043,7 +10012,7 @@
 "N06AB10": {
 "cle": "escitalopram",
 "nom": "N06AB10",
-"valeur": "9"
+"valeur": "8"
 },
 "N06AX12": {
 "cle": "",
