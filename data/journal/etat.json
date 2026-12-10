@@ -2402,11 +2402,11 @@
 },
 "yellox-0-9-mg-ml-collyre-en-solution-bromfenac-sodique-sesquihydrate": {
 "cle": "bromfenac",
-"debut": "06/08/2026",
+"debut": "10/12/2026",
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/yellox-0-9-mg-ml-collyre-en-solution-bromfenac-sodique-sesquihydrate",
 "nom": "Yellox 0,9 mg/ml, collyre en solution",
 "publie": "12/08/2026",
-"valeur": "Rupture"
+"valeur": "Remise"
 },
 "zeffix-5-mg-ml-solution-buvable-lamivudine": {
 "cle": "lamivudine",
@@ -5708,7 +5708,7 @@
 },
 "dinoprostone": {
 "cle": "dinoprostone",
-"nom": "PROSTINE E2 2 mg/3 g, gel vaginal",
+"nom": "PROSTINE E2 1 mg/3 g, gel vaginal",
 "valeur": "0.0533"
 },
 "linezolide": {
@@ -6578,7 +6578,7 @@
 },
 "60720561": {
 "cle": "fentanyl",
-"nom": "FENTANYL VIATRIS 100 microgrammes/2 ml, solution injectable en ampoule",
+"nom": "FENTANYL VIATRIS 500 microgrammes/10 ml, solution injectable en ampoule",
 "valeur": "Manque aussi en ce moment : Belgique, Italie"
 },
 "60738303": {
@@ -6598,7 +6598,7 @@
 },
 "61179660": {
 "cle": "fibrinogene",
-"nom": "FIBRYGA 1 g, poudre et solvant pour solution injectable/pour perfusion",
+"nom": "CLOTTAFACT 1,5 g, poudre et solvant pour solution injectable",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "61189195": {
@@ -6618,7 +6618,7 @@
 },
 "61572941": {
 "cle": "erythromycine",
-"nom": "ERYTHROCINE 1 g, poudre pour solution à diluer pour perfusion",
+"nom": "ERYTHROCINE 500 mg, poudre pour solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne"
 },
 "61740809": {
@@ -6628,7 +6628,7 @@
 },
 "61855583": {
 "cle": "adenosine",
-"nom": "ADENOSINE MEDISOL 6 mg/2 ml, solution injectable",
+"nom": "ADENOSINE HIKMA 6 mg/2 mL, solution injectable",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "61962699": {
@@ -6668,7 +6668,7 @@
 },
 "62789435": {
 "cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
-"nom": "PRIMENE 10 %, solution injectable pour perfusion",
+"nom": "VINTENE, solution injectable pour perfusion",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "62823503": {
@@ -6986,7 +6986,7 @@
 "valeur": "1"
 },
 "B05XA06": {
-"cle": "monopotassique phosphate",
+"cle": "dipotassique phosphate",
 "nom": "B05XA06",
 "valeur": "1"
 },
@@ -7043,11 +7043,6 @@
 "C07AB02": {
 "cle": "metoprolol",
 "nom": "C07AB02",
-"valeur": "1"
-},
-"C07AB07": {
-"cle": "bisoprolol",
-"nom": "C07AB07",
 "valeur": "1"
 },
 "C07AB12": {
@@ -7843,7 +7838,7 @@
 "L04AX04": {
 "cle": "lenalidomide",
 "nom": "L04AX04",
-"valeur": "3"
+"valeur": "7"
 },
 "L04AX07": {
 "cle": "dimethyle",
@@ -8470,7 +8465,7 @@
 "A03FA01": {
 "cle": "metoclopramide",
 "nom": "A03FA01",
-"valeur": "4"
+"valeur": "5"
 },
 "A03FA03": {
 "cle": "domperidone",
@@ -8693,7 +8688,7 @@
 "valeur": "1"
 },
 "B05BA01": {
-"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
+"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "1"
 },
@@ -8940,7 +8935,7 @@
 "C10AA04": {
 "cle": "fluvastatine",
 "nom": "C10AA04",
-"valeur": "2"
+"valeur": "3"
 },
 "C10AA05": {
 "cle": "atorvastatine",
@@ -9476,6 +9471,11 @@
 "cle": "pemetrexed",
 "nom": "L01BA04",
 "valeur": "2"
+},
+"L01BB05": {
+"cle": "fludarabine",
+"nom": "L01BB05",
+"valeur": "1"
 },
 "L01BC01": {
 "cle": "cytarabine",
@@ -10287,6 +10287,11 @@
 "nom": "S01XA18",
 "valeur": "1"
 },
+"S02CA05": {
+"cle": "fluocinolone+neomycine+polymyxine",
+"nom": "S02CA05",
+"valeur": "1"
+},
 "S03CA01": {
 "cle": "",
 "nom": "S03CA01",
@@ -10780,7 +10785,7 @@
 "valeur": "2"
 },
 "B05BA01": {
-"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
+"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "4"
 },

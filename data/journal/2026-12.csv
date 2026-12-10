@@ -2377,3 +2377,7 @@ vu_le,source,evenement,id,cle,nom,valeur,debut,publie,lien
 2026-12-10T17:13:55+01:00,voisins:Belgique,fin,C09CA04,irbesartan,C09CA04,1,,,
 2026-12-10T17:13:55+01:00,voisins:Belgique,fin,D11AH02,,D11AH02,1,,,
 2026-12-10T17:13:55+01:00,voisins:Espagne,fin,D10AF01,,D10AF01,1,,,
+2026-12-11T00:01:40+01:00,ansm,change,yellox-0-9-mg-ml-collyre-en-solution-bromfenac-sodique-sesquihydrate,bromfenac,"Yellox 0,9 mg/ml, collyre en solution",Remise,10/12/2026,12/08/2026,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/yellox-0-9-mg-ml-collyre-en-solution-bromfenac-sodique-sesquihydrate
+2026-12-11T00:01:40+01:00,voisins:Belgique,fin,C07AB07,bisoprolol,C07AB07,1,,,
+2026-12-11T00:01:40+01:00,voisins:Espagne,debut,L01BB05,fludarabine,L01BB05,1,,,
+2026-12-11T00:01:40+01:00,voisins:Espagne,debut,S02CA05,fluocinolone+neomycine+polymyxine,S02CA05,1,,,
