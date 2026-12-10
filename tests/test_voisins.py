@@ -1,4 +1,5 @@
 """Listes étrangères : chaque présentation est différente, et une panne ne doit rien effacer."""
+import io
 import json
 import time
 
@@ -17,6 +18,16 @@ def test_italie(monkeypatch):
                      f"C;3;X;{HIER};;Cessata commercializzazione definitiva;A01AA03", f"D;4;X;{HIER};{HIER};Problemi;A01AA04"])
     monkeypatch.setattr(V, "lire", lambda u: csv.encode("cp1252"))
     assert list(V.italie()) == ["A01AA01"]      # ni le futur, ni l'arrêt définitif, ni le terminé
+
+
+def test_belgique(monkeypatch):
+    j = lambda n: AUJ + pd.Timedelta(days=n)
+    d = pd.DataFrame({"Médicament": ["A", "A", "B", "C", "D"], "ATC": ["N07CA01 Betahistine"] * 2 + ["N07CA02 X", "N07CA03 Y", "N07CA04 Z"],
+                      "Statut de la notification": ["Indisponible", "Indisponible", "Disponibilité limitée", "Indisponible", "Disponible"],
+                      "À partir de": [j(-5), j(-5), j(-5), j(5), j(-5)], "Jusque": [None, None, j(5), None, None]})
+    b = io.BytesIO(); d.to_excel(b, index=False)
+    monkeypatch.setattr(V, "lire", lambda u: b.getvalue())
+    assert list(V.belgique()) == ["N07CA01 Betahistine", "N07CA02 X"]   # une fois par médicament, ni le futur ni le disponible
 
 
 def test_espagne(tmp_path, monkeypatch):
@@ -56,4 +67,4 @@ def test_liste_presque_vide_refusee(sortie, monkeypatch):
 
 def test_pays_autorises():
     """Ajouter un pays ici demande un accord écrit de son agence (docs/DONNEES.md)."""
-    assert set(V.AUTORISES) == {"Espagne", "Italie"}
+    assert set(V.AUTORISES) == {"Belgique", "Espagne", "Italie"}

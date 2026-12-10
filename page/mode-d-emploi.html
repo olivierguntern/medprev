@@ -67,7 +67,7 @@
   <tr><td><span class="etat ambre">Difficile à trouver</span></td><td>Déclaré en tension à l'ANSM : le laboratoire livre moins que d'habitude. On le trouve encore, mais pas partout.</td></tr>
   <tr><td><span class="etat gris">Arrêt de vente</span></td><td>Le laboratoire arrête, ou a arrêté, de vendre ce médicament en France.</td></tr>
   <tr><td><span class="etat vert">De nouveau disponible</span></td><td>L'ANSM a levé la rupture ou la tension.</td></tr>
-  <tr><td><span class="etat rouge">Peut-être difficile à trouver</span></td><td>Rien n'est déclaré à l'ANSM, mais un indice fait penser à une pénurie : les ventes remboursées ont été divisées par deux ou plus (étiquette rouge), ou le médicament manque en Espagne et en Italie et peu de médicaments peuvent le remplacer en France (étiquette orange).</td></tr>
+  <tr><td><span class="etat rouge">Peut-être difficile à trouver</span></td><td>Rien n'est déclaré à l'ANSM, mais un indice fait penser à une pénurie : les ventes remboursées ont été divisées par deux ou plus (étiquette rouge), ou le médicament manque dans au moins deux pays parmi la Belgique, l'Espagne et l'Italie, et peu de médicaments peuvent le remplacer en France (étiquette orange).</td></tr>
   <tr><td><span class="etat ambre">Risque de manquer dans les 3 mois</span></td><td>Le calcul donne à ce médicament au moins 3 fois plus de risque que la moyenne d'entrer sur la liste de l'ANSM dans les trois mois. La ligne « Calcul » donne ce risque en clair, par exemple « environ 1 chance sur 17 ».</td></tr>
   <tr><td><span class="etat gris">À surveiller</span></td><td>Entre 1,2 et 3 fois le risque moyen, ou médicament respiratoire pendant une alerte épidémie.</td></tr>
   <tr><td><span class="etat gris">Aucun problème connu</span></td><td>Rien sur la liste de l'ANSM, aucun indice de pénurie, et un risque proche ou en dessous de la moyenne. Cela ne garantit pas que votre pharmacie l'a en stock.</td></tr>
@@ -142,7 +142,7 @@
 <h3 id="passages">1. Ce qui se passe chaque jour</h3>
 <p>Plusieurs fois par jour, un programme tourne sur les serveurs de GitHub, sans intervention humaine. Il fait quatre choses :</p>
 <ol class="etapes">
-  <li><span class="titre-etape">Lire</span><span>La liste de l'ANSM, la fiche de chaque médicament qui y figure, et les listes de l'Espagne et de l'Italie.</span></li>
+  <li><span class="titre-etape">Lire</span><span>La liste de l'ANSM, la fiche de chaque médicament qui y figure, et les listes de la Belgique, de l'Espagne et de l'Italie.</span></li>
   <li><span class="titre-etape">Relier</span><span>Chaque ligne est rattachée au bon médicament grâce aux codes officiels des médicaments et des boîtes.</span></li>
   <li><span class="titre-etape">Comparer</span><span>Repérer les nouvelles entrées, les retours et les pénuries possibles non déclarées, puis recalculer le risque de chaque médicament.</span></li>
   <li><span class="titre-etape">Publier</span><span>Refaire le site et le mettre en ligne. L'heure de la dernière lecture s'affiche en haut de la page d'accueil.</span></li>
@@ -157,7 +157,7 @@
   <tr><td>Base de données publique des médicaments</td><td>Noms, molécules, codes, génériques, médicaments d'intérêt thérapeutique majeur, usage tiré de la notice</td><td>Chaque mois</td></tr>
   <tr><td>Assurance maladie, Medic'AM</td><td>Boîtes remboursées chaque mois en pharmacie de ville</td><td>Publiées avec plusieurs mois de retard</td></tr>
   <tr><td>Réseau Sentinelles (Inserm, Sorbonne Université)</td><td>Syndromes grippaux vus en médecine générale, pour l'alerte épidémie</td><td>Chaque semaine</td></tr>
-  <tr><td>AEMPS (Espagne) et AIFA (Italie)</td><td>Médicaments qui manquent chez nos voisins</td><td>Chaque jour</td></tr>
+  <tr><td>AFMPS (Belgique), AEMPS (Espagne) et AIFA (Italie)</td><td>Médicaments qui manquent chez nos voisins</td><td>Chaque jour</td></tr>
   <tr><td>FINESS et OpenStreetMap</td><td>Adresses des pharmacies, avec horaires et site web quand ils sont connus</td><td>De temps en temps</td></tr>
   <tr><td>Internet Archive</td><td>92 anciennes copies de la liste de l'ANSM, depuis avril 2021, pour apprendre sur le passé</td><td>Une fois</td></tr>
 </tbody>
@@ -167,7 +167,7 @@
 <p>La loi oblige les laboratoires à déclarer les ruptures des médicaments d'intérêt thérapeutique majeur. Les autres peuvent manquer sans apparaître sur la liste. Deux règles simples cherchent ces cas :</p>
 <ul>
   <li>Ventes en chute : les boîtes remboursées dans toute la France, toutes marques réunies, ont été divisées par deux ou plus par rapport à l'année d'avant. La règle ne regarde que les médicaments vendus à au moins 500 boîtes par mois en temps normal. Elle écarte les vaccins, les antiviraux et les anticorps, dont les ventes suivent les épidémies, ainsi que les arrêts de vente et les changements de remboursement.</li>
-  <li>Voisins : la molécule manque en ce moment en Espagne et en Italie, et la France n'a que 5 médicaments ou moins pour la remplacer. Dans ce cas, elle manque aussi en France environ une fois sur trois.</li>
+  <li>Voisins : la molécule manque en ce moment dans au moins deux pays parmi la Belgique, l'Espagne et l'Italie, et la France n'a que 5 médicaments ou moins pour la remplacer. Dans ce cas, elle manque aussi en France environ une fois sur trois.</li>
 </ul>
 <p>Exemple : en 2022, les ventes de Ponstyl sont passées de 21 600 boîtes par mois à 2 000, puis sont revenues, sans que le médicament figure sur la liste de l'ANSM.</p>
 

@@ -3,7 +3,7 @@
 Deux indices :
 - ventes : les boîtes remboursées de toute la France, toutes marques réunies, ont chuté de moitié ou plus
   (par rapport à l'année d'avant et aux mêmes mois un an plus tôt). Publiées avec 2 à 8 mois de retard ;
-- voisins : la molécule manque en ce moment en Espagne et en Italie, et la France n'a que 5 médicaments ou moins pour la remplacer.
+- voisins : la molécule manque en ce moment dans au moins 2 pays parmi la Belgique, l'Espagne et l'Italie, et la France n'a que 5 médicaments ou moins pour la remplacer.
 """
 import json
 import re

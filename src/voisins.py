@@ -15,8 +15,9 @@ import pandas as pd
 from chemins import RACINE
 
 # Espagne : reproduction autorisée en citant la source et la date. Italie : CC-BY 4.0.
-# Allemagne et Belgique : accord écrit de l'agence nécessaire, à ajouter ici une fois obtenu (docs/DONNEES.md).
-AUTORISES = ("Espagne", "Italie")
+# Belgique : réutilisation libre, sans condition (réponse écrite de l'AFMPS du 7 décembre 2026).
+# Allemagne : accord écrit du BfArM nécessaire, à ajouter ici une fois obtenu (docs/DONNEES.md).
+AUTORISES = ("Belgique", "Espagne", "Italie")
 SORTIE = RACINE / "resultats" / "voisins.json"
 CACHE = RACINE / "data" / "etranger" / "atc_espagne.json"   # le code ATC n'est pas dans la liste espagnole
 CIMA = "https://cima.aemps.es/cima/rest/"

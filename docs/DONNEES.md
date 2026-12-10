@@ -12,7 +12,7 @@ Conditions lues le 4 décembre 2026. À relire avant la mise en ligne, puis une 
 | AEMPS (Espagne) | ruptures en cours | oui | citer la source et la date |
 | AIFA (Italie) | ruptures en cours | oui | CC BY 4.0 |
 | BfArM (Allemagne) | ruptures en cours | **non** | accord écrit nécessaire |
-| AFMPS (Belgique) | ruptures en cours | **non** | accord écrit nécessaire |
+| AFMPS (Belgique), PharmaStatut | ruptures en cours | oui | réutilisation libre sans condition (réponse écrite de l'AFMPS du 7 décembre 2026, loi belge du 4 mai 2016) ; l'AFMPS décline toute responsabilité sur l'usage |
 | Ordre des pharmaciens, sites de vente en ligne | sites des pharmacies | **non** | réutilisation interdite |
 | drugshortage.ch (Suisse) | ruptures en cours | **non** | lecture automatique interdite, abonnement payant |
 | Copies anciennes de la page de l'ANSM (Internet Archive) | apprentissage | seulement le tableau extrait, dans `data/ansm/historique` | celle de l'ANSM |
@@ -21,7 +21,7 @@ Conditions lues le 4 décembre 2026. À relire avant la mise en ligne, puis une 
 | FDA, liste rouge 66-40 (États-Unis) | journal des signaux | non affiché ; copie dans `resultats/liste_rouge.json` | domaine public (administration fédérale américaine) |
 | EudraGMDP (EMA), Eurostat Comext, OMS FluNet, EDQM | recherche | non utilisés | |
 
-Après un accord de l'Allemagne ou de la Belgique : ajouter le pays à `AUTORISES` dans `src/voisins.py` et à `tests/test_voisins.py`. Le lecteur est déjà écrit.
+Après un accord de l'Allemagne : ajouter le pays à `AUTORISES` dans `src/voisins.py` et à `tests/test_voisins.py`. Le lecteur est déjà écrit.
 
 ## Données de santé
 
