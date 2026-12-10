@@ -637,5 +637,50 @@
 "site": "vidal.fr",
 "titre": "Disponibilité des médicaments en ville et à l’hôpital (semaines 49 et 50)",
 "vu": "2026-12-08T19:42:49+01:00"
+},
+"https://www.vidal.fr/actualites/38705-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-50.html": {
+"cles": [
+[
+"ambenonium",
+"mytelase"
+],
+[
+"clomipramine",
+"clomipramine"
+],
+[
+"dimesilate",
+"xurta"
+],
+[
+"norfloxacine",
+"chibroxine"
+],
+[
+"paliperidone",
+"paliperidone"
+],
+[
+"raltegravir",
+"isentress"
+],
+[
+"sirolimus",
+"rapamune"
+],
+[
+"sotatercept",
+"winrevair"
+],
+[
+"valproate",
+"valproate"
+]
+],
+"date": "2026-12-10T00:00:00+01:00",
+"lu": true,
+"site": "vidal.fr",
+"titre": "Disponibilité des médicaments en ville et à l’hôpital (semaine 50)",
+"vu": "2026-12-10T17:13:32+01:00"
 }
 }

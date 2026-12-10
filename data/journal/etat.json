@@ -6480,9 +6480,82 @@
 "lien": "https://www.vidal.fr/actualites/38692-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-49-et-50.html",
 "nom": "ropinirole",
 "valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 49 et 50)"
+},
+"https://www.vidal.fr/actualites/38705-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-50.html#ambenonium": {
+"cle": "ambenonium",
+"debut": "2026-12-10T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38705-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-50.html",
+"nom": "mytelase",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 50)"
+},
+"https://www.vidal.fr/actualites/38705-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-50.html#clomipramine": {
+"cle": "clomipramine",
+"debut": "2026-12-10T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38705-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-50.html",
+"nom": "clomipramine",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 50)"
+},
+"https://www.vidal.fr/actualites/38705-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-50.html#dimesilate": {
+"cle": "dimesilate",
+"debut": "2026-12-10T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38705-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-50.html",
+"nom": "xurta",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 50)"
+},
+"https://www.vidal.fr/actualites/38705-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-50.html#norfloxacine": {
+"cle": "norfloxacine",
+"debut": "2026-12-10T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38705-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-50.html",
+"nom": "chibroxine",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 50)"
+},
+"https://www.vidal.fr/actualites/38705-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-50.html#paliperidone": {
+"cle": "paliperidone",
+"debut": "2026-12-10T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38705-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-50.html",
+"nom": "paliperidone",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 50)"
+},
+"https://www.vidal.fr/actualites/38705-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-50.html#raltegravir": {
+"cle": "raltegravir",
+"debut": "2026-12-10T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38705-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-50.html",
+"nom": "isentress",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 50)"
+},
+"https://www.vidal.fr/actualites/38705-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-50.html#sirolimus": {
+"cle": "sirolimus",
+"debut": "2026-12-10T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38705-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-50.html",
+"nom": "rapamune",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 50)"
+},
+"https://www.vidal.fr/actualites/38705-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-50.html#sotatercept": {
+"cle": "sotatercept",
+"debut": "2026-12-10T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38705-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-50.html",
+"nom": "winrevair",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 50)"
+},
+"https://www.vidal.fr/actualites/38705-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-50.html#valproate": {
+"cle": "valproate",
+"debut": "2026-12-10T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38705-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-50.html",
+"nom": "valproate",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 50)"
 }
 },
 "regle-voisins": {
+"60347728": {
+"cle": "foscarnet",
+"nom": "FOSCARNET KABI 24 mg/ml, solution pour perfusion",
+"valeur": "Manque aussi en ce moment : Espagne, Italie"
+},
+"60407463": {
+"cle": "iobitridol",
+"nom": "XENETIX 300 (300 mg d'Iode/mL), solution injectable",
+"valeur": "Manque aussi en ce moment : Belgique, Italie"
+},
 "60549391": {
 "cle": "buprenorphine",
 "nom": "TEMGESIC 0,2 mg, comprimé sublingual",
@@ -6493,15 +6566,90 @@
 "nom": "OXYTOCINE PANPHARMA 5 UI/1 ml, solution injectable",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
+"60650173": {
+"cle": "huile olive raffinee+huile poisson riche+huile soja raffinee+triglycerides",
+"nom": "CLINOLEIC 20 %, émulsion pour perfusion",
+"valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
+},
+"60650426": {
+"cle": "cetrorelix",
+"nom": "CEZIBOE 0,25 mg, solution injectable en seringue pré-remplie",
+"valeur": "Manque aussi en ce moment : Espagne, Italie"
+},
+"60720561": {
+"cle": "fentanyl",
+"nom": "FENTANYL VIATRIS 100 microgrammes/2 ml, solution injectable en ampoule",
+"valeur": "Manque aussi en ce moment : Belgique, Italie"
+},
+"60738303": {
+"cle": "itraconazole",
+"nom": "SPORANOX 100 mg, gélule",
+"valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
+},
+"60992522": {
+"cle": "amlodipine+ramipril",
+"nom": "PREMINOR 5 mg/5 mg, gélule",
+"valeur": "Manque aussi en ce moment : Espagne, Italie"
+},
 "61035382": {
 "cle": "magnesium sulfate",
 "nom": "SPASMAG INJECTABLE, solution injectable (IV) en ampoule",
 "valeur": "Manque aussi en ce moment : Belgique, Italie"
 },
+"61179660": {
+"cle": "fibrinogene",
+"nom": "FIBRYGA 1 g, poudre et solvant pour solution injectable/pour perfusion",
+"valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
+},
+"61189195": {
+"cle": "immunoglobuline hepatite",
+"nom": "ZUTECTRA 500 UI, solution injectable en seringue préremplie",
+"valeur": "Manque aussi en ce moment : Belgique, Italie"
+},
+"61213881": {
+"cle": "ibandronique+irinotecan",
+"nom": "BONDRONAT 6 mg, solution à diluer pour perfusion",
+"valeur": "Manque aussi en ce moment : Espagne, Italie"
+},
+"61467730": {
+"cle": "ispaghul+ispaghul+tegument",
+"nom": "PSYLIA, poudre effervescente pour suspension buvable en sachet",
+"valeur": "Manque aussi en ce moment : Belgique, Espagne"
+},
+"61572941": {
+"cle": "erythromycine",
+"nom": "ERYTHROCINE 1 g, poudre pour solution à diluer pour perfusion",
+"valeur": "Manque aussi en ce moment : Belgique, Espagne"
+},
+"61740809": {
+"cle": "fluticasone+vilanterol",
+"nom": "RELVAR ELLIPTA 92 microgrammes/22 microgrammes, poudre pour inhalation, en récipient unidose",
+"valeur": "Manque aussi en ce moment : Belgique, Italie"
+},
+"61855583": {
+"cle": "adenosine",
+"nom": "ADENOSINE MEDISOL 6 mg/2 ml, solution injectable",
+"valeur": "Manque aussi en ce moment : Espagne, Italie"
+},
+"61962699": {
+"cle": "ivacaftor+lumacaftor",
+"nom": "ORKAMBI 100 mg/125 mg, granulés en sachet",
+"valeur": "Manque aussi en ce moment : Espagne, Italie"
+},
+"62048742": {
+"cle": "darwin+eis+fragmente+inactive+missouri+pdm+souche+tokyo+virus grippe fragmente+virus grippe inactive",
+"nom": "INFLUVAC, suspension injectable en seringue préremplie. Vaccin grippal inactivé à antigènes de surface",
+"valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
+},
 "62069124": {
 "cle": "cefadroxil",
 "nom": "CEFADROXIL BIOGARAN 500 mg, gélule",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne"
+},
+"62103459": {
+"cle": "pemetrexed",
+"nom": "PEMETREXED STRAGEN 25 mg/mL, solution à diluer pour perfusion",
+"valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "62229155": {
 "cle": "chlorhexidine",
@@ -6518,11 +6666,6 @@
 "nom": "BOOSTRIXTETRA, suspension injectable en seringue préremplie. Vaccin diphtérique, tétanique, coquelucheux (acellulaire multicomposé) et poliomyélitique (inactivé), (adsorbé, à teneur réduite en antigènes)",
 "valeur": "Manque aussi en ce moment : Belgique, Italie"
 },
-"62469613": {
-"cle": "itraconazole",
-"nom": "SPORANOX 100 mg, gélule",
-"valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
-},
 "62789435": {
 "cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
 "nom": "PRIMENE 10 %, solution injectable pour perfusion",
@@ -6533,59 +6676,29 @@
 "nom": "OPTIJECT 350 mg d'I/mL, solution injectable ou pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
-"63156183": {
-"cle": "antigenes+darwin+eis+inactive+missouri+pdm+souche+tokyo",
-"nom": "INFLUVAC, suspension injectable en seringue préremplie. Vaccin grippal inactivé à antigènes de surface",
-"valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
-},
-"64008337": {
-"cle": "foscarnet",
-"nom": "FOSCARNET KABI 24 mg/ml, solution pour perfusion",
+"63064137": {
+"cle": "polyoside neisseria meningitidis",
+"nom": "NIMENRIX, poudre et solvant pour solution injectable. Vaccin méningococcique conjugué des groupes A, C, W135 et Y",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
-"64122611": {
-"cle": "fluticasone+vilanterol",
-"nom": "RELVAR ELLIPTA 92 microgrammes/22 microgrammes, poudre pour inhalation, en récipient unidose",
-"valeur": "Manque aussi en ce moment : Belgique, Italie"
-},
-"64130871": {
+"63092688": {
 "cle": "aceclofenac",
 "nom": "ACECLOFENAC BIOGARAN 100 mg, comprimé pelliculé",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
-"64466174": {
-"cle": "fentanyl",
-"nom": "FENTANYL VIATRIS 100 microgrammes/2 ml, solution injectable en ampoule",
-"valeur": "Manque aussi en ce moment : Belgique, Italie"
-},
-"64530520": {
-"cle": "ibandronique+irinotecan",
-"nom": "BONDRONAT 6 mg, solution à diluer pour perfusion",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
-},
-"64620665": {
-"cle": "erythromycine",
-"nom": "ERYTHROCINE 1 g, poudre pour solution à diluer pour perfusion",
-"valeur": "Manque aussi en ce moment : Belgique, Espagne"
-},
-"64868034": {
+"63344192": {
 "cle": "trimipramine",
 "nom": "SURMONTIL 100 mg, comprimé pelliculé sécable",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
-"65527071": {
-"cle": "immunoglobuline hepatite",
-"nom": "ZUTECTRA 500 UI, solution injectable en seringue préremplie",
+"64151164": {
+"cle": "butylbromure",
+"nom": "SCOBUREN 20 mg/mL, solution injectable en ampoule",
 "valeur": "Manque aussi en ce moment : Belgique, Italie"
 },
-"65639871": {
-"cle": "ivacaftor+lumacaftor",
-"nom": "ORKAMBI 100 mg/125 mg, granulés en sachet",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
-},
-"65669398": {
-"cle": "cetrorelix",
-"nom": "CEZIBOE 0,25 mg, solution injectable en seringue pré-remplie",
+"64634939": {
+"cle": "dexmedetomidine",
+"nom": "DEXMÉDÉTOMIDINE VIATRIS 100 microgrammes/mL, solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "65687841": {
@@ -6608,90 +6721,40 @@
 "nom": "CHLORURE DE METHYLTHIONINIUM PROVEBLUE 5 mg/ml, solution injectable",
 "valeur": "Manque aussi en ce moment : Belgique, Italie"
 },
-"66752509": {
-"cle": "pemetrexed",
-"nom": "PEMETREXED STRAGEN 25 mg/mL, solution à diluer pour perfusion",
-"valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
-},
 "67044648": {
 "cle": "palonosetron",
 "nom": "PALONOSETRON REIG JOFRE 250 microgrammes, solution injectable",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
+},
+"67139288": {
+"cle": "felodipine",
+"nom": "FELODIPINE SANDOZ L.P. 5 mg, comprimé pelliculé à libération prolongée",
+"valeur": "Manque aussi en ce moment : Belgique, Italie"
 },
 "67179877": {
 "cle": "solifenacine+tamsulosine",
 "nom": "VECALMYS 6 mg/0,4 mg, comprimé à libération modifiée",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
-"67267195": {
-"cle": "dexmedetomidine",
-"nom": "DEXMÉDÉTOMIDINE VIATRIS 100 microgrammes/mL, solution à diluer pour perfusion",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
-},
-"67537114": {
-"cle": "adenosine",
-"nom": "ADENOSINE HIKMA 6 mg/2 mL, solution injectable",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
-},
-"67984396": {
-"cle": "huile olive raffinee+huile soja raffinee",
-"nom": "CLINOLEIC 20 %, émulsion pour perfusion",
-"valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
-},
-"68324489": {
-"cle": "iobitridol",
-"nom": "XENETIX 300 (300 mg d'Iode/mL), solution injectable",
-"valeur": "Manque aussi en ce moment : Belgique, Italie"
-},
-"68520477": {
-"cle": "ispaghul+tegument",
-"nom": "PSYLIA, poudre effervescente pour suspension buvable en sachet",
-"valeur": "Manque aussi en ce moment : Belgique, Espagne"
-},
 "69088419": {
 "cle": "acide fusidique",
 "nom": "FUCITHALMIC 1 POUR CENT, gel ophtalmique",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne"
 },
-"69241562": {
-"cle": "polyoside neisseria meningitidis",
-"nom": "NIMENRIX, poudre et solvant pour solution injectable. Vaccin méningococcique conjugué des groupes A, C, W135 et Y",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
-},
-"69451322": {
-"cle": "felodipine",
-"nom": "FELODIPINE SANDOZ L.P. 5 mg, comprimé pelliculé à libération prolongée",
-"valeur": "Manque aussi en ce moment : Belgique, Italie"
+"69184289": {
+"cle": "miconazole",
+"nom": "LORAMYC 50 mg, comprimé buccogingival muco-adhésif",
+"valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "69501024": {
 "cle": "ciprofloxacine",
 "nom": "CILOXAN 0,3 POUR CENT, collyre",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
-"69588545": {
-"cle": "butylbromure",
-"nom": "SCOBUREN 20 mg/mL, solution injectable en ampoule",
-"valeur": "Manque aussi en ce moment : Belgique, Italie"
-},
-"69673433": {
-"cle": "amlodipine+ramipril",
-"nom": "PREMINOR 5 mg/5 mg, gélule",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
-},
 "69700567": {
 "cle": "hydroxycarbamide",
 "nom": "HYDREA 500 mg, gélule",
 "valeur": "Manque aussi en ce moment : Belgique, Italie"
-},
-"69768123": {
-"cle": "fibrinogene",
-"nom": "FIBRYGA 1 g, poudre et solvant pour solution injectable/pour perfusion",
-"valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
-},
-"69980852": {
-"cle": "miconazole",
-"nom": "LORAMYC 50 mg, comprimé buccogingival muco-adhésif",
-"valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 }
 },
 "ventes": {
@@ -6700,15 +6763,15 @@
 "nom": "PERMIXON 160 mg, gélule",
 "valeur": "Ventes en France : 194 boîtes par mois d'avril à juin 2026, contre 1 801 d'habitude"
 },
+"63516425": {
+"cle": "captopril+hydrochlorothiazide",
+"nom": "CAPTOPRIL/HYDROCHLOROTHIAZIDE VIATRIS 50 mg/25 mg, comprimé sécable",
+"valeur": "Ventes en France : 1 023 boîtes par mois d'avril à juin 2026, contre 5 551 d'habitude"
+},
 "67756752": {
 "cle": "dexamethasone+neomycine",
 "nom": "CHIBRO CADRON, collyre en flacon",
 "valeur": "Ventes en France : 1 500 boîtes par mois d'avril à juin 2026, contre 30 817 d'habitude ; Manque aussi en ce moment : Belgique, Espagne, Italie"
-},
-"68078991": {
-"cle": "captopril+hydrochlorothiazide",
-"nom": "CAPTOPRIL/HYDROCHLOROTHIAZIDE VIATRIS 50 mg/25 mg, comprimé sécable",
-"valeur": "Ventes en France : 1 023 boîtes par mois d'avril à juin 2026, contre 5 551 d'habitude"
 }
 },
 "voisins:Belgique": {
@@ -6877,11 +6940,6 @@
 "nom": "B02BD02",
 "valeur": "1"
 },
-"B03AA07": {
-"cle": "ferreux",
-"nom": "B03AA07",
-"valeur": "1"
-},
 "B03BA03": {
 "cle": "",
 "nom": "B03BA03",
@@ -6928,7 +6986,7 @@
 "valeur": "1"
 },
 "B05XA06": {
-"cle": "dipotassique phosphate",
+"cle": "monopotassique phosphate",
 "nom": "B05XA06",
 "valeur": "1"
 },
@@ -7056,11 +7114,6 @@
 "cle": "losartan",
 "nom": "C09CA01",
 "valeur": "2"
-},
-"C09CA04": {
-"cle": "irbesartan",
-"nom": "C09CA04",
-"valeur": "1"
 },
 "C09CA08": {
 "cle": "olmesartan",
@@ -7215,11 +7268,6 @@
 "D11AH01": {
 "cle": "tacrolimus",
 "nom": "D11AH01",
-"valeur": "1"
-},
-"D11AH02": {
-"cle": "",
-"nom": "D11AH02",
 "valeur": "1"
 },
 "D11AH04": {
@@ -7930,7 +7978,7 @@
 "N02AX02": {
 "cle": "tramadol",
 "nom": "N02AX02",
-"valeur": "1"
+"valeur": "2"
 },
 "N02BA01": {
 "cle": "acide acetylsalicylique",
@@ -8070,7 +8118,7 @@
 "N06AB10": {
 "cle": "escitalopram",
 "nom": "N06AB10",
-"valeur": "3"
+"valeur": "2"
 },
 "N06AX11": {
 "cle": "mirtazapine",
@@ -8877,7 +8925,7 @@
 "C09DX03": {
 "cle": "",
 "nom": "C09DX03",
-"valeur": "7"
+"valeur": "6"
 },
 "C09XA02": {
 "cle": "",
@@ -9003,11 +9051,6 @@
 "cle": "",
 "nom": "D08AX01",
 "valeur": "5"
-},
-"D10AF01": {
-"cle": "",
-"nom": "D10AF01",
-"valeur": "1"
 },
 "D10BA01": {
 "cle": "isotretinoine",
@@ -9652,7 +9695,7 @@
 "L04AA06": {
 "cle": "mycophenolate",
 "nom": "L04AA06",
-"valeur": "3"
+"valeur": "2"
 },
 "L04AA32": {
 "cle": "apremilast",
