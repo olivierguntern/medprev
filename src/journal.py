@@ -38,7 +38,8 @@ ETAT = DOSSIER / "etat.json"
 COLONNES = ["vu_le", "source", "evenement", "id", "cle", "nom", "valeur", "debut", "publie", "lien"]
 PRUDENCE = 20   # une source qui passe de 20 signaux ou plus à zéro n'a sans doute pas été lue : on ne note rien pour elle
 ARTICLES = timedelta(days=120)
-AJOUTEES = {"epidemie", "fda-liste-rouge"}   # sources ajoutées le 6 décembre 2026
+AJOUTEES = {"epidemie", "fda-liste-rouge",   # sources ajoutées le 6 décembre 2026
+            "voisins:Belgique"}               # 10 décembre 2026 (son premier passage avait été noté « debut » par erreur)
 
 
 def lire_json(f, defaut):
@@ -59,9 +60,11 @@ def signaux():
             "cle": x.get("c", ""), "nom": x["n"], "valeur": x["s"], "debut": x.get("dd", ""), "publie": x.get("dp", ""),
             "lien": "https://ansm.sante.fr" + lien if lien.startswith("/") else lien}
     for x in lire_json(PUBLIC / "possibles.json", []):
-        cis = x.get("t") or [""]
-        out["ventes" if x.get("v") else "regle-voisins"][cis[0]] = {
-            "cle": cle_de.get(cis[0], ""), "nom": x["n"], "valeur": " ; ".join(x.get("r", []))}
+        # le plus petit code de la molécule, et non le premier affiché : l'ordre suit les risques, qui changent
+        # à chaque passage, et la même alerte était notée « fin » puis « debut » sous un autre code
+        cis = min(x.get("t") or [""])
+        out["ventes" if x.get("v") else "regle-voisins"][cis] = {
+            "cle": cle_de.get(cis, ""), "nom": x["n"], "valeur": " ; ".join(x.get("r", []))}
     infos = (lire_json(PUBLIC / "infos.json", [{}]) or [{}])[0]
     seuil = infos.get("seuil", ansm.SEUIL)
     for m in meds:

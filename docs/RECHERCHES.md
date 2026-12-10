@@ -31,6 +31,30 @@ Changements du 5 décembre (`recherche/essais.py`, mêmes trois années pour cha
 - garder une copie du catalogue chaque mois permettra de réessayer honnêtement les six variables retirées ;
 - les médicaments retirés de la vente avant 2026 manquent dans l'apprentissage.
 
+## Bilan des versions (10 décembre 2026)
+
+`recherche/bilan_versions.py` rejoue chaque version sur les mêmes données (celles du 10 décembre) et les mêmes trois années. Les chiffres notés le 4 et le 5 décembre avaient été mesurés sur des données qui changeaient d'un essai à l'autre. Moyenne de trois apprentissages (graines) ; écarts avec une marge à 95 % en tirant au sort les molécules, le même tirage pour les deux versions comparées.
+
+| Version | Justes parmi les 200 premiers | Ruptures vues | AUC |
+|---|---|---|---|
+| Hasard | 0,8 % | 1,8 % | 0,50 |
+| Règle à la main, sans apprentissage (autre marque entrée ou présente sur la liste, déjà passé sur la liste dans l'année) | 4,1 % | 8,7 % | 0,72 |
+| Régression logistique, mêmes variables que le site | 4,8 % | 11,8 % | 0,69 |
+| v1, modèle du 4 décembre (36 variables) | 3,7 % | 8,9 % | 0,75 |
+| v1 sans les signalements annuels | 4,3 % | 9,4 % | 0,78 |
+| v2, modèle du 5 décembre après-midi (plus régulier, avec le catalogue) | 4,4 % | 9,5 % | 0,79 |
+| v3, modèle du site depuis le 5 décembre au soir | 4,4 % | 9,9 % | 0,74 |
+| v3 avec la liste d'il y a un mois | 3,7 % | 8,0 % | 0,73 |
+
+Écarts (points) :
+- hasard -> règle à la main : justes +3,3 (marge +2,0 à +5,0). C'est le seul gain net : il vient de la liste de l'ANSM elle-même (même molécule, déjà passé) ;
+- règle à la main -> v3 : +0,2 (−1,2 à +1,4) ; régression logistique -> v3 : −0,4 (−1,5 à +0,8). Les arbres ne font pas mieux qu'une règle simple ;
+- v1 -> v3 : justes +0,8 (−0,1 à +1,7), vues +1,8 (−0,6 à +3,8) : gain probable, pas prouvé. Chaque étape prise seule reste dans la marge ;
+- liste d'il y a un mois -> liste du jour (calcul à chaque passage) : justes +0,6 (−0,1 à +1,2), vues +2,0 (−0,1 à +3,4) : gain probable ;
+- le catalogue (v2) montait l'AUC sans améliorer les 200 premiers, et son apport fondait d'année en année (7,5 %, 2,6 %, 2,9 % de justes) : fuite confirmée, son retrait était juste.
+
+Contrôle sur des entrées vraiment nouvelles (publiées par l'ANSM du 7 au 10 décembre, après le gel du modèle le 5 au soir) : 4 molécules avaient une prévision (clomipramine, valproate injectable, raltégravir, témozolomide). Le modèle du site les classait 30e, 98e, 143e et 156e sur 2 132, toutes dans les 9 % de molécules notées au moins 3 fois la moyenne (« Risque de manquer »). Le modèle du 4 décembre en plaçait une au 685e rang. Quatre cas : à suivre chaque mois.
+
 ## Sources essayées
 
 | Source | Effet seul | Gain dans le modèle |

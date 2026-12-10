@@ -30,6 +30,9 @@ def main():
         return print("Journal vide : il se remplit à chaque passage sur GitHub.")
     debut, fin = j["vu_le"].min(), j["vu_le"].max()
     print(f"Journal du {debut:%d/%m/%Y} au {fin:%d/%m/%Y} : {len(j)} lignes")
+    # premier passage d'une source (hors presse, datée par l'article) : ce qu'elle montre existait déjà, comme « deja »
+    premier = j.groupby("source")["vu_le"].transform("min")
+    j.loc[(j["vu_le"] == premier) & (j["evenement"] == "debut") & ~j["source"].str.startswith("presse:"), "evenement"] = "deja"
     # date de l'information : publication par l'ANSM pour elle, date de l'article pour la presse, sinon notre passage
     publie = pd.to_datetime(j["publie"], format="%d/%m/%Y", errors="coerce").dt.tz_localize("Europe/Paris")
     article = pd.to_datetime(j["debut"].where(j["source"].str.startswith("presse:")), errors="coerce", utc=True)
@@ -37,7 +40,10 @@ def main():
     j["vu_le"] = pd.to_datetime(j["vu_le"], utc=True)
     neufs = j[(j["evenement"] == "debut") & (j["cle"] != "")]
     entrees = neufs[(neufs["source"] == "ansm") & neufs["valeur"].isin(["Rupture", "Tension"])]
-    autres = neufs[neufs["source"] != "ansm"]
+    autres = neufs[neufs["source"] != "ansm"].sort_values("vu_le")
+    # un même signal noté de nouveau dans les 30 jours (code du médicament changé, liste relue) ne compte qu'une fois
+    ecart = autres.groupby(["source", "cle"])["vu_le"].diff()
+    autres = autres[ecart.isna() | (ecart > pd.Timedelta(days=30))]
     print(f"Nouvelles entrées de l'ANSM : {len(entrees)}")
     if entrees.empty:
         return print("Pas encore de quoi comparer : il faut des entrées nouvelles de l'ANSM après le début du journal.")
