@@ -6718,11 +6718,6 @@
 "nom": "PALONOSETRON REIG JOFRE 250 microgrammes, solution injectable",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
-"67139288": {
-"cle": "felodipine",
-"nom": "FELODIPINE SANDOZ L.P. 5 mg, comprimé pelliculé à libération prolongée",
-"valeur": "Manque aussi en ce moment : Belgique, Italie"
-},
 "67179877": {
 "cle": "solifenacine+tamsulosine",
 "nom": "VECALMYS 6 mg/0,4 mg, comprimé à libération modifiée",
@@ -6905,7 +6900,7 @@
 "B01AE07": {
 "cle": "dabigatran",
 "nom": "B01AE07",
-"valeur": "3"
+"valeur": "4"
 },
 "B01AF01": {
 "cle": "rivaroxaban",
@@ -7057,9 +7052,9 @@
 "nom": "C08CA01",
 "valeur": "3"
 },
-"C08CA02": {
-"cle": "felodipine",
-"nom": "C08CA02",
+"C08CA13": {
+"cle": "lercanidipine",
+"nom": "C08CA13",
 "valeur": "1"
 },
 "C08DB01": {
@@ -7100,7 +7095,7 @@
 "C09CA01": {
 "cle": "losartan",
 "nom": "C09CA01",
-"valeur": "2"
+"valeur": "3"
 },
 "C09CA08": {
 "cle": "olmesartan",
@@ -7110,12 +7105,12 @@
 "C09DA01": {
 "cle": "hydrochlorothiazide+losartan",
 "nom": "C09DA01",
-"valeur": "2"
+"valeur": "3"
 },
 "C09DA03": {
 "cle": "hydrochlorothiazide+valsartan",
 "nom": "C09DA03",
-"valeur": "2"
+"valeur": "1"
 },
 "C09DA04": {
 "cle": "hydrochlorothiazide+irbesartan",
@@ -7135,7 +7130,7 @@
 "C09DB02": {
 "cle": "amlodipine+olmesartan",
 "nom": "C09DB02",
-"valeur": "4"
+"valeur": "6"
 },
 "C09DX01": {
 "cle": "",
@@ -7757,6 +7752,11 @@
 "nom": "L01XX05",
 "valeur": "1"
 },
+"L02BA03": {
+"cle": "fulvestrant",
+"nom": "L02BA03",
+"valeur": "1"
+},
 "L02BB03": {
 "cle": "bicalutamide",
 "nom": "L02BB03",
@@ -7840,7 +7840,7 @@
 "M01AB05": {
 "cle": "diclofenac",
 "nom": "M01AB05",
-"valeur": "2"
+"valeur": "3"
 },
 "M01AE01": {
 "cle": "ibuprofene",
@@ -7925,7 +7925,7 @@
 "N01AX10": {
 "cle": "propofol",
 "nom": "N01AX10",
-"valeur": "1"
+"valeur": "2"
 },
 "N01BA02": {
 "cle": "procaine",
@@ -7957,6 +7957,11 @@
 "nom": "N02AB03",
 "valeur": "1"
 },
+"N02AJ13": {
+"cle": "paracetamol+tramadol",
+"nom": "N02AJ13",
+"valeur": "1"
+},
 "N02AX02": {
 "cle": "tramadol",
 "nom": "N02AX02",
@@ -7970,12 +7975,12 @@
 "N02BE01": {
 "cle": "paracetamol",
 "nom": "N02BE01",
-"valeur": "4"
+"valeur": "5"
 },
 "N02BF01": {
 "cle": "gabapentine",
 "nom": "N02BF01",
-"valeur": "5"
+"valeur": "4"
 },
 "N02BF02": {
 "cle": "pregabaline",
@@ -7985,7 +7990,7 @@
 "N02CC01": {
 "cle": "sumatriptan",
 "nom": "N02CC01",
-"valeur": "18"
+"valeur": "12"
 },
 "N02CC02": {
 "cle": "naratriptan",
@@ -8025,7 +8030,7 @@
 "N05AL05": {
 "cle": "amisulpride",
 "nom": "N05AL05",
-"valeur": "2"
+"valeur": "3"
 },
 "N05AX08": {
 "cle": "risperidone",
@@ -8035,11 +8040,6 @@
 "N05AX12": {
 "cle": "aripiprazole",
 "nom": "N05AX12",
-"valeur": "2"
-},
-"N05AX13": {
-"cle": "paliperidone",
-"nom": "N05AX13",
 "valeur": "2"
 },
 "N05BA06": {
@@ -8100,12 +8100,12 @@
 "N06AB10": {
 "cle": "escitalopram",
 "nom": "N06AB10",
-"valeur": "2"
+"valeur": "3"
 },
 "N06AX11": {
 "cle": "mirtazapine",
 "nom": "N06AX11",
-"valeur": "3"
+"valeur": "4"
 },
 "N06AX12": {
 "cle": "",
@@ -8589,16 +8589,6 @@
 "nom": "A16AB07",
 "valeur": "1"
 },
-"A16AB15": {
-"cle": "velmanase",
-"nom": "A16AB15",
-"valeur": "1"
-},
-"A16AB25": {
-"cle": "olipudase",
-"nom": "A16AB25",
-"valeur": "1"
-},
 "B01AB05": {
 "cle": "enoxaparine",
 "nom": "B01AB05",
@@ -8657,6 +8647,11 @@
 "B02BX05": {
 "cle": "eltrombopag",
 "nom": "B02BX05",
+"valeur": "1"
+},
+"B03BA03": {
+"cle": "",
+"nom": "B03BA03",
 "valeur": "1"
 },
 "B03XA01": {
@@ -8912,7 +8907,7 @@
 "C10AA03": {
 "cle": "pravastatine",
 "nom": "C10AA03",
-"valeur": "4"
+"valeur": "5"
 },
 "C10AA04": {
 "cle": "fluvastatine",
@@ -9137,7 +9132,7 @@
 "H01BA02": {
 "cle": "desmopressine",
 "nom": "H01BA02",
-"valeur": "3"
+"valeur": "4"
 },
 "H01BB02": {
 "cle": "oxytocine",
@@ -9392,7 +9387,7 @@
 "J06BA02": {
 "cle": "immunoglobuline normale",
 "nom": "J06BA02",
-"valeur": "9"
+"valeur": "10"
 },
 "J07AE01": {
 "cle": "biotype+inactive+sous+vibrio",
@@ -9512,7 +9507,7 @@
 "L01CD02": {
 "cle": "docetaxel",
 "nom": "L01CD02",
-"valeur": "2"
+"valeur": "3"
 },
 "L01CX01": {
 "cle": "trabectedine",
@@ -9587,7 +9582,7 @@
 "L01EX09": {
 "cle": "esilate",
 "nom": "L01EX09",
-"valeur": "3"
+"valeur": "5"
 },
 "L01EX14": {
 "cle": "",
@@ -9694,6 +9689,11 @@
 "nom": "L04AB01",
 "valeur": "3"
 },
+"L04AB06": {
+"cle": "golimumab",
+"nom": "L04AB06",
+"valeur": "1"
+},
 "L04AC05": {
 "cle": "ustekinumab",
 "nom": "L04AC05",
@@ -9712,7 +9712,7 @@
 "L04AX04": {
 "cle": "lenalidomide",
 "nom": "L04AX04",
-"valeur": "10"
+"valeur": "11"
 },
 "L04AX05": {
 "cle": "pirfenidone",
@@ -9762,7 +9762,7 @@
 "M03AC09": {
 "cle": "rocuronium",
 "nom": "M03AC09",
-"valeur": "2"
+"valeur": "3"
 },
 "M04AA01": {
 "cle": "allopurinol",
@@ -9822,6 +9822,11 @@
 "N01BX04": {
 "cle": "capsaicine",
 "nom": "N01BX04",
+"valeur": "1"
+},
+"N02AA05": {
+"cle": "oxycodone",
+"nom": "N02AA05",
 "valeur": "1"
 },
 "N02AA55": {
@@ -9902,7 +9907,7 @@
 "N03AX15": {
 "cle": "zonisamide",
 "nom": "N03AX15",
-"valeur": "3"
+"valeur": "2"
 },
 "N03AX18": {
 "cle": "lacosamide",
@@ -9967,7 +9972,7 @@
 "N05AX13": {
 "cle": "paliperidone",
 "nom": "N05AX13",
-"valeur": "7"
+"valeur": "6"
 },
 "N05BA05": {
 "cle": "clorazepate",
@@ -10067,7 +10072,7 @@
 "N06BA09": {
 "cle": "",
 "nom": "N06BA09",
-"valeur": "11"
+"valeur": "9"
 },
 "N06BX06": {
 "cle": "",
@@ -10264,6 +10269,11 @@
 "nom": "S01LA01",
 "valeur": "1"
 },
+"S01LA04": {
+"cle": "ranibizumab",
+"nom": "S01LA04",
+"valeur": "1"
+},
 "S01LA05": {
 "cle": "aflibercept",
 "nom": "S01LA05",
@@ -10292,6 +10302,11 @@
 "V03AB25": {
 "cle": "flumazenil",
 "nom": "V03AB25",
+"valeur": "1"
+},
+"V03AB33": {
+"cle": "hydroxocobalamine",
+"nom": "V03AB33",
 "valeur": "1"
 },
 "V03AC03": {
