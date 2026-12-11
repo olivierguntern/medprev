@@ -7870,11 +7870,6 @@
 "nom": "M01AH05",
 "valeur": "7"
 },
-"M01AX05": {
-"cle": "glucosamine",
-"nom": "M01AX05",
-"valeur": "1"
-},
 "M02AA13": {
 "cle": "ibuprofene",
 "nom": "M02AA13",
@@ -8133,7 +8128,7 @@
 "N06AX21": {
 "cle": "duloxetine",
 "nom": "N06AX21",
-"valeur": "10"
+"valeur": "9"
 },
 "N06AX26": {
 "cle": "vortioxetine",
@@ -8690,7 +8685,7 @@
 "B05BA01": {
 "cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
-"valeur": "1"
+"valeur": "2"
 },
 "B05BA02": {
 "cle": "huile olive raffinee+huile soja raffinee",
@@ -8745,7 +8740,7 @@
 "C01CX08": {
 "cle": "levosimendan",
 "nom": "C01CX08",
-"valeur": "1"
+"valeur": "2"
 },
 "C01DA02": {
 "cle": "trinitrine",
@@ -8900,7 +8895,7 @@
 "C09DA08": {
 "cle": "hydrochlorothiazide+olmesartan",
 "nom": "C09DA08",
-"valeur": "5"
+"valeur": "6"
 },
 "C09DB01": {
 "cle": "amlodipine+valsartan",
@@ -9106,6 +9101,11 @@
 "cle": "",
 "nom": "G03FA04",
 "valeur": "2"
+},
+"G03XC02": {
+"cle": "",
+"nom": "G03XC02",
+"valeur": "1"
 },
 "G04BD04": {
 "cle": "oxybutynine",
@@ -11497,7 +11497,7 @@
 "G04BE08": {
 "cle": "tadalafil",
 "nom": "G04BE08",
-"valeur": "24"
+"valeur": "23"
 },
 "G04CA01": {
 "cle": "alfuzosine",
@@ -11822,7 +11822,7 @@
 "J02AC03": {
 "cle": "voriconazole",
 "nom": "J02AC03",
-"valeur": "5"
+"valeur": "4"
 },
 "J02AC04": {
 "cle": "posaconazole",
@@ -12228,6 +12228,11 @@
 "cle": "anastrozole",
 "nom": "L02BG03",
 "valeur": "4"
+},
+"L02BG04": {
+"cle": "letrozole",
+"nom": "L02BG04",
+"valeur": "1"
 },
 "L02BG06": {
 "cle": "exemestane",
