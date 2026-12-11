@@ -2384,3 +2384,5 @@ vu_le,source,evenement,id,cle,nom,valeur,debut,publie,lien
 2026-12-11T05:48:29+01:00,voisins:Belgique,fin,M01AX05,glucosamine,M01AX05,1,,,
 2026-12-11T05:48:29+01:00,voisins:Espagne,debut,G03XC02,,G03XC02,1,,,
 2026-12-11T05:48:29+01:00,voisins:Italie,debut,L02BG04,letrozole,L02BG04,1,,,
+2026-12-11T09:35:20+01:00,ansm,fin,varivax-poudre-et-solvant-pour-suspension-injectable-en-seringue-preremplie-vaccin-varicelleux-vivant-virus-de-la-varicelle-souche-oka-vivant-attenue-mammiferes-humain-cellules-diploides-mrc-5,virus varicelle souche,"Varivax, poudre et solvant pour suspension injectable en seringue préremplie. Vaccin varicelleux (vivant)",Remise,09/06/2026,15/04/2026,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/varivax-poudre-et-solvant-pour-suspension-injectable-en-seringue-preremplie-vaccin-varicelleux-vivant-virus-de-la-varicelle-souche-oka-vivant-attenue-mammiferes-humain-cellules-diploides-mrc-5
+2026-12-11T09:35:20+01:00,voisins:Espagne,fin,A07CA91,,A07CA91,1,,,

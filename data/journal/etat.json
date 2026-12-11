@@ -2240,14 +2240,6 @@
 "publie": "27/04/2026",
 "valeur": "Remise"
 },
-"varivax-poudre-et-solvant-pour-suspension-injectable-en-seringue-preremplie-vaccin-varicelleux-vivant-virus-de-la-varicelle-souche-oka-vivant-attenue-mammiferes-humain-cellules-diploides-mrc-5": {
-"cle": "virus varicelle souche",
-"debut": "09/06/2026",
-"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/varivax-poudre-et-solvant-pour-suspension-injectable-en-seringue-preremplie-vaccin-varicelleux-vivant-virus-de-la-varicelle-souche-oka-vivant-attenue-mammiferes-humain-cellules-diploides-mrc-5",
-"nom": "Varivax, poudre et solvant pour suspension injectable en seringue préremplie. Vaccin varicelleux (vivant)",
-"publie": "15/04/2026",
-"valeur": "Remise"
-},
 "velbe-10-mg-poudre-pour-solution-injectable-i-v-vinblastine-sulfate-de": {
 "cle": "vinblastine",
 "debut": "20/08/2026",
@@ -5708,7 +5700,7 @@
 },
 "dinoprostone": {
 "cle": "dinoprostone",
-"nom": "PROSTINE E2 1 mg/3 g, gel vaginal",
+"nom": "PROSTINE E2 2 mg/3 g, gel vaginal",
 "valeur": "0.0533"
 },
 "linezolide": {
@@ -6628,7 +6620,7 @@
 },
 "61855583": {
 "cle": "adenosine",
-"nom": "ADENOSINE HIKMA 6 mg/2 mL, solution injectable",
+"nom": "ADENOSINE MEDISOL 6 mg/2 ml, solution injectable",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "61962699": {
@@ -6648,7 +6640,7 @@
 },
 "62103459": {
 "cle": "pemetrexed",
-"nom": "PEMETREXED STRAGEN 25 mg/mL, solution à diluer pour perfusion",
+"nom": "PEMETREXED ACCORD 25 mg/mL, solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "62229155": {
@@ -6668,7 +6660,7 @@
 },
 "62789435": {
 "cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
-"nom": "VINTENE, solution injectable pour perfusion",
+"nom": "PRIMENE 10 %, solution injectable pour perfusion",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "62823503": {
@@ -8512,11 +8504,6 @@
 "nom": "A06AX01",
 "valeur": "1"
 },
-"A07CA91": {
-"cle": "",
-"nom": "A07CA91",
-"valeur": "1"
-},
 "A07DA03": {
 "cle": "loperamide",
 "nom": "A07DA03",
@@ -8683,7 +8670,7 @@
 "valeur": "1"
 },
 "B05BA01": {
-"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
+"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "2"
 },
@@ -8815,7 +8802,7 @@
 "C08CA12": {
 "cle": "",
 "nom": "C08CA12",
-"valeur": "2"
+"valeur": "1"
 },
 "C08CA13": {
 "cle": "lercanidipine",
@@ -10785,7 +10772,7 @@
 "valeur": "2"
 },
 "B05BA01": {
-"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
+"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "4"
 },
