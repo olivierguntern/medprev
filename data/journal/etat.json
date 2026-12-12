@@ -8652,7 +8652,7 @@
 "B05BA01": {
 "cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
-"valeur": "2"
+"valeur": "3"
 },
 "B05BA02": {
 "cle": "huile olive raffinee+huile soja raffinee",
@@ -9957,7 +9957,7 @@
 "N05AX13": {
 "cle": "paliperidone",
 "nom": "N05AX13",
-"valeur": "6"
+"valeur": "7"
 },
 "N05BA05": {
 "cle": "clorazepate",
@@ -10017,7 +10017,7 @@
 "N06AB04": {
 "cle": "citalopram",
 "nom": "N06AB04",
-"valeur": "3"
+"valeur": "4"
 },
 "N06AB05": {
 "cle": "paroxetine",
@@ -10033,6 +10033,11 @@
 "cle": "escitalopram",
 "nom": "N06AB10",
 "valeur": "8"
+},
+"N06AX05": {
+"cle": "",
+"nom": "N06AX05",
+"valeur": "1"
 },
 "N06AX12": {
 "cle": "",
