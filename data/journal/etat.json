@@ -6553,11 +6553,6 @@
 "nom": "TEMGESIC 0,2 mg, comprimé sublingual",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
-"60613673": {
-"cle": "oxytocine",
-"nom": "OXYTOCINE PANPHARMA 5 UI/1 ml, solution injectable",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
-},
 "60650173": {
 "cle": "huile olive raffinee+huile poisson riche+huile soja raffinee+triglycerides",
 "nom": "CLINOLEIC 20 %, émulsion pour perfusion",
@@ -6748,7 +6743,7 @@
 "61743292": {
 "cle": "palmier",
 "nom": "PERMIXON 160 mg, gélule",
-"valeur": "Ventes en France : 194 boîtes par mois d'avril à juin 2026, contre 1 801 d'habitude"
+"valeur": "Ventes en France : 194 boîtes par mois d'avril à juin 2026, contre 1 801 d'habitude ; Manque aussi en ce moment : Italie"
 },
 "63516425": {
 "cle": "captopril+hydrochlorothiazide",
@@ -7912,11 +7907,6 @@
 "nom": "N01AH01",
 "valeur": "1"
 },
-"N01AH06": {
-"cle": "remifentanil",
-"nom": "N01AH06",
-"valeur": "1"
-},
 "N01AX07": {
 "cle": "etomidate",
 "nom": "N01AX07",
@@ -7941,11 +7931,6 @@
 "cle": "ropivacaine",
 "nom": "N01BB09",
 "valeur": "3"
-},
-"N01BB52": {
-"cle": "lidocaine+prilocaine",
-"nom": "N01BB52",
-"valeur": "1"
 },
 "N02AB02": {
 "cle": "",
@@ -8065,7 +8050,7 @@
 "N05CD08": {
 "cle": "midazolam",
 "nom": "N05CD08",
-"valeur": "2"
+"valeur": "1"
 },
 "N05CF01": {
 "cle": "zopiclone",
@@ -10419,12 +10404,12 @@
 "A02BC01": {
 "cle": "omeprazole",
 "nom": "A02BC01",
-"valeur": "12"
+"valeur": "11"
 },
 "A02BC02": {
 "cle": "pantoprazole",
 "nom": "A02BC02",
-"valeur": "9"
+"valeur": "7"
 },
 "A02BC03": {
 "cle": "lansoprazole",
@@ -10474,7 +10459,7 @@
 "A04AA01": {
 "cle": "ondansetron",
 "nom": "A04AA01",
-"valeur": "7"
+"valeur": "6"
 },
 "A04AA02": {
 "cle": "granisetron",
@@ -10549,7 +10534,7 @@
 "A10BA02": {
 "cle": "metformine",
 "nom": "A10BA02",
-"valeur": "12"
+"valeur": "11"
 },
 "A10BB09": {
 "cle": "gliclazide",
@@ -10726,6 +10711,11 @@
 "nom": "B02AA02",
 "valeur": "1"
 },
+"B02AB02": {
+"cle": "alpha",
+"nom": "B02AB02",
+"valeur": "1"
+},
 "B02BB01": {
 "cle": "fibrinogene",
 "nom": "B02BB01",
@@ -10774,7 +10764,7 @@
 "B03XA01": {
 "cle": "epoetine alfa",
 "nom": "B03XA01",
-"valeur": "28"
+"valeur": "27"
 },
 "B05AA01": {
 "cle": "albumine",
@@ -10804,12 +10794,12 @@
 "B05BB01": {
 "cle": "bicarbonate sodium",
 "nom": "B05BB01",
-"valeur": "16"
+"valeur": "17"
 },
 "B05BB02": {
 "cle": "chlorure potassium+chlorure sodium+glucose",
 "nom": "B05BB02",
-"valeur": "1"
+"valeur": "2"
 },
 "B05CB01": {
 "cle": "",
@@ -10929,7 +10919,7 @@
 "C01EB18": {
 "cle": "",
 "nom": "C01EB18",
-"valeur": "2"
+"valeur": "1"
 },
 "C02CA04": {
 "cle": "doxazosine",
@@ -11179,7 +11169,7 @@
 "C09DA03": {
 "cle": "hydrochlorothiazide+valsartan",
 "nom": "C09DA03",
-"valeur": "13"
+"valeur": "10"
 },
 "C09DA04": {
 "cle": "hydrochlorothiazide+irbesartan",
@@ -11341,10 +11331,15 @@
 "nom": "D06BB03",
 "valeur": "2"
 },
+"D07AB02": {
+"cle": "hydrocortisone",
+"nom": "D07AB02",
+"valeur": "1"
+},
 "D07AC01": {
 "cle": "betamethasone",
 "nom": "D07AC01",
-"valeur": "2"
+"valeur": "1"
 },
 "D07CC01": {
 "cle": "",
@@ -11536,6 +11531,11 @@
 "nom": "G04CB02",
 "valeur": "2"
 },
+"G04CX02": {
+"cle": "palmier",
+"nom": "G04CX02",
+"valeur": "1"
+},
 "H01BA02": {
 "cle": "desmopressine",
 "nom": "H01BA02",
@@ -11544,11 +11544,6 @@
 "H01BA04": {
 "cle": "terlipressine",
 "nom": "H01BA04",
-"valeur": "1"
-},
-"H01BB02": {
-"cle": "oxytocine",
-"nom": "H01BB02",
 "valeur": "1"
 },
 "H01CB02": {
@@ -11824,7 +11819,7 @@
 "J02AC03": {
 "cle": "voriconazole",
 "nom": "J02AC03",
-"valeur": "4"
+"valeur": "5"
 },
 "J02AC04": {
 "cle": "posaconazole",
@@ -12121,15 +12116,10 @@
 "nom": "L01EB01",
 "valeur": "1"
 },
-"L01EE01": {
-"cle": "dimethylsufloxyde",
-"nom": "L01EE01",
-"valeur": "1"
-},
 "L01EX01": {
 "cle": "sunitinib",
 "nom": "L01EX01",
-"valeur": "13"
+"valeur": "12"
 },
 "L01EX02": {
 "cle": "sorafenib",
@@ -12264,7 +12254,7 @@
 "L04AB01": {
 "cle": "etanercept",
 "nom": "L04AB01",
-"valeur": "1"
+"valeur": "2"
 },
 "L04AB04": {
 "cle": "adalimumab",
@@ -12324,7 +12314,7 @@
 "L04AX05": {
 "cle": "pirfenidone",
 "nom": "L04AX05",
-"valeur": "9"
+"valeur": "10"
 },
 "L04AX06": {
 "cle": "pomalidomide",
@@ -12479,7 +12469,7 @@
 "M05BB03": {
 "cle": "alendronate+cholecalciferol",
 "nom": "M05BB03",
-"valeur": "2"
+"valeur": "1"
 },
 "M05BX04": {
 "cle": "denosumab",
@@ -12709,12 +12699,12 @@
 "N05AH04": {
 "cle": "quetiapine",
 "nom": "N05AH04",
-"valeur": "51"
+"valeur": "50"
 },
 "N05AL05": {
 "cle": "amisulpride",
 "nom": "N05AL05",
-"valeur": "4"
+"valeur": "5"
 },
 "N05AL07": {
 "cle": "",
@@ -12874,7 +12864,7 @@
 "N06DA04": {
 "cle": "galantamine",
 "nom": "N06DA04",
-"valeur": "1"
+"valeur": "2"
 },
 "N06DX01": {
 "cle": "memantine",
@@ -12925,11 +12915,6 @@
 "cle": "atovaquone+proguanil",
 "nom": "P01BB51",
 "valeur": "2"
-},
-"P01BC02": {
-"cle": "mefloquine",
-"nom": "P01BC02",
-"valeur": "1"
 },
 "P02CA03": {
 "cle": "albendazole",
@@ -13129,7 +13114,7 @@
 "S01ED01": {
 "cle": "timolol",
 "nom": "S01ED01",
-"valeur": "2"
+"valeur": "1"
 },
 "S01ED05": {
 "cle": "carteolol",
@@ -13214,11 +13199,6 @@
 "V03AB17": {
 "cle": "methylthioninium",
 "nom": "V03AB17",
-"valeur": "1"
-},
-"V03AB32": {
-"cle": "",
-"nom": "V03AB32",
 "valeur": "1"
 },
 "V03AB35": {
@@ -13309,6 +13289,11 @@
 "V09HA03": {
 "cle": "",
 "nom": "V09HA03",
+"valeur": "1"
+},
+"V10BX02": {
+"cle": "",
+"nom": "V10BX02",
 "valeur": "1"
 },
 "V10XX02": {
