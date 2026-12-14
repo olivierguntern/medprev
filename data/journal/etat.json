@@ -6556,7 +6556,7 @@
 "60650173": {
 "cle": "huile olive raffinee+huile poisson riche+huile soja raffinee+triglycerides",
 "nom": "CLINOLEIC 20 %, émulsion pour perfusion",
-"valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
+"valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "60650426": {
 "cle": "cetrorelix",
@@ -6922,6 +6922,11 @@
 "nom": "B02BD02",
 "valeur": "1"
 },
+"B02BD08": {
+"cle": "eptacog",
+"nom": "B02BD08",
+"valeur": "1"
+},
 "B03BA03": {
 "cle": "",
 "nom": "B03BA03",
@@ -6936,11 +6941,6 @@
 "cle": "albumine",
 "nom": "B05AA01",
 "valeur": "5"
-},
-"B05BA02": {
-"cle": "huile olive raffinee+huile soja raffinee",
-"nom": "B05BA02",
-"valeur": "1"
 },
 "B05BA03": {
 "cle": "glucose",
@@ -7465,7 +7465,7 @@
 "J01CR05": {
 "cle": "piperacilline+tazobactam",
 "nom": "J01CR05",
-"valeur": "3"
+"valeur": "2"
 },
 "J01DB05": {
 "cle": "cefadroxil",
@@ -9037,6 +9037,11 @@
 "G02AB01": {
 "cle": "methylergometrine",
 "nom": "G02AB01",
+"valeur": "1"
+},
+"G02AD02": {
+"cle": "dinoprostone",
+"nom": "G02AD02",
 "valeur": "1"
 },
 "G02CB01": {
@@ -11654,7 +11659,7 @@
 "J01CR02": {
 "cle": "amoxicilline+clavulanate",
 "nom": "J01CR02",
-"valeur": "9"
+"valeur": "10"
 },
 "J01CR05": {
 "cle": "piperacilline+tazobactam",
@@ -11911,6 +11916,11 @@
 "nom": "J06BB04",
 "valeur": "6"
 },
+"J06BD10": {
+"cle": "",
+"nom": "J06BD10",
+"valeur": "1"
+},
 "J07AH08": {
 "cle": "polyoside neisseria meningitidis",
 "nom": "J07AH08",
@@ -12039,7 +12049,7 @@
 "L01BC06": {
 "cle": "capecitabine",
 "nom": "L01BC06",
-"valeur": "2"
+"valeur": "3"
 },
 "L01BC07": {
 "cle": "azacitidine",
@@ -12279,7 +12289,7 @@
 "L04AC05": {
 "cle": "ustekinumab",
 "nom": "L04AC05",
-"valeur": "2"
+"valeur": "3"
 },
 "L04AC07": {
 "cle": "tocilizumab",
@@ -12314,7 +12324,7 @@
 "L04AX04": {
 "cle": "lenalidomide",
 "nom": "L04AX04",
-"valeur": "17"
+"valeur": "18"
 },
 "L04AX05": {
 "cle": "pirfenidone",
@@ -12699,7 +12709,7 @@
 "N05AH03": {
 "cle": "olanzapine",
 "nom": "N05AH03",
-"valeur": "16"
+"valeur": "17"
 },
 "N05AH04": {
 "cle": "quetiapine",
@@ -13084,6 +13094,11 @@
 "S01BC03": {
 "cle": "diclofenac",
 "nom": "S01BC03",
+"valeur": "1"
+},
+"S01BC07": {
+"cle": "",
+"nom": "S01BC07",
 "valeur": "1"
 },
 "S01BC08": {
