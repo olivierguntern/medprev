@@ -1560,14 +1560,6 @@
 "publie": "23/11/2026",
 "valeur": "Tension"
 },
-"ogivri-420-mg-poudre-pour-solution-a-diluer-pour-perfusion-trastuzumab": {
-"cle": "trastuzumab",
-"debut": "15/06/2026",
-"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/ogivri-420-mg-poudre-pour-solution-a-diluer-pour-perfusion-trastuzumab",
-"nom": "Ogivri 420 mg, poudre pour solution à diluer pour perfusion",
-"publie": "03/04/2026",
-"valeur": "Remise"
-},
 "oncovin-1-mg-solution-injectable-vincristine-sulfate-de": {
 "cle": "vincristine",
 "debut": "13/08/2026",
@@ -5743,6 +5735,15 @@
 "valeur": "0.0561"
 }
 },
+"presse:ladepeche.fr": {
+"https://www.ladepeche.fr/2026/12/15/decryptage-penurie-de-dermatologues-on-est-pousses-a-bout-pourquoi-le-decret-qui-limite-a-30-les-actes-esthetiques-pourrait-soulager-certains-13702899.php": {
+"cle": "",
+"debut": "2026-12-15T06:31:05+01:00",
+"lien": "https://www.ladepeche.fr/2026/12/15/decryptage-penurie-de-dermatologues-on-est-pousses-a-bout-pourquoi-le-decret-qui-limite-a-30-les-actes-esthetiques-pourrait-soulager-certains-13702899.php",
+"nom": "",
+"valeur": "DÉCRYPTAGE. Pénurie de dermatologues : « On est poussés à bout », pourquoi le décret qui limite à 30 % les actes esthétiques pourrait soulager certains spécialistes"
+}
+},
 "presse:lemoniteurdespharmacies.fr": {
 "https://www.lemoniteurdespharmacies.fr/profession/socio-professionnel/penuries-de-generiques-jusqua-20-de-rosp-en-moins-pour-les-pharmaciens#tafamidis": {
 "cle": "tafamidis",
@@ -7641,6 +7642,11 @@
 "J07BP01": {
 "cle": "attenue+souche+virus chikungunya+vivant",
 "nom": "J07BP01",
+"valeur": "1"
+},
+"J07BP02": {
+"cle": "pseudo",
+"nom": "J07BP02",
 "valeur": "1"
 },
 "J07CA02": {
