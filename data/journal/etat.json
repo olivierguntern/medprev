@@ -176,6 +176,14 @@
 "publie": "10/08/2026",
 "valeur": "Remise"
 },
+"betamethasone-biogaran-0-05-creme-betamethasone-dipropionate-de": {
+"cle": "betamethasone",
+"debut": "23/09/2026",
+"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/betamethasone-biogaran-0-05-creme-betamethasone-dipropionate-de",
+"nom": "Bétaméthasone Biogaran 0,05 %, crème",
+"publie": "14/12/2026",
+"valeur": "Tension"
+},
 "betneval-0-1-creme-betamethasone-valerate-de": {
 "cle": "betamethasone",
 "debut": "03/04/2026",
@@ -744,6 +752,14 @@
 "publie": "01/09/2022",
 "valeur": "Remise"
 },
+"foscarnet-kabi-24-mg-ml-solution-pour-perfusion-foscarnet-sodique-hexahydrate": {
+"cle": "foscarnet",
+"debut": "04/11/2026",
+"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/foscarnet-kabi-24-mg-ml-solution-pour-perfusion-foscarnet-sodique-hexahydrate",
+"nom": "Foscarnet Kabi 24 mg/ml, solution pour perfusion",
+"publie": "14/12/2026",
+"valeur": "Tension"
+},
 "furosemide-zentiva-500-mg-comprime-secable-furosemide": {
 "cle": "furosemide",
 "debut": "21/05/2026",
@@ -1286,7 +1302,7 @@
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/microval-comprime-enrobe-levonorgestrel",
 "nom": "Microval, comprimé enrobé",
 "publie": "19/10/2026",
-"valeur": "Tension"
+"valeur": "Rupture"
 },
 "minirin-2-5-mg-dose-solution-pour-pulverisation-nasale-desmopressine": {
 "cle": "desmopressine",
@@ -1326,6 +1342,14 @@
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/mitomycine-accord-20-mg-poudre-pour-solution-injectable-perfusion-ou-voie-intravesicale-mitomycine",
 "nom": "Mitomycine Accord 20 mg, poudre pour solution injectable / perfusion ou voie intravésicale",
 "publie": "27/06/2025",
+"valeur": "Tension"
+},
+"mitomycine-substipharm-20-mg-poudre-pour-solution-injectable-perfusion-ou-voie-intravesicale-mitomycine": {
+"cle": "mitomycine",
+"debut": "03/12/2026",
+"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/mitomycine-substipharm-20-mg-poudre-pour-solution-injectable-perfusion-ou-voie-intravesicale-mitomycine",
+"nom": "Mitomycine Substipharm 20 mg, poudre pour solution injectable/perfusion ou voie intravésicale",
+"publie": "14/12/2026",
 "valeur": "Tension"
 },
 "mitoxantrone-accord-2-mg-ml-solution-a-diluer-pour-perfusion-mitoxantrone-chlorhydrate-de": {
@@ -5720,6 +5744,13 @@
 }
 },
 "presse:lemoniteurdespharmacies.fr": {
+"https://www.lemoniteurdespharmacies.fr/profession/socio-professionnel/penuries-de-generiques-jusqua-20-de-rosp-en-moins-pour-les-pharmaciens#tafamidis": {
+"cle": "tafamidis",
+"debut": "2026-12-14T11:46:00+01:00",
+"lien": "https://www.lemoniteurdespharmacies.fr/profession/socio-professionnel/penuries-de-generiques-jusqua-20-de-rosp-en-moins-pour-les-pharmaciens",
+"nom": "vyndaqel",
+"valeur": "Pénuries de génériques : jusqu’à 20 % de Rosp en moins pour les pharmaciens"
+},
 "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/allergies-severes-les-stylos-anapen-de-retour-dans-les-pharmacies#adrenaline": {
 "cle": "adrenaline",
 "debut": "2026-12-07T15:20:00+01:00",
@@ -6538,11 +6569,6 @@
 }
 },
 "regle-voisins": {
-"60347728": {
-"cle": "foscarnet",
-"nom": "FOSCARNET KABI 24 mg/ml, solution pour perfusion",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
-},
 "60407463": {
 "cle": "iobitridol",
 "nom": "XENETIX 300 (300 mg d'Iode/mL), solution injectable",
@@ -6565,7 +6591,7 @@
 },
 "60720561": {
 "cle": "fentanyl",
-"nom": "FENTANYL VIATRIS 500 microgrammes/10 ml, solution injectable en ampoule",
+"nom": "FENTANYL VIATRIS 100 microgrammes/2 ml, solution injectable en ampoule",
 "valeur": "Manque aussi en ce moment : Belgique, Italie"
 },
 "60738303": {
@@ -6605,7 +6631,7 @@
 },
 "61572941": {
 "cle": "erythromycine",
-"nom": "ERYTHROCINE 500 mg, poudre pour solution à diluer pour perfusion",
+"nom": "ERYTHROCINE 1 g, poudre pour solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne"
 },
 "61740809": {
@@ -6615,7 +6641,7 @@
 },
 "61855583": {
 "cle": "adenosine",
-"nom": "ADENOSINE HIKMA 6 mg/2 mL, solution injectable",
+"nom": "ADENOSINE MEDISOL 6 mg/2 ml, solution injectable",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "61962699": {
@@ -6635,7 +6661,7 @@
 },
 "62103459": {
 "cle": "pemetrexed",
-"nom": "PEMETREXED STRAGEN 25 mg/mL, solution à diluer pour perfusion",
+"nom": "PEMETREXED ACCORD 25 mg/mL, solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "62229155": {
@@ -6655,7 +6681,7 @@
 },
 "62789435": {
 "cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
-"nom": "VINTENE, solution injectable pour perfusion",
+"nom": "PRIMENE 10 %, solution injectable pour perfusion",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "62823503": {
@@ -6753,7 +6779,7 @@
 "67756752": {
 "cle": "dexamethasone+neomycine",
 "nom": "CHIBRO CADRON, collyre en flacon",
-"valeur": "Ventes en France : 1 500 boîtes par mois d'avril à juin 2026, contre 30 817 d'habitude ; Manque aussi en ce moment : Belgique, Espagne, Italie"
+"valeur": "Ventes en France : 1 500 boîtes par mois d'avril à juin 2026, contre 30 817 d'habitude ; Manque aussi en ce moment : Belgique, Italie"
 }
 },
 "voisins:Belgique": {
@@ -6947,11 +6973,6 @@
 "nom": "B05BA03",
 "valeur": "4"
 },
-"B05BA10": {
-"cle": "acetate magnesium+acetate potassium+acetate sodium+acide aspartique+acide glutamique+alanine+arginine+calcium chlorure+chlorure sodium+glucose+glycine+histidine+huile soja raffinee+hydroxyde sodium+isoleucine+leucine+lysine+methionine+monosodique phosphate+phenylalanine+proline+serine+threonine+triglycerides+tryptophane+valine+zinc",
-"nom": "B05BA10",
-"valeur": "1"
-},
 "B05XA01": {
 "cle": "chlorure potassium",
 "nom": "B05XA01",
@@ -7021,11 +7042,6 @@
 "cle": "propranolol",
 "nom": "C07AA05",
 "valeur": "2"
-},
-"C07AB02": {
-"cle": "metoprolol",
-"nom": "C07AB02",
-"valeur": "1"
 },
 "C07AB12": {
 "cle": "nebivolol",
@@ -7155,7 +7171,7 @@
 "C10AA07": {
 "cle": "rosuvastatine",
 "nom": "C10AA07",
-"valeur": "10"
+"valeur": "11"
 },
 "C10AB02": {
 "cle": "bezafibrate",
@@ -7267,6 +7283,11 @@
 "nom": "G02CB03",
 "valeur": "1"
 },
+"G03AA07": {
+"cle": "ethinylestradiol+levonorgestrel",
+"nom": "G03AA07",
+"valeur": "1"
+},
 "G03AA09": {
 "cle": "desogestrel+ethinylestradiol",
 "nom": "G03AA09",
@@ -7285,7 +7306,7 @@
 "G03AA18": {
 "cle": "",
 "nom": "G03AA18",
-"valeur": "1"
+"valeur": "2"
 },
 "G03AC10": {
 "cle": "",
@@ -7385,7 +7406,7 @@
 "G04CA53": {
 "cle": "solifenacine+tamsulosine",
 "nom": "G04CA53",
-"valeur": "5"
+"valeur": "4"
 },
 "G04CB01": {
 "cle": "finasteride",
@@ -7770,7 +7791,7 @@
 "L03AA02": {
 "cle": "filgrastim",
 "nom": "L03AA02",
-"valeur": "2"
+"valeur": "1"
 },
 "L03AA14": {
 "cle": "lipegfilgrastim",
@@ -7835,7 +7856,7 @@
 "M01AB05": {
 "cle": "diclofenac",
 "nom": "M01AB05",
-"valeur": "3"
+"valeur": "4"
 },
 "M01AE01": {
 "cle": "ibuprofene",
@@ -7905,6 +7926,11 @@
 "N01AH01": {
 "cle": "fentanyl",
 "nom": "N01AH01",
+"valeur": "1"
+},
+"N01AH06": {
+"cle": "remifentanil",
+"nom": "N01AH06",
 "valeur": "1"
 },
 "N01AX07": {
@@ -8010,7 +8036,7 @@
 "N05AH04": {
 "cle": "quetiapine",
 "nom": "N05AH04",
-"valeur": "20"
+"valeur": "19"
 },
 "N05AL05": {
 "cle": "amisulpride",
@@ -8100,7 +8126,7 @@
 "N06AX16": {
 "cle": "venlafaxine",
 "nom": "N06AX16",
-"valeur": "8"
+"valeur": "10"
 },
 "N06AX21": {
 "cle": "duloxetine",
@@ -8155,12 +8181,7 @@
 "P01BB51": {
 "cle": "atovaquone+proguanil",
 "nom": "P01BB51",
-"valeur": "6"
-},
-"P01BC02": {
-"cle": "mefloquine",
-"nom": "P01BC02",
-"valeur": "1"
+"valeur": "5"
 },
 "R01AD59": {
 "cle": "mometasone+olopatadine",
@@ -8341,6 +8362,11 @@
 "cle": "oxygene",
 "nom": "V03AN01",
 "valeur": "1"
+},
+"V08AB02": {
+"cle": "iohexol",
+"nom": "V08AB02",
+"valeur": "2"
 },
 "V08AB05": {
 "cle": "iopromide",
@@ -8569,6 +8595,11 @@
 "nom": "A16AA07",
 "valeur": "3"
 },
+"A16AB02": {
+"cle": "imiglucerase",
+"nom": "A16AB02",
+"valeur": "1"
+},
 "A16AB07": {
 "cle": "alglucosidase",
 "nom": "A16AB07",
@@ -8650,7 +8681,7 @@
 "valeur": "1"
 },
 "B05BA01": {
-"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
+"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "3"
 },
@@ -8797,7 +8828,7 @@
 "C09AA02": {
 "cle": "enalapril",
 "nom": "C09AA02",
-"valeur": "5"
+"valeur": "6"
 },
 "C09AA05": {
 "cle": "ramipril",
@@ -8827,12 +8858,12 @@
 "C09CA06": {
 "cle": "candesartan",
 "nom": "C09CA06",
-"valeur": "9"
+"valeur": "8"
 },
 "C09CA07": {
 "cle": "telmisartan",
 "nom": "C09CA07",
-"valeur": "4"
+"valeur": "5"
 },
 "C09CA08": {
 "cle": "olmesartan",
@@ -8872,7 +8903,7 @@
 "C09DB02": {
 "cle": "amlodipine+olmesartan",
 "nom": "C09DB02",
-"valeur": "2"
+"valeur": "1"
 },
 "C09DB05": {
 "cle": "amlodipine+irbesartan",
@@ -9169,11 +9200,6 @@
 "nom": "J01CA04",
 "valeur": "1"
 },
-"J01CR02": {
-"cle": "amoxicilline+clavulanate",
-"nom": "J01CR02",
-"valeur": "1"
-},
 "J01DB04": {
 "cle": "cefazoline",
 "nom": "J01DB04",
@@ -9449,6 +9475,11 @@
 "nom": "L01BB05",
 "valeur": "1"
 },
+"L01BB06": {
+"cle": "clofarabine",
+"nom": "L01BB06",
+"valeur": "1"
+},
 "L01BC01": {
 "cle": "cytarabine",
 "nom": "L01BC01",
@@ -9557,11 +9588,6 @@
 "L01EX01": {
 "cle": "sunitinib",
 "nom": "L01EX01",
-"valeur": "1"
-},
-"L01EX02": {
-"cle": "sorafenib",
-"nom": "L01EX02",
 "valeur": "1"
 },
 "L01EX03": {
@@ -9752,7 +9778,7 @@
 "M03AC09": {
 "cle": "rocuronium",
 "nom": "M03AC09",
-"valeur": "3"
+"valeur": "1"
 },
 "M04AA01": {
 "cle": "allopurinol",
@@ -9847,7 +9873,7 @@
 "N02BE01": {
 "cle": "paracetamol",
 "nom": "N02BE01",
-"valeur": "3"
+"valeur": "2"
 },
 "N02BF01": {
 "cle": "gabapentine",
@@ -9892,12 +9918,12 @@
 "N03AX14": {
 "cle": "levetiracetam",
 "nom": "N03AX14",
-"valeur": "3"
+"valeur": "4"
 },
 "N03AX15": {
 "cle": "zonisamide",
 "nom": "N03AX15",
-"valeur": "2"
+"valeur": "1"
 },
 "N03AX18": {
 "cle": "lacosamide",
@@ -9912,11 +9938,6 @@
 "N04BC04": {
 "cle": "ropinirole",
 "nom": "N04BC04",
-"valeur": "2"
-},
-"N04BC05": {
-"cle": "pramipexole",
-"nom": "N04BC05",
 "valeur": "2"
 },
 "N05AA01": {
@@ -9957,12 +9978,17 @@
 "N05AX12": {
 "cle": "aripiprazole",
 "nom": "N05AX12",
-"valeur": "7"
+"valeur": "8"
 },
 "N05AX13": {
 "cle": "paliperidone",
 "nom": "N05AX13",
 "valeur": "7"
+},
+"N05BA01": {
+"cle": "diazepam",
+"nom": "N05BA01",
+"valeur": "1"
 },
 "N05BA05": {
 "cle": "clorazepate",
@@ -10059,11 +10085,6 @@
 "nom": "N06AX21",
 "valeur": "6"
 },
-"N06BA07": {
-"cle": "modafinil",
-"nom": "N06BA07",
-"valeur": "1"
-},
 "N06BA09": {
 "cle": "",
 "nom": "N06BA09",
@@ -10127,7 +10148,7 @@
 "P02CF01": {
 "cle": "ivermectine",
 "nom": "P02CF01",
-"valeur": "2"
+"valeur": "1"
 },
 "R01AD01": {
 "cle": "beclometasone",
@@ -10203,11 +10224,6 @@
 "cle": "diclofenac",
 "nom": "S01BC03",
 "valeur": "4"
-},
-"S01CA01": {
-"cle": "dexamethasone+oxytetracycline",
-"nom": "S01CA01",
-"valeur": "1"
 },
 "S01EC54": {
 "cle": "brimonidine+brinzolamide",
@@ -10787,7 +10803,7 @@
 "valeur": "2"
 },
 "B05BA01": {
-"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
+"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "4"
 },

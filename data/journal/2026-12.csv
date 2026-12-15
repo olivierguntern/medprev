@@ -2416,3 +2416,23 @@ vu_le,source,evenement,id,cle,nom,valeur,debut,publie,lien
 2026-12-14T03:41:08+01:00,voisins:Espagne,debut,G02AD02,dinoprostone,G02AD02,1,,,
 2026-12-14T03:41:08+01:00,voisins:Italie,debut,J06BD10,,J06BD10,1,,,
 2026-12-14T03:41:08+01:00,voisins:Italie,debut,S01BC07,,S01BC07,1,,,
+2026-12-15T03:05:32+01:00,ansm,debut,betamethasone-biogaran-0-05-creme-betamethasone-dipropionate-de,betamethasone,"Bétaméthasone Biogaran 0,05 %, crème",Tension,23/09/2026,14/12/2026,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/betamethasone-biogaran-0-05-creme-betamethasone-dipropionate-de
+2026-12-15T03:05:32+01:00,ansm,debut,foscarnet-kabi-24-mg-ml-solution-pour-perfusion-foscarnet-sodique-hexahydrate,foscarnet,"Foscarnet Kabi 24 mg/ml, solution pour perfusion",Tension,04/11/2026,14/12/2026,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/foscarnet-kabi-24-mg-ml-solution-pour-perfusion-foscarnet-sodique-hexahydrate
+2026-12-15T03:05:32+01:00,ansm,change,microval-comprime-enrobe-levonorgestrel,levonorgestrel,"Microval, comprimé enrobé",Rupture,07/10/2026,19/10/2026,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/microval-comprime-enrobe-levonorgestrel
+2026-12-15T03:05:32+01:00,ansm,debut,mitomycine-substipharm-20-mg-poudre-pour-solution-injectable-perfusion-ou-voie-intravesicale-mitomycine,mitomycine,"Mitomycine Substipharm 20 mg, poudre pour solution injectable/perfusion ou voie intravésicale",Tension,03/12/2026,14/12/2026,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/mitomycine-substipharm-20-mg-poudre-pour-solution-injectable-perfusion-ou-voie-intravesicale-mitomycine
+2026-12-15T03:05:32+01:00,presse:lemoniteurdespharmacies.fr,debut,https://www.lemoniteurdespharmacies.fr/profession/socio-professionnel/penuries-de-generiques-jusqua-20-de-rosp-en-moins-pour-les-pharmaciens#tafamidis,tafamidis,vyndaqel,Pénuries de génériques : jusqu’à 20 % de Rosp en moins pour les pharmaciens,2026-12-14T11:46:00+01:00,,https://www.lemoniteurdespharmacies.fr/profession/socio-professionnel/penuries-de-generiques-jusqua-20-de-rosp-en-moins-pour-les-pharmaciens
+2026-12-15T03:05:32+01:00,regle-voisins,fin,60347728,foscarnet,"FOSCARNET KABI 24 mg/ml, solution pour perfusion","Manque aussi en ce moment : Espagne, Italie",,,
+2026-12-15T03:05:32+01:00,voisins:Belgique,fin,B05BA10,acetate magnesium+acetate potassium+acetate sodium+acide aspartique+acide glutamique+alanine+arginine+calcium chlorure+chlorure sodium+glucose+glycine+histidine+huile soja raffinee+hydroxyde sodium+isoleucine+leucine+lysine+methionine+monosodique phosphate+phenylalanine+proline+serine+threonine+triglycerides+tryptophane+valine+zinc,B05BA10,1,,,
+2026-12-15T03:05:32+01:00,voisins:Belgique,fin,C07AB02,metoprolol,C07AB02,1,,,
+2026-12-15T03:05:32+01:00,voisins:Belgique,debut,G03AA07,ethinylestradiol+levonorgestrel,G03AA07,1,,,
+2026-12-15T03:05:32+01:00,voisins:Belgique,debut,N01AH06,remifentanil,N01AH06,1,,,
+2026-12-15T03:05:32+01:00,voisins:Belgique,fin,P01BC02,mefloquine,P01BC02,1,,,
+2026-12-15T03:05:32+01:00,voisins:Belgique,debut,V08AB02,iohexol,V08AB02,2,,,
+2026-12-15T03:05:32+01:00,voisins:Espagne,debut,A16AB02,imiglucerase,A16AB02,1,,,
+2026-12-15T03:05:32+01:00,voisins:Espagne,fin,J01CR02,amoxicilline+clavulanate,J01CR02,1,,,
+2026-12-15T03:05:32+01:00,voisins:Espagne,debut,L01BB06,clofarabine,L01BB06,1,,,
+2026-12-15T03:05:32+01:00,voisins:Espagne,fin,L01EX02,sorafenib,L01EX02,1,,,
+2026-12-15T03:05:32+01:00,voisins:Espagne,fin,N04BC05,pramipexole,N04BC05,2,,,
+2026-12-15T03:05:32+01:00,voisins:Espagne,debut,N05BA01,diazepam,N05BA01,1,,,
+2026-12-15T03:05:32+01:00,voisins:Espagne,fin,N06BA07,modafinil,N06BA07,1,,,
+2026-12-15T03:05:32+01:00,voisins:Espagne,fin,S01CA01,dexamethasone+oxytetracycline,S01CA01,1,,,
