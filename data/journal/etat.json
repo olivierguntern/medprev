@@ -6974,7 +6974,7 @@
 "B01AC04": {
 "cle": "clopidogrel",
 "nom": "B01AC04",
-"valeur": "3"
+"valeur": "1"
 },
 "B01AC05": {
 "cle": "ticlopidine",
@@ -7194,7 +7194,7 @@
 "C09CA08": {
 "cle": "olmesartan",
 "nom": "C09CA08",
-"valeur": "6"
+"valeur": "7"
 },
 "C09DA01": {
 "cle": "hydrochlorothiazide+losartan",
@@ -7279,7 +7279,7 @@
 "C10BA06": {
 "cle": "ezetimibe+rosuvastatine",
 "nom": "C10BA06",
-"valeur": "4"
+"valeur": "3"
 },
 "C10BA10": {
 "cle": "",
@@ -8219,7 +8219,7 @@
 "N06AX16": {
 "cle": "venlafaxine",
 "nom": "N06AX16",
-"valeur": "10"
+"valeur": "7"
 },
 "N06AX21": {
 "cle": "duloxetine",
@@ -8474,7 +8474,7 @@
 "V08AB11": {
 "cle": "iobitridol",
 "nom": "V08AB11",
-"valeur": "1"
+"valeur": "4"
 },
 "V08CA02": {
 "cle": "dota+gadolinium",
