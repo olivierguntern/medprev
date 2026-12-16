@@ -703,5 +703,55 @@
 "site": "vidal.fr",
 "titre": "Disponibilité des médicaments en ville et à l’hôpital (semaine 50)",
 "vu": "2026-12-10T17:13:32+01:00"
+},
+"https://www.vidal.fr/actualites/38716-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-50-et-51.html": {
+"cles": [
+[
+"betamethasone",
+"betamethasone"
+],
+[
+"bromfenac",
+"yellox"
+],
+[
+"levonorgestrel",
+"microval"
+]
+],
+"date": "2026-12-15T00:00:00+01:00",
+"lu": true,
+"site": "vidal.fr",
+"titre": "Disponibilité des médicaments en ville et à l’hôpital (semaines 50 et 51)",
+"vu": "2026-12-16T03:28:22+01:00"
+},
+"https://www.vidal.fr/actualites/38717-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-50-et-51.html": {
+"cles": [
+[
+"aprepitant",
+"emend"
+],
+[
+"foscarnet",
+"foscarnet"
+],
+[
+"fragments",
+"fragments"
+],
+[
+"methylprednisolone",
+"methylprednisolone"
+],
+[
+"mitomycine",
+"mitomycine"
+]
+],
+"date": "2026-12-15T00:00:00+01:00",
+"lu": true,
+"site": "vidal.fr",
+"titre": "Hôpital : état de disponibilité de plusieurs spécialités hospitalières (semaines 50 et 51)",
+"vu": "2026-12-16T03:28:22+01:00"
 }
 }

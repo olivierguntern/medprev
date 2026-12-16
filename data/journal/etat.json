@@ -68,7 +68,7 @@
 "cle": "amikacine",
 "debut": "22/03/2024",
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/amikacine-viatris-250-mg-500-mg-et-1-g-poudre-pour-solution-injectable-en-flacon-amikacine-sulfate-d",
-"nom": "Amikacine Viatris 250 mg, 500 mg et 1 g, poudre pour solution injectable en flacon",
+"nom": "Amikacine Viatris 250 mg et 1 g, poudre pour solution injectable en flacon",
 "publie": "07/05/2024",
 "valeur": "Tension"
 },
@@ -799,6 +799,14 @@
 "nom": "Gemcitabine Sun 10 mg/mL, solution pour perfusion en poche de 120 ml",
 "publie": "07/01/2026",
 "valeur": "Rupture"
+},
+"gentamicine-panpharma-80-mg-solution-injectable-gentamicine-sulfate-de": {
+"cle": "gentamicine",
+"debut": "15/12/2026",
+"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/gentamicine-panpharma-80-mg-solution-injectable-gentamicine-sulfate-de",
+"nom": "Gentamicine Panpharma 80 mg, solution injectable",
+"publie": "15/12/2026",
+"valeur": "Tension"
 },
 "glimezit-1000-mg-comprime-effervescent-metformine-chlorhydrate-de": {
 "cle": "metformine",
@@ -2198,7 +2206,15 @@
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/trandolapril-2-mg-gelules-trandolapril-maj",
 "nom": "Trandolapril 2 mg, gélules",
 "publie": "30/09/2024",
-"valeur": "Rupture"
+"valeur": "Tension"
+},
+"trandolapril-4-mg-gelule-trandolapril": {
+"cle": "trandolapril",
+"debut": "04/12/2026",
+"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/trandolapril-4-mg-gelule-trandolapril",
+"nom": "Trandolapril 4 mg, gélule",
+"publie": "15/12/2026",
+"valeur": "Remise"
 },
 "tranxene-20-mg-2-ml-lyophilisat-et-solution-pour-usage-parenteral-clorazepate-dipotassique-maj": {
 "cle": "clorazepate",
@@ -5699,40 +5715,50 @@
 }
 },
 "modele": {
-"amikacine": {
-"cle": "amikacine",
-"nom": "AMIKACINE VIATRIS 50 mg/1 ml, solution injectable",
-"valeur": "0.0535"
-},
 "bromocriptine": {
 "cle": "bromocriptine",
 "nom": "PARLODEL 2,5 mg, comprimé sécable",
-"valeur": "0.0562"
+"valeur": "0.0520"
 },
 "bumetanide": {
 "cle": "bumetanide",
 "nom": "BURINEX 1 mg, comprimé",
-"valeur": "0.0549"
+"valeur": "0.0538"
+},
+"chlorpromazine": {
+"cle": "chlorpromazine",
+"nom": "LARGACTIL 25 mg, comprimé pelliculé",
+"valeur": "0.0532"
 },
 "dinoprostone": {
 "cle": "dinoprostone",
 "nom": "PROSTINE E2 1 mg/3 g, gel vaginal",
-"valeur": "0.0533"
+"valeur": "0.0521"
 },
 "linezolide": {
 "cle": "linezolide",
 "nom": "ZYVOXID 100 mg/5 ml, granulés pour suspension buvable",
-"valeur": "0.0514"
+"valeur": "0.0516"
+},
+"nifedipine": {
+"cle": "nifedipine",
+"nom": "NIFEDIPINE VIATRIS L.P. 30 mg, comprimé pelliculé à libération prolongée",
+"valeur": "0.0530"
+},
+"riociguat": {
+"cle": "riociguat",
+"nom": "ADEMPAS 0,5 mg, comprimé pelliculé",
+"valeur": "0.0519"
 },
 "ropinirole": {
 "cle": "ropinirole",
 "nom": "ROPINIROLE TEVA LP 2 mg, comprimé à libération prolongée",
-"valeur": "0.0583"
+"valeur": "0.0556"
 },
 "sotatercept": {
 "cle": "sotatercept",
 "nom": "WINREVAIR 45 mg, poudre et solvant pour solution injectable",
-"valeur": "0.0561"
+"valeur": "0.0554"
 }
 },
 "presse:ladepeche.fr": {
@@ -6567,6 +6593,62 @@
 "lien": "https://www.vidal.fr/actualites/38705-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-50.html",
 "nom": "valproate",
 "valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 50)"
+},
+"https://www.vidal.fr/actualites/38716-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-50-et-51.html#betamethasone": {
+"cle": "betamethasone",
+"debut": "2026-12-15T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38716-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-50-et-51.html",
+"nom": "betamethasone",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 50 et 51)"
+},
+"https://www.vidal.fr/actualites/38716-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-50-et-51.html#bromfenac": {
+"cle": "bromfenac",
+"debut": "2026-12-15T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38716-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-50-et-51.html",
+"nom": "yellox",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 50 et 51)"
+},
+"https://www.vidal.fr/actualites/38716-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-50-et-51.html#levonorgestrel": {
+"cle": "levonorgestrel",
+"debut": "2026-12-15T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38716-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-50-et-51.html",
+"nom": "microval",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 50 et 51)"
+},
+"https://www.vidal.fr/actualites/38717-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-50-et-51.html#aprepitant": {
+"cle": "aprepitant",
+"debut": "2026-12-15T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38717-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-50-et-51.html",
+"nom": "emend",
+"valeur": "Hôpital : état de disponibilité de plusieurs spécialités hospitalières (semaines 50 et 51)"
+},
+"https://www.vidal.fr/actualites/38717-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-50-et-51.html#foscarnet": {
+"cle": "foscarnet",
+"debut": "2026-12-15T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38717-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-50-et-51.html",
+"nom": "foscarnet",
+"valeur": "Hôpital : état de disponibilité de plusieurs spécialités hospitalières (semaines 50 et 51)"
+},
+"https://www.vidal.fr/actualites/38717-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-50-et-51.html#fragments": {
+"cle": "fragments",
+"debut": "2026-12-15T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38717-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-50-et-51.html",
+"nom": "fragments",
+"valeur": "Hôpital : état de disponibilité de plusieurs spécialités hospitalières (semaines 50 et 51)"
+},
+"https://www.vidal.fr/actualites/38717-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-50-et-51.html#methylprednisolone": {
+"cle": "methylprednisolone",
+"debut": "2026-12-15T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38717-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-50-et-51.html",
+"nom": "methylprednisolone",
+"valeur": "Hôpital : état de disponibilité de plusieurs spécialités hospitalières (semaines 50 et 51)"
+},
+"https://www.vidal.fr/actualites/38717-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-50-et-51.html#mitomycine": {
+"cle": "mitomycine",
+"debut": "2026-12-15T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38717-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-50-et-51.html",
+"nom": "mitomycine",
+"valeur": "Hôpital : état de disponibilité de plusieurs spécialités hospitalières (semaines 50 et 51)"
 }
 },
 "regle-voisins": {
@@ -6642,7 +6724,7 @@
 },
 "61855583": {
 "cle": "adenosine",
-"nom": "ADENOSINE MEDISOL 6 mg/2 ml, solution injectable",
+"nom": "ADENOSINE HIKMA 6 mg/2 mL, solution injectable",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "61962699": {
@@ -6662,7 +6744,7 @@
 },
 "62103459": {
 "cle": "pemetrexed",
-"nom": "PEMETREXED ACCORD 25 mg/mL, solution à diluer pour perfusion",
+"nom": "PEMETREXED STRAGEN 25 mg/mL, solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "62229155": {
@@ -6675,11 +6757,6 @@
 "nom": "ENGERIX B 20 microgrammes/1 mL, suspension injectable en seringue préremplie. Vaccin de l'hépatite B (ADNr), (adsorbé) (VHB)",
 "valeur": "Manque aussi en ce moment : Belgique, Italie"
 },
-"62404793": {
-"cle": "anatoxine diphterique+anatoxine tetanique+antigene coquelucheux anatoxine+antigene coquelucheux hemagglutinine+antigene coquelucheux pertactine+virus poliomyelitique souche",
-"nom": "BOOSTRIXTETRA, suspension injectable en seringue préremplie. Vaccin diphtérique, tétanique, coquelucheux (acellulaire multicomposé) et poliomyélitique (inactivé), (adsorbé, à teneur réduite en antigènes)",
-"valeur": "Manque aussi en ce moment : Belgique, Italie"
-},
 "62789435": {
 "cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
 "nom": "PRIMENE 10 %, solution injectable pour perfusion",
@@ -6689,11 +6766,6 @@
 "cle": "ioversol",
 "nom": "OPTIJECT 350 mg d'I/mL, solution injectable ou pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
-},
-"63064137": {
-"cle": "polyoside neisseria meningitidis",
-"nom": "NIMENRIX, poudre et solvant pour solution injectable. Vaccin méningococcique conjugué des groupes A, C, W135 et Y",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "63092688": {
 "cle": "aceclofenac",
@@ -6939,6 +7011,11 @@
 "nom": "B01AF02",
 "valeur": "3"
 },
+"B01AF03": {
+"cle": "",
+"nom": "B01AF03",
+"valeur": "1"
+},
 "B02AA02": {
 "cle": "acide tranexamique",
 "nom": "B02AA02",
@@ -6977,7 +7054,7 @@
 "B05BA03": {
 "cle": "glucose",
 "nom": "B05BA03",
-"valeur": "4"
+"valeur": "2"
 },
 "B05XA01": {
 "cle": "chlorure potassium",
@@ -6995,7 +7072,7 @@
 "valeur": "1"
 },
 "B05XA06": {
-"cle": "dipotassique phosphate",
+"cle": "monopotassique phosphate",
 "nom": "B05XA06",
 "valeur": "1"
 },
@@ -7109,11 +7186,6 @@
 "nom": "C09BB04",
 "valeur": "3"
 },
-"C09BX01": {
-"cle": "amlodipine+indapamide+perindopril",
-"nom": "C09BX01",
-"valeur": "1"
-},
 "C09CA01": {
 "cle": "losartan",
 "nom": "C09CA01",
@@ -7122,7 +7194,7 @@
 "C09CA08": {
 "cle": "olmesartan",
 "nom": "C09CA08",
-"valeur": "7"
+"valeur": "6"
 },
 "C09DA01": {
 "cle": "hydrochlorothiazide+losartan",
@@ -7152,7 +7224,7 @@
 "C09DB02": {
 "cle": "amlodipine+olmesartan",
 "nom": "C09DB02",
-"valeur": "6"
+"valeur": "5"
 },
 "C09DX01": {
 "cle": "",
@@ -7312,7 +7384,7 @@
 "G03AA12": {
 "cle": "",
 "nom": "G03AA12",
-"valeur": "3"
+"valeur": "1"
 },
 "G03AA18": {
 "cle": "",
@@ -7742,7 +7814,7 @@
 "L01DC03": {
 "cle": "mitomycine",
 "nom": "L01DC03",
-"valeur": "1"
+"valeur": "2"
 },
 "L01EA01": {
 "cle": "imatinib",
@@ -7762,6 +7834,11 @@
 "L01EX02": {
 "cle": "sorafenib",
 "nom": "L01EX02",
+"valeur": "1"
+},
+"L01EX09": {
+"cle": "esilate",
+"nom": "L01EX09",
 "valeur": "1"
 },
 "L01XA02": {
@@ -8017,7 +8094,7 @@
 "N02CC01": {
 "cle": "sumatriptan",
 "nom": "N02CC01",
-"valeur": "12"
+"valeur": "9"
 },
 "N02CC02": {
 "cle": "naratriptan",
@@ -8397,7 +8474,7 @@
 "V08AB11": {
 "cle": "iobitridol",
 "nom": "V08AB11",
-"valeur": "2"
+"valeur": "1"
 },
 "V08CA02": {
 "cle": "dota+gadolinium",
@@ -8432,11 +8509,6 @@
 "V09HA03": {
 "cle": "",
 "nom": "V09HA03",
-"valeur": "1"
-},
-"V10BX02": {
-"cle": "",
-"nom": "V10BX02",
 "valeur": "1"
 }
 },
@@ -8689,7 +8761,7 @@
 "B03XA01": {
 "cle": "epoetine alfa",
 "nom": "B03XA01",
-"valeur": "8"
+"valeur": "9"
 },
 "B05AA01": {
 "cle": "albumine",
@@ -8949,7 +9021,7 @@
 "C10AA05": {
 "cle": "atorvastatine",
 "nom": "C10AA05",
-"valeur": "1"
+"valeur": "2"
 },
 "C10AA07": {
 "cle": "rosuvastatine",
@@ -9364,7 +9436,7 @@
 "J05AB01": {
 "cle": "aciclovir",
 "nom": "J05AB01",
-"valeur": "3"
+"valeur": "4"
 },
 "J05AB09": {
 "cle": "famciclovir",
@@ -9586,6 +9658,11 @@
 "nom": "L01EC03",
 "valeur": "1"
 },
+"L01EF02": {
+"cle": "ribociclib",
+"nom": "L01EF02",
+"valeur": "1"
+},
 "L01EG02": {
 "cle": "everolimus",
 "nom": "L01EG02",
@@ -9730,6 +9807,11 @@
 "cle": "ustekinumab",
 "nom": "L04AC05",
 "valeur": "2"
+},
+"L04AC07": {
+"cle": "tocilizumab",
+"nom": "L04AC07",
+"valeur": "1"
 },
 "L04AD02": {
 "cle": "tacrolimus",
@@ -10094,7 +10176,7 @@
 "N06AX16": {
 "cle": "venlafaxine",
 "nom": "N06AX16",
-"valeur": "3"
+"valeur": "4"
 },
 "N06AX21": {
 "cle": "duloxetine",
@@ -10616,12 +10698,12 @@
 "A10BG03": {
 "cle": "",
 "nom": "A10BG03",
-"valeur": "4"
+"valeur": "3"
 },
 "A10BH01": {
 "cle": "sitagliptine",
 "nom": "A10BH01",
-"valeur": "6"
+"valeur": "4"
 },
 "A10BH02": {
 "cle": "vildagliptine",
@@ -10676,7 +10758,7 @@
 "A16AB25": {
 "cle": "olipudase",
 "nom": "A16AB25",
-"valeur": "1"
+"valeur": "2"
 },
 "A16AX06": {
 "cle": "miglustat",
@@ -10821,7 +10903,7 @@
 "B05BA02": {
 "cle": "huile olive raffinee+huile soja raffinee",
 "nom": "B05BA02",
-"valeur": "3"
+"valeur": "4"
 },
 "B05BA03": {
 "cle": "glucose",
@@ -10981,7 +11063,7 @@
 "C03CA01": {
 "cle": "furosemide",
 "nom": "C03CA01",
-"valeur": "6"
+"valeur": "5"
 },
 "C03DA02": {
 "cle": "",
@@ -11026,7 +11108,7 @@
 "C07AB03": {
 "cle": "atenolol",
 "nom": "C07AB03",
-"valeur": "3"
+"valeur": "2"
 },
 "C07AB07": {
 "cle": "bisoprolol",
@@ -11281,7 +11363,7 @@
 "C10AA07": {
 "cle": "rosuvastatine",
 "nom": "C10AA07",
-"valeur": "8"
+"valeur": "7"
 },
 "C10AB04": {
 "cle": "gemfibrozil",
@@ -11327,11 +11409,6 @@
 "cle": "",
 "nom": "C10BX09",
 "valeur": "4"
-},
-"D01AC01": {
-"cle": "",
-"nom": "D01AC01",
-"valeur": "1"
 },
 "D01AC03": {
 "cle": "econazole",
@@ -11401,7 +11478,7 @@
 "D08AG02": {
 "cle": "povidone",
 "nom": "D08AG02",
-"valeur": "4"
+"valeur": "1"
 },
 "D10AB02": {
 "cle": "",
@@ -11536,7 +11613,7 @@
 "G04BE08": {
 "cle": "tadalafil",
 "nom": "G04BE08",
-"valeur": "25"
+"valeur": "27"
 },
 "G04CA01": {
 "cle": "alfuzosine",
@@ -11796,7 +11873,7 @@
 "J01MA14": {
 "cle": "moxifloxacine",
 "nom": "J01MA14",
-"valeur": "3"
+"valeur": "2"
 },
 "J01XA01": {
 "cle": "vancomycine",
@@ -11896,7 +11973,7 @@
 "J05AB11": {
 "cle": "valaciclovir",
 "nom": "J05AB11",
-"valeur": "3"
+"valeur": "2"
 },
 "J05AD01": {
 "cle": "foscarnet",
@@ -11956,11 +12033,6 @@
 "J06BD10": {
 "cle": "",
 "nom": "J06BD10",
-"valeur": "1"
-},
-"J07AH08": {
-"cle": "polyoside neisseria meningitidis",
-"nom": "J07AH08",
 "valeur": "1"
 },
 "J07AJ52": {
@@ -12026,11 +12098,6 @@
 "J07BX05": {
 "cle": "antigene vrs sous",
 "nom": "J07BX05",
-"valeur": "1"
-},
-"J07CA02": {
-"cle": "anatoxine diphterique+anatoxine tetanique+antigene coquelucheux anatoxine+antigene coquelucheux hemagglutinine+antigene coquelucheux pertactine+virus poliomyelitique souche",
-"nom": "J07CA02",
 "valeur": "1"
 },
 "L01AA01": {
@@ -12701,7 +12768,7 @@
 "N03AX11": {
 "cle": "topiramate",
 "nom": "N03AX11",
-"valeur": "9"
+"valeur": "8"
 },
 "N03AX14": {
 "cle": "levetiracetam",
@@ -12716,7 +12783,7 @@
 "N03AX18": {
 "cle": "lacosamide",
 "nom": "N03AX18",
-"valeur": "20"
+"valeur": "19"
 },
 "N04BC04": {
 "cle": "ropinirole",
@@ -12776,7 +12843,7 @@
 "N05AX12": {
 "cle": "aripiprazole",
 "nom": "N05AX12",
-"valeur": "8"
+"valeur": "7"
 },
 "N05AX13": {
 "cle": "paliperidone",
@@ -12791,7 +12858,7 @@
 "N05BA06": {
 "cle": "lorazepam",
 "nom": "N05BA06",
-"valeur": "4"
+"valeur": "5"
 },
 "N05BA08": {
 "cle": "bromazepam",
@@ -12906,7 +12973,7 @@
 "N06BX06": {
 "cle": "",
 "nom": "N06BX06",
-"valeur": "3"
+"valeur": "1"
 },
 "N06DA02": {
 "cle": "donepezil",
@@ -12971,7 +13038,7 @@
 "P01BB51": {
 "cle": "atovaquone+proguanil",
 "nom": "P01BB51",
-"valeur": "2"
+"valeur": "1"
 },
 "P02CA03": {
 "cle": "albendazole",
@@ -13032,11 +13099,6 @@
 "cle": "omalizumab",
 "nom": "R03DX05",
 "valeur": "2"
-},
-"R03DX09": {
-"cle": "mepolizumab",
-"nom": "R03DX09",
-"valeur": "1"
 },
 "R05CB01": {
 "cle": "acetylcysteine",
