@@ -248,6 +248,14 @@
 "publie": "25/08/2026",
 "valeur": "Tension"
 },
+"capvaxive-solution-injectable-en-seringue-preremplie-vaccin-pneumococcique-polyosidique-conjugue-21-valent": {
+"cle": "vaccin pneumococcique polyosidique",
+"debut": "16/12/2026",
+"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/capvaxive-solution-injectable-en-seringue-preremplie-vaccin-pneumococcique-polyosidique-conjugue-21-valent",
+"nom": "Capvaxive, solution injectable en seringue préremplie",
+"publie": "16/12/2026",
+"valeur": "Tension"
+},
 "cardiorythmine-50-mg-10-ml-solution-injectable-ajmaline": {
 "cle": "ajmaline",
 "debut": "17/11/2011",
@@ -714,11 +722,11 @@
 },
 "fluanxol-4-solution-buvable-flupentixol-dichlorhydrate-de": {
 "cle": "flupentixol",
-"debut": "25/11/2026",
+"debut": "16/12/2026",
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/fluanxol-4-solution-buvable-flupentixol-dichlorhydrate-de",
 "nom": "Fluanxol 4 %, solution buvable",
 "publie": "27/11/2026",
-"valeur": "Tension"
+"valeur": "Remise"
 },
 "fluoresceine-faure-0-5-collyre-en-solution-en-recipient-unidose-fluoresceine-sodique": {
 "cle": "fluoresceine",
@@ -1050,11 +1058,11 @@
 },
 "lamictal-2-mg-comprime-dispersible-ou-a-croquer-lamotrigine": {
 "cle": "lamotrigine",
-"debut": "04/08/2026",
+"debut": "11/12/2026",
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/lamictal-2-mg-comprime-dispersible-ou-a-croquer-lamotrigine",
 "nom": "Lamictal 2 mg, comprimé dispersible ou à croquer",
 "publie": "20/08/2026",
-"valeur": "Tension"
+"valeur": "Remise"
 },
 "lantus-100-unites-ml-solution-injectable-en-cartouche-insuline-glargine-bacterie-escherichia-coli": {
 "cle": "insuline glargine",
@@ -1543,14 +1551,6 @@
 "nom": "Nitrendipine Viatris 10 mg, comprimé et Nitrendipine Viatris 20 mg, comprimé sécable",
 "publie": "21/04/2026",
 "valeur": "Tension"
-},
-"norcholesterol-iode-131i-cis-bio-international-7-5-a-15-mbq-ml-solution-injectable-reference-norchol-131-6-iodomethylnorcholesterol-131-i": {
-"cle": "",
-"debut": "29/05/2026",
-"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/norcholesterol-iode-131i-cis-bio-international-7-5-a-15-mbq-ml-solution-injectable-reference-norchol-131-6-iodomethylnorcholesterol-131-i",
-"nom": "Norcholesterol iodé",
-"publie": "29/01/2026",
-"valeur": "Remise"
 },
 "novorapid-pumpcart-100-unites-ml-solution-injectable-en-cartouche-insuline-asparte-levure-saccharomyces-cerevisiae": {
 "cle": "insuline asparte",
@@ -2500,10 +2500,10 @@
 "epidemie": {
 "syndromes-grippaux": {
 "cle": "",
-"debut": "2026-11-30",
+"debut": "2026-12-07",
 "lien": "https://www.sentiweb.fr",
 "nom": "Syndromes grippaux en hausse rapide",
-"valeur": "137 contre 82"
+"valeur": "177 contre 83"
 }
 },
 "fda-liste-rouge": {
@@ -5735,6 +5735,11 @@
 "nom": "PROSTINE E2 1 mg/3 g, gel vaginal",
 "valeur": "0.0521"
 },
+"gentamicine": {
+"cle": "gentamicine",
+"nom": "GENTAMICINE PANPHARMA 40 mg, solution injectable",
+"valeur": "0.0508"
+},
 "linezolide": {
 "cle": "linezolide",
 "nom": "ZYVOXID 100 mg/5 ml, granulés pour suspension buvable",
@@ -5758,7 +5763,7 @@
 "sotatercept": {
 "cle": "sotatercept",
 "nom": "WINREVAIR 45 mg, poudre et solvant pour solution injectable",
-"valeur": "0.0554"
+"valeur": "0.0549"
 }
 },
 "presse:ladepeche.fr": {
@@ -5777,6 +5782,13 @@
 "lien": "https://www.lemoniteurdespharmacies.fr/profession/socio-professionnel/penuries-de-generiques-jusqua-20-de-rosp-en-moins-pour-les-pharmaciens",
 "nom": "vyndaqel",
 "valeur": "Pénuries de génériques : jusqu’à 20 % de Rosp en moins pour les pharmaciens"
+},
+"https://www.lemoniteurdespharmacies.fr/profession/socio-professionnel/presidentielle-2027-eric-zemmour-veut-elargir-les-competences-des-pharmaciens#paracetamol": {
+"cle": "paracetamol",
+"debut": "2026-12-16T11:48:00+01:00",
+"lien": "https://www.lemoniteurdespharmacies.fr/profession/socio-professionnel/presidentielle-2027-eric-zemmour-veut-elargir-les-competences-des-pharmaciens",
+"nom": "paracetamol",
+"valeur": "Présidentielle 2027 : Éric Zemmour veut élargir les compétences des pharmaciens"
 },
 "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/allergies-severes-les-stylos-anapen-de-retour-dans-les-pharmacies#adrenaline": {
 "cle": "adrenaline",
@@ -6714,7 +6726,7 @@
 },
 "61572941": {
 "cle": "erythromycine",
-"nom": "ERYTHROCINE 1 g, poudre pour solution à diluer pour perfusion",
+"nom": "ERYTHROCINE 500 mg, poudre pour solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne"
 },
 "61740809": {
@@ -6744,7 +6756,7 @@
 },
 "62103459": {
 "cle": "pemetrexed",
-"nom": "PEMETREXED STRAGEN 25 mg/mL, solution à diluer pour perfusion",
+"nom": "PEMETREXED ACCORD 25 mg/mL, solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "62229155": {
@@ -6759,7 +6771,7 @@
 },
 "62789435": {
 "cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
-"nom": "PRIMENE 10 %, solution injectable pour perfusion",
+"nom": "VINTENE, solution injectable pour perfusion",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "62823503": {
@@ -7346,11 +7358,6 @@
 "nom": "D11AH01",
 "valeur": "1"
 },
-"D11AH04": {
-"cle": "alitretinoine",
-"nom": "D11AH04",
-"valeur": "1"
-},
 "D11AX22": {
 "cle": "",
 "nom": "D11AX22",
@@ -7414,6 +7421,11 @@
 "G03CC06": {
 "cle": "",
 "nom": "G03CC06",
+"valeur": "1"
+},
+"G03DA04": {
+"cle": "progesterone",
+"nom": "G03DA04",
 "valeur": "1"
 },
 "G03FA17": {
@@ -7564,7 +7576,7 @@
 "J01CR02": {
 "cle": "amoxicilline+clavulanate",
 "nom": "J01CR02",
-"valeur": "2"
+"valeur": "1"
 },
 "J01CR05": {
 "cle": "piperacilline+tazobactam",
@@ -7639,7 +7651,7 @@
 "J02AC01": {
 "cle": "fluconazole",
 "nom": "J02AC01",
-"valeur": "1"
+"valeur": "2"
 },
 "J02AC02": {
 "cle": "itraconazole",
@@ -7654,6 +7666,11 @@
 "J02AC04": {
 "cle": "posaconazole",
 "nom": "J02AC04",
+"valeur": "1"
+},
+"J04AB02": {
+"cle": "rifampicine",
+"nom": "J04AB02",
 "valeur": "1"
 },
 "J05AB11": {
@@ -7815,11 +7832,6 @@
 "cle": "mitomycine",
 "nom": "L01DC03",
 "valeur": "2"
-},
-"L01EA01": {
-"cle": "imatinib",
-"nom": "L01EA01",
-"valeur": "1"
 },
 "L01EB02": {
 "cle": "erlotinib",
@@ -8010,11 +8022,6 @@
 "cle": "acide zoledronique",
 "nom": "M05BA08",
 "valeur": "3"
-},
-"M09AX01": {
-"cle": "hyaluronate",
-"nom": "M09AX01",
-"valeur": "1"
 },
 "N01AH01": {
 "cle": "fentanyl",
@@ -8239,11 +8246,6 @@
 "N06BA09": {
 "cle": "",
 "nom": "N06BA09",
-"valeur": "1"
-},
-"N06BA12": {
-"cle": "",
-"nom": "N06BA12",
 "valeur": "1"
 },
 "N06BC01": {
@@ -8533,11 +8535,6 @@
 "nom": "A02BC03",
 "valeur": "8"
 },
-"A02BC05": {
-"cle": "esomeprazole",
-"nom": "A02BC05",
-"valeur": "3"
-},
 "A03AB06": {
 "cle": "",
 "nom": "A03AB06",
@@ -8561,7 +8558,7 @@
 "A04AA01": {
 "cle": "ondansetron",
 "nom": "A04AA01",
-"valeur": "5"
+"valeur": "4"
 },
 "A04AA05": {
 "cle": "palonosetron",
@@ -8721,7 +8718,7 @@
 "B01AE07": {
 "cle": "dabigatran",
 "nom": "B01AE07",
-"valeur": "4"
+"valeur": "3"
 },
 "B01AF01": {
 "cle": "rivaroxaban",
@@ -8761,7 +8758,7 @@
 "B03XA01": {
 "cle": "epoetine alfa",
 "nom": "B03XA01",
-"valeur": "9"
+"valeur": "7"
 },
 "B05AA01": {
 "cle": "albumine",
@@ -8769,7 +8766,7 @@
 "valeur": "1"
 },
 "B05BA01": {
-"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
+"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "3"
 },
@@ -9031,7 +9028,7 @@
 "C10AA08": {
 "cle": "",
 "nom": "C10AA08",
-"valeur": "3"
+"valeur": "2"
 },
 "C10AB05": {
 "cle": "fenofibrate",
@@ -9161,11 +9158,6 @@
 "G02AD02": {
 "cle": "dinoprostone",
 "nom": "G02AD02",
-"valeur": "1"
-},
-"G02CB01": {
-"cle": "",
-"nom": "G02CB01",
 "valeur": "1"
 },
 "G02CX01": {
@@ -9796,7 +9788,7 @@
 "L04AB01": {
 "cle": "etanercept",
 "nom": "L04AB01",
-"valeur": "3"
+"valeur": "2"
 },
 "L04AB06": {
 "cle": "golimumab",
@@ -9917,11 +9909,6 @@
 "cle": "procaine",
 "nom": "N01BA02",
 "valeur": "4"
-},
-"N01BA05": {
-"cle": "",
-"nom": "N01BA05",
-"valeur": "1"
 },
 "N01BB02": {
 "cle": "lidocaine",
@@ -10186,7 +10173,7 @@
 "N06BA09": {
 "cle": "",
 "nom": "N06BA09",
-"valeur": "9"
+"valeur": "4"
 },
 "N06BX06": {
 "cle": "",
@@ -10322,11 +10309,6 @@
 "cle": "diclofenac",
 "nom": "S01BC03",
 "valeur": "4"
-},
-"S01EC54": {
-"cle": "brimonidine+brinzolamide",
-"nom": "S01EC54",
-"valeur": "1"
 },
 "S01ED01": {
 "cle": "timolol",
@@ -10481,11 +10463,6 @@
 "V09DX01": {
 "cle": "",
 "nom": "V09DX01",
-"valeur": "1"
-},
-"V09IX07": {
-"cle": "",
-"nom": "V09IX07",
 "valeur": "1"
 },
 "V10BX02": {
@@ -10896,7 +10873,7 @@
 "valeur": "2"
 },
 "B05BA01": {
-"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
+"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "4"
 },

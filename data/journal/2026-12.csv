@@ -2472,3 +2472,20 @@ vu_le,source,evenement,id,cle,nom,valeur,debut,publie,lien
 2026-12-16T03:28:48+01:00,voisins:Italie,fin,J07AH08,polyoside neisseria meningitidis,J07AH08,1,,,
 2026-12-16T03:28:48+01:00,voisins:Italie,fin,J07CA02,anatoxine diphterique+anatoxine tetanique+antigene coquelucheux anatoxine+antigene coquelucheux hemagglutinine+antigene coquelucheux pertactine+virus poliomyelitique souche,J07CA02,1,,,
 2026-12-16T03:28:48+01:00,voisins:Italie,fin,R03DX09,mepolizumab,R03DX09,1,,,
+2026-12-16T18:24:06+01:00,ansm,debut,capvaxive-solution-injectable-en-seringue-preremplie-vaccin-pneumococcique-polyosidique-conjugue-21-valent,vaccin pneumococcique polyosidique,"Capvaxive, solution injectable en seringue préremplie",Tension,16/12/2026,16/12/2026,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/capvaxive-solution-injectable-en-seringue-preremplie-vaccin-pneumococcique-polyosidique-conjugue-21-valent
+2026-12-16T18:24:06+01:00,ansm,change,fluanxol-4-solution-buvable-flupentixol-dichlorhydrate-de,flupentixol,"Fluanxol 4 %, solution buvable",Remise,16/12/2026,27/11/2026,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/fluanxol-4-solution-buvable-flupentixol-dichlorhydrate-de
+2026-12-16T18:24:06+01:00,ansm,change,lamictal-2-mg-comprime-dispersible-ou-a-croquer-lamotrigine,lamotrigine,"Lamictal 2 mg, comprimé dispersible ou à croquer",Remise,11/12/2026,20/08/2026,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/lamictal-2-mg-comprime-dispersible-ou-a-croquer-lamotrigine
+2026-12-16T18:24:06+01:00,ansm,fin,norcholesterol-iode-131i-cis-bio-international-7-5-a-15-mbq-ml-solution-injectable-reference-norchol-131-6-iodomethylnorcholesterol-131-i,,Norcholesterol iodé,Remise,29/05/2026,29/01/2026,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/norcholesterol-iode-131i-cis-bio-international-7-5-a-15-mbq-ml-solution-injectable-reference-norchol-131-6-iodomethylnorcholesterol-131-i
+2026-12-16T18:24:06+01:00,modele,debut,gentamicine,gentamicine,"GENTAMICINE PANPHARMA 40 mg, solution injectable",0.0508,,,
+2026-12-16T18:24:06+01:00,presse:lemoniteurdespharmacies.fr,debut,https://www.lemoniteurdespharmacies.fr/profession/socio-professionnel/presidentielle-2027-eric-zemmour-veut-elargir-les-competences-des-pharmaciens#paracetamol,paracetamol,paracetamol,Présidentielle 2027 : Éric Zemmour veut élargir les compétences des pharmaciens,2026-12-16T11:48:00+01:00,,https://www.lemoniteurdespharmacies.fr/profession/socio-professionnel/presidentielle-2027-eric-zemmour-veut-elargir-les-competences-des-pharmaciens
+2026-12-16T18:24:06+01:00,voisins:Belgique,fin,D11AH04,alitretinoine,D11AH04,1,,,
+2026-12-16T18:24:06+01:00,voisins:Belgique,debut,G03DA04,progesterone,G03DA04,1,,,
+2026-12-16T18:24:06+01:00,voisins:Belgique,debut,J04AB02,rifampicine,J04AB02,1,,,
+2026-12-16T18:24:06+01:00,voisins:Belgique,fin,L01EA01,imatinib,L01EA01,1,,,
+2026-12-16T18:24:06+01:00,voisins:Belgique,fin,M09AX01,hyaluronate,M09AX01,1,,,
+2026-12-16T18:24:06+01:00,voisins:Belgique,fin,N06BA12,,N06BA12,1,,,
+2026-12-16T18:24:06+01:00,voisins:Espagne,fin,A02BC05,esomeprazole,A02BC05,3,,,
+2026-12-16T18:24:06+01:00,voisins:Espagne,fin,G02CB01,,G02CB01,1,,,
+2026-12-16T18:24:06+01:00,voisins:Espagne,fin,N01BA05,,N01BA05,1,,,
+2026-12-16T18:24:06+01:00,voisins:Espagne,fin,S01EC54,brimonidine+brinzolamide,S01EC54,1,,,
+2026-12-16T18:24:06+01:00,voisins:Espagne,fin,V09IX07,,V09IX07,1,,,
