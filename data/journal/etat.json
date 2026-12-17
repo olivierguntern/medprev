@@ -998,7 +998,7 @@
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/kaleorid-lp-600-mg-et-1000-mg-comprimes-a-liberation-prolongee-potassium-chlorure-de",
 "nom": "Kaleorid LP 600 mg et 1000 mg, comprimés à libération prolongée",
 "publie": "11/09/2026",
-"valeur": "Rupture"
+"valeur": "Tension"
 },
 "kanokad-25-ui-ml-de-facteur-ix-poudre-et-solvant-pour-solution-injectable-flacon-de-250-ui-10-ml-et-de-500-ui-20-ml": {
 "cle": "",
@@ -1674,11 +1674,11 @@
 },
 "plaquenil-200-mg-comprime-pellicule-hydroxychloroquine-sulfate-d": {
 "cle": "hydroxychloroquine",
-"debut": "23/11/2026",
+"debut": "17/12/2026",
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/plaquenil-200-mg-comprime-pellicule-hydroxychloroquine-sulfate-d",
 "nom": "Plaquenil 200 mg, comprimé pelliculé",
 "publie": "01/12/2026",
-"valeur": "Tension"
+"valeur": "Remise"
 },
 "plasmion-solution-pour-perfusion-gelatine-fluide-modifiee-partiellement-hydrolysee-et-succinylee": {
 "cle": "gelatine+succinylee",
@@ -5724,7 +5724,7 @@
 },
 "dinoprostone": {
 "cle": "dinoprostone",
-"nom": "PROSTINE E2 1 mg/3 g, gel vaginal",
+"nom": "PROSTINE E2 2 mg/3 g, gel vaginal",
 "valeur": "0.0521"
 },
 "gentamicine": {
@@ -5867,6 +5867,13 @@
 "lien": "http://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/paludisme-lariam-250-mg-en-rupture-de-stock",
 "nom": "lariam",
 "valeur": "Paludisme : Lariam 250 mg en rupture de stock"
+},
+"http://www.lequotidiendupharmacien.fr/medicament-parapharmacie/zoladex-derembourse-les-pharmaciens-face-aux-inquietudes-des-patients#gosereline": {
+"cle": "gosereline",
+"debut": "2026-12-17T14:02:02+01:00",
+"lien": "http://www.lequotidiendupharmacien.fr/medicament-parapharmacie/zoladex-derembourse-les-pharmaciens-face-aux-inquietudes-des-patients",
+"nom": "zoladex",
+"valeur": "Zoladex déremboursé : les pharmaciens face aux inquiétudes des patients"
 }
 },
 "presse:vidal.fr": {
@@ -6681,6 +6688,125 @@
 "lien": "https://www.vidal.fr/actualites/38717-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-50-et-51.html",
 "nom": "mitomycine",
 "valeur": "Hôpital : état de disponibilité de plusieurs spécialités hospitalières (semaines 50 et 51)"
+},
+"https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html#amikacine": {
+"cle": "amikacine",
+"debut": "2026-12-17T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html",
+"nom": "amikacine",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 51)"
+},
+"https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html#betamethasone": {
+"cle": "betamethasone",
+"debut": "2026-12-17T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html",
+"nom": "betneval",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 51)"
+},
+"https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html#chlorure potassium": {
+"cle": "chlorure potassium",
+"debut": "2026-12-17T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html",
+"nom": "chlorure potassium",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 51)"
+},
+"https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html#flupentixol": {
+"cle": "flupentixol",
+"debut": "2026-12-17T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html",
+"nom": "fluanxol",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 51)"
+},
+"https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html#gentamicine": {
+"cle": "gentamicine",
+"debut": "2026-12-17T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html",
+"nom": "gentamicine",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 51)"
+},
+"https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html#hydroxychloroquine": {
+"cle": "hydroxychloroquine",
+"debut": "2026-12-17T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html",
+"nom": "plaquenil",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 51)"
+},
+"https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html#lamotrigine": {
+"cle": "lamotrigine",
+"debut": "2026-12-17T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html",
+"nom": "lamictal",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 51)"
+},
+"https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html#methylprednisolone": {
+"cle": "methylprednisolone",
+"debut": "2026-12-17T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html",
+"nom": "solumedrol",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 51)"
+},
+"https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html#ondansetron": {
+"cle": "ondansetron",
+"debut": "2026-12-17T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html",
+"nom": "zophren",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 51)"
+},
+"https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html#opium+paracetamol": {
+"cle": "opium+paracetamol",
+"debut": "2026-12-17T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html",
+"nom": "opium + paracetamol",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 51)"
+},
+"https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html#paliperidone": {
+"cle": "paliperidone",
+"debut": "2026-12-17T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html",
+"nom": "paliperidone",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 51)"
+},
+"https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html#polyoside pneumococcique serotype": {
+"cle": "polyoside pneumococcique serotype",
+"debut": "2026-12-17T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html",
+"nom": "capvaxive",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 51)"
+},
+"https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html#rifamycine": {
+"cle": "rifamycine",
+"debut": "2026-12-17T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html",
+"nom": "rifamycine",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 51)"
+},
+"https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html#risperidone": {
+"cle": "risperidone",
+"debut": "2026-12-17T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html",
+"nom": "risperidone",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 51)"
+},
+"https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html#trandolapril": {
+"cle": "trandolapril",
+"debut": "2026-12-17T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html",
+"nom": "trandolapril",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 51)"
+},
+"https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html#tropicamide": {
+"cle": "tropicamide",
+"debut": "2026-12-17T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html",
+"nom": "mydriaticum",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 51)"
+},
+"https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html#venlafaxine": {
+"cle": "venlafaxine",
+"debut": "2026-12-17T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html",
+"nom": "venlafaxine",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 51)"
 }
 },
 "regle-voisins": {
@@ -6751,7 +6877,7 @@
 },
 "61855583": {
 "cle": "adenosine",
-"nom": "ADENOSINE HIKMA 6 mg/2 mL, solution injectable",
+"nom": "ADENOSINE MEDISOL 6 mg/2 ml, solution injectable",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "61962699": {
@@ -7099,7 +7225,7 @@
 "valeur": "1"
 },
 "B05XA06": {
-"cle": "monopotassique phosphate",
+"cle": "dipotassique phosphate",
 "nom": "B05XA06",
 "valeur": "1"
 },
@@ -7926,7 +8052,7 @@
 "L03AX16": {
 "cle": "plerixafor",
 "nom": "L03AX16",
-"valeur": "2"
+"valeur": "1"
 },
 "L04AB02": {
 "cle": "infliximab",
@@ -9353,7 +9479,7 @@
 "J01MA12": {
 "cle": "levofloxacine",
 "nom": "J01MA12",
-"valeur": "7"
+"valeur": "6"
 },
 "J01MA14": {
 "cle": "moxifloxacine",
@@ -9433,11 +9559,6 @@
 "J05AB14": {
 "cle": "valganciclovir",
 "nom": "J05AB14",
-"valeur": "1"
-},
-"J05AB16": {
-"cle": "remdesivir",
-"nom": "J05AB16",
 "valeur": "1"
 },
 "J05AD01": {
@@ -10053,7 +10174,7 @@
 "N05AX12": {
 "cle": "aripiprazole",
 "nom": "N05AX12",
-"valeur": "7"
+"valeur": "8"
 },
 "N05AX13": {
 "cle": "paliperidone",

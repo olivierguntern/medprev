@@ -46,6 +46,19 @@
 "titre": "Paludisme : Lariam 250 mg en rupture de stock",
 "vu": "2026-12-05T23:15:30+01:00"
 },
+"http://www.lequotidiendupharmacien.fr/medicament-parapharmacie/zoladex-derembourse-les-pharmaciens-face-aux-inquietudes-des-patients": {
+"cles": [
+[
+"gosereline",
+"zoladex"
+]
+],
+"date": "2026-12-17T14:02:02+01:00",
+"lu": true,
+"site": "lequotidiendupharmacien.fr",
+"titre": "Zoladex déremboursé : les pharmaciens face aux inquiétudes des patients",
+"vu": "2026-12-17T18:21:15+01:00"
+},
 "https://www.ladepeche.fr/2026/12/15/decryptage-penurie-de-dermatologues-on-est-pousses-a-bout-pourquoi-le-decret-qui-limite-a-30-les-actes-esthetiques-pourrait-soulager-certains-13702899.php": {
 "cles": [],
 "date": "2026-12-15T06:31:05+01:00",
@@ -791,5 +804,82 @@
 "site": "vidal.fr",
 "titre": "Hôpital : état de disponibilité de plusieurs spécialités hospitalières (semaines 50 et 51)",
 "vu": "2026-12-16T03:28:22+01:00"
+},
+"https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html": {
+"cles": [
+[
+"amikacine",
+"amikacine"
+],
+[
+"betamethasone",
+"betneval"
+],
+[
+"chlorure potassium",
+"chlorure potassium"
+],
+[
+"flupentixol",
+"fluanxol"
+],
+[
+"gentamicine",
+"gentamicine"
+],
+[
+"hydroxychloroquine",
+"plaquenil"
+],
+[
+"lamotrigine",
+"lamictal"
+],
+[
+"methylprednisolone",
+"solumedrol"
+],
+[
+"ondansetron",
+"zophren"
+],
+[
+"opium+paracetamol",
+"opium + paracetamol"
+],
+[
+"paliperidone",
+"paliperidone"
+],
+[
+"polyoside pneumococcique serotype",
+"capvaxive"
+],
+[
+"rifamycine",
+"rifamycine"
+],
+[
+"risperidone",
+"risperidone"
+],
+[
+"trandolapril",
+"trandolapril"
+],
+[
+"tropicamide",
+"mydriaticum"
+],
+[
+"venlafaxine",
+"venlafaxine"
+]
+],
+"date": "2026-12-17T00:00:00+01:00",
+"lu": true,
+"site": "vidal.fr",
+"titre": "Disponibilité des médicaments en ville et à l’hôpital (semaine 51)",
+"vu": "2026-12-17T18:21:15+01:00"
 }
 }
