@@ -1240,14 +1240,6 @@
 "publie": "13/11/2025",
 "valeur": "Remise"
 },
-"methylphenidate-viatris-lp-comprime-a-liberation-prolongee-methylphenidate-chlorhydrate-de": {
-"cle": "methylphenidate",
-"debut": "16/06/2026",
-"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/methylphenidate-viatris-lp-comprime-a-liberation-prolongee-methylphenidate-chlorhydrate-de",
-"nom": "Méthylphénidate Viatris LP, comprimé à libération prolongée",
-"publie": "21/06/2022",
-"valeur": "Remise"
-},
 "methylprednisolone-hikma-500-mg-poudre-pour-solution-injectable-methylprednisolone-hydrogenosuccinate-sodique-de": {
 "cle": "methylprednisolone",
 "debut": "13/08/2026",
@@ -5797,6 +5789,34 @@
 "nom": "anapen",
 "valeur": "Allergies sévères : les stylos Anapen de retour dans les pharmacies"
 },
+"https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/capvaxive-des-vaccins-italiens-arrivent-en-officine#dexamfetamine": {
+"cle": "dexamfetamine",
+"debut": "2026-12-17T14:15:00+01:00",
+"lien": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/capvaxive-des-vaccins-italiens-arrivent-en-officine",
+"nom": "tentin",
+"valeur": "Capvaxive : des vaccins italiens arrivent en officine"
+},
+"https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/capvaxive-des-vaccins-italiens-arrivent-en-officine#dimesilate": {
+"cle": "dimesilate",
+"debut": "2026-12-17T14:15:00+01:00",
+"lien": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/capvaxive-des-vaccins-italiens-arrivent-en-officine",
+"nom": "xurta",
+"valeur": "Capvaxive : des vaccins italiens arrivent en officine"
+},
+"https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/capvaxive-des-vaccins-italiens-arrivent-en-officine#polyoside pneumococcique serotype": {
+"cle": "polyoside pneumococcique serotype",
+"debut": "2026-12-17T14:15:00+01:00",
+"lien": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/capvaxive-des-vaccins-italiens-arrivent-en-officine",
+"nom": "capvaxive",
+"valeur": "Capvaxive : des vaccins italiens arrivent en officine"
+},
+"https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/capvaxive-des-vaccins-italiens-arrivent-en-officine#tirzepatide": {
+"cle": "tirzepatide",
+"debut": "2026-12-17T14:15:00+01:00",
+"lien": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/capvaxive-des-vaccins-italiens-arrivent-en-officine",
+"nom": "mounjaro",
+"valeur": "Capvaxive : des vaccins italiens arrivent en officine"
+},
 "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/furosemide-trois-importations-pour-tenir-jusqua-fin-juin-2027#furosemide": {
 "cle": "furosemide",
 "debut": "2026-12-08T11:23:00+01:00",
@@ -6684,11 +6704,6 @@
 "nom": "CEZIBOE 0,25 mg, solution injectable en seringue pré-remplie",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
-"60720561": {
-"cle": "fentanyl",
-"nom": "FENTANYL VIATRIS 100 microgrammes/2 ml, solution injectable en ampoule",
-"valeur": "Manque aussi en ce moment : Belgique, Italie"
-},
 "60738303": {
 "cle": "itraconazole",
 "nom": "SPORANOX 100 mg, gélule",
@@ -7118,11 +7133,6 @@
 "nom": "C01EB18",
 "valeur": "1"
 },
-"C02KX05": {
-"cle": "riociguat",
-"nom": "C02KX05",
-"valeur": "1"
-},
 "C03DA01": {
 "cle": "spironolactone",
 "nom": "C03DA01",
@@ -7291,7 +7301,7 @@
 "C10BA06": {
 "cle": "ezetimibe+rosuvastatine",
 "nom": "C10BA06",
-"valeur": "3"
+"valeur": "4"
 },
 "C10BA10": {
 "cle": "",
@@ -7426,6 +7436,11 @@
 "G03DA04": {
 "cle": "progesterone",
 "nom": "G03DA04",
+"valeur": "1"
+},
+"G03FA04": {
+"cle": "",
+"nom": "G03FA04",
 "valeur": "1"
 },
 "G03FA17": {
@@ -7651,7 +7666,7 @@
 "J02AC01": {
 "cle": "fluconazole",
 "nom": "J02AC01",
-"valeur": "2"
+"valeur": "3"
 },
 "J02AC02": {
 "cle": "itraconazole",
@@ -7983,11 +7998,6 @@
 "nom": "M01AH05",
 "valeur": "7"
 },
-"M02AA13": {
-"cle": "ibuprofene",
-"nom": "M02AA13",
-"valeur": "1"
-},
 "M03AC09": {
 "cle": "rocuronium",
 "nom": "M03AC09",
@@ -8016,17 +8026,12 @@
 "M05BA07": {
 "cle": "risedronate",
 "nom": "M05BA07",
-"valeur": "1"
+"valeur": "2"
 },
 "M05BA08": {
 "cle": "acide zoledronique",
 "nom": "M05BA08",
 "valeur": "3"
-},
-"N01AH01": {
-"cle": "fentanyl",
-"nom": "N01AH01",
-"valeur": "1"
 },
 "N01AH06": {
 "cle": "remifentanil",
@@ -8103,11 +8108,6 @@
 "nom": "N02CC01",
 "valeur": "9"
 },
-"N02CC02": {
-"cle": "naratriptan",
-"nom": "N02CC02",
-"valeur": "1"
-},
 "N02CC03": {
 "cle": "zolmitriptan",
 "nom": "N02CC03",
@@ -8136,7 +8136,7 @@
 "N05AH04": {
 "cle": "quetiapine",
 "nom": "N05AH04",
-"valeur": "19"
+"valeur": "20"
 },
 "N05AL05": {
 "cle": "amisulpride",
@@ -8296,11 +8296,6 @@
 "R03AK14": {
 "cle": "indacaterol+mometasone",
 "nom": "R03AK14",
-"valeur": "1"
-},
-"R03AL03": {
-"cle": "umeclidinium+vilanterol",
-"nom": "R03AL03",
 "valeur": "1"
 },
 "R03BA02": {
@@ -8558,7 +8553,7 @@
 "A04AA01": {
 "cle": "ondansetron",
 "nom": "A04AA01",
-"valeur": "4"
+"valeur": "3"
 },
 "A04AA05": {
 "cle": "palonosetron",
@@ -9985,11 +9980,6 @@
 "nom": "N02CC06",
 "valeur": "1"
 },
-"N03AB02": {
-"cle": "phenytoine",
-"nom": "N03AB02",
-"valeur": "1"
-},
 "N03AG01": {
 "cle": "valproate",
 "nom": "N03AG01",
@@ -10063,7 +10053,7 @@
 "N05AX12": {
 "cle": "aripiprazole",
 "nom": "N05AX12",
-"valeur": "8"
+"valeur": "7"
 },
 "N05AX13": {
 "cle": "paliperidone",
@@ -10890,7 +10880,7 @@
 "B05BB01": {
 "cle": "bicarbonate sodium",
 "nom": "B05BB01",
-"valeur": "17"
+"valeur": "18"
 },
 "B05BB02": {
 "cle": "chlorure potassium+chlorure sodium+glucose",
@@ -11300,7 +11290,7 @@
 "C09DX01": {
 "cle": "",
 "nom": "C09DX01",
-"valeur": "3"
+"valeur": "4"
 },
 "C09DX03": {
 "cle": "",
@@ -12760,7 +12750,7 @@
 "N03AX18": {
 "cle": "lacosamide",
 "nom": "N03AX18",
-"valeur": "19"
+"valeur": "20"
 },
 "N04BC04": {
 "cle": "ropinirole",
@@ -12795,7 +12785,7 @@
 "N05AH03": {
 "cle": "olanzapine",
 "nom": "N05AH03",
-"valeur": "17"
+"valeur": "16"
 },
 "N05AH04": {
 "cle": "quetiapine",
@@ -12940,7 +12930,7 @@
 "N06AX16": {
 "cle": "venlafaxine",
 "nom": "N06AX16",
-"valeur": "15"
+"valeur": "16"
 },
 "N06AX21": {
 "cle": "duloxetine",

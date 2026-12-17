@@ -2489,3 +2489,16 @@ vu_le,source,evenement,id,cle,nom,valeur,debut,publie,lien
 2026-12-16T18:24:06+01:00,voisins:Espagne,fin,N01BA05,,N01BA05,1,,,
 2026-12-16T18:24:06+01:00,voisins:Espagne,fin,S01EC54,brimonidine+brinzolamide,S01EC54,1,,,
 2026-12-16T18:24:06+01:00,voisins:Espagne,fin,V09IX07,,V09IX07,1,,,
+2026-12-17T14:23:04+01:00,ansm,fin,methylphenidate-viatris-lp-comprime-a-liberation-prolongee-methylphenidate-chlorhydrate-de,methylphenidate,"Méthylphénidate Viatris LP, comprimé à libération prolongée",Remise,16/06/2026,21/06/2022,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/methylphenidate-viatris-lp-comprime-a-liberation-prolongee-methylphenidate-chlorhydrate-de
+2026-12-17T14:23:04+01:00,presse:lemoniteurdespharmacies.fr,debut,https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/capvaxive-des-vaccins-italiens-arrivent-en-officine#dexamfetamine,dexamfetamine,tentin,Capvaxive : des vaccins italiens arrivent en officine,2026-12-17T14:15:00+01:00,,https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/capvaxive-des-vaccins-italiens-arrivent-en-officine
+2026-12-17T14:23:04+01:00,presse:lemoniteurdespharmacies.fr,debut,https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/capvaxive-des-vaccins-italiens-arrivent-en-officine#dimesilate,dimesilate,xurta,Capvaxive : des vaccins italiens arrivent en officine,2026-12-17T14:15:00+01:00,,https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/capvaxive-des-vaccins-italiens-arrivent-en-officine
+2026-12-17T14:23:04+01:00,presse:lemoniteurdespharmacies.fr,debut,https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/capvaxive-des-vaccins-italiens-arrivent-en-officine#polyoside pneumococcique serotype,polyoside pneumococcique serotype,capvaxive,Capvaxive : des vaccins italiens arrivent en officine,2026-12-17T14:15:00+01:00,,https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/capvaxive-des-vaccins-italiens-arrivent-en-officine
+2026-12-17T14:23:04+01:00,presse:lemoniteurdespharmacies.fr,debut,https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/capvaxive-des-vaccins-italiens-arrivent-en-officine#tirzepatide,tirzepatide,mounjaro,Capvaxive : des vaccins italiens arrivent en officine,2026-12-17T14:15:00+01:00,,https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/capvaxive-des-vaccins-italiens-arrivent-en-officine
+2026-12-17T14:23:04+01:00,regle-voisins,fin,60720561,fentanyl,"FENTANYL VIATRIS 100 microgrammes/2 ml, solution injectable en ampoule","Manque aussi en ce moment : Belgique, Italie",,,
+2026-12-17T14:23:04+01:00,voisins:Belgique,fin,C02KX05,riociguat,C02KX05,1,,,
+2026-12-17T14:23:04+01:00,voisins:Belgique,debut,G03FA04,,G03FA04,1,,,
+2026-12-17T14:23:04+01:00,voisins:Belgique,fin,M02AA13,ibuprofene,M02AA13,1,,,
+2026-12-17T14:23:04+01:00,voisins:Belgique,fin,N01AH01,fentanyl,N01AH01,1,,,
+2026-12-17T14:23:04+01:00,voisins:Belgique,fin,N02CC02,naratriptan,N02CC02,1,,,
+2026-12-17T14:23:04+01:00,voisins:Belgique,fin,R03AL03,umeclidinium+vilanterol,R03AL03,1,,,
+2026-12-17T14:23:04+01:00,voisins:Espagne,fin,N03AB02,phenytoine,N03AB02,1,,,
