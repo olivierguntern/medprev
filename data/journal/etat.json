@@ -4096,6 +4096,13 @@
 "nom": "K J I Industrial Co., Ltd.",
 "valeur": "KR"
 },
+"kmpharmaceuticalcoltd|KR": {
+"cle": "",
+"debut": "2026-12-17",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "KM PHARMACEUTICAL CO., LTD.",
+"valeur": "KR"
+},
 "kolmarkoreacoltd|KR": {
 "cle": "",
 "debut": "2019-11-01",
@@ -4691,6 +4698,13 @@
 "nom": "Pax-All Manufacturing Inc",
 "valeur": "CA"
 },
+"peerpharmltd|IL": {
+"cle": "",
+"debut": "2026-12-17",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Peer Pharm Ltd.",
+"valeur": "IL"
+},
 "pekingmedicinemanufactory|?": {
 "cle": "",
 "debut": "2014-03-04",
@@ -4854,7 +4868,7 @@
 },
 "rpglifescienceslimited|IN": {
 "cle": "",
-"debut": "2013-06-11",
+"debut": "2013-06-10",
 "lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
 "nom": "RPG Life Sciences Limited",
 "valeur": "IN"

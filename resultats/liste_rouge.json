@@ -1,5 +1,5 @@
 {
-"lu": "2026-12-17T21:18:59+00:00",
+"lu": "2026-12-18T21:14:19+00:00",
 "usines": {
 "8046255canadainc|CA": {
 "adresse": "1360 louis-marchand st , beloeil, quebec canada",
@@ -1363,6 +1363,12 @@
 "date": "2013-09-04",
 "usine": "K J I Industrial Co., Ltd."
 },
+"kmpharmaceuticalcoltd|KR": {
+"adresse": "121 pyeongtaekangro268beon-gil , poseung-eup , pyeongtaek, gyeonggi korea (the republic of)",
+"code_pays": "KR",
+"date": "2026-12-17",
+"usine": "KM PHARMACEUTICAL CO., LTD."
+},
 "kolmarkoreacoltd|KR": {
 "adresse": "245 sandan-gil , jeonui-myeon , sejong, sejong korea (the republic of)",
 "code_pays": "KR",
@@ -1873,6 +1879,12 @@
 "date": "2012-02-23",
 "usine": "Pax-All Manufacturing Inc"
 },
+"peerpharmltd|IL": {
+"adresse": "17, amal , rosh ha-ayin, israel",
+"code_pays": "IL",
+"date": "2026-12-17",
+"usine": "Peer Pharm Ltd."
+},
 "pekingmedicinemanufactory|?": {
 "adresse": "unit b, 7/f, phase 1 , leader industry centre , tsuen wan, new territories hong kong sar",
 "code_pays": "?",
@@ -2012,9 +2024,9 @@
 "usine": "Ross Healthcare Inc."
 },
 "rpglifescienceslimited|IN": {
-"adresse": "plot no. 3102/a, gidc industrial estate , ankleshwar, bharuch, gujarat india",
+"adresse": "25, m.i.d.c. land, thane , thane-belapur road , navi mumbai, maharashtra india",
 "code_pays": "IN",
-"date": "2013-06-11",
+"date": "2013-06-10",
 "usine": "RPG Life Sciences Limited"
 },
 "rxhomeoprivatelimited|IN": {
@@ -2126,7 +2138,7 @@
 "usine": "Shanghai Life-Beauty Cosmetics Co., Ltd."
 },
 "shanghaino1biochemicalpharmaceuticalcoltd|CN": {
-"adresse": "1317 jianchuanlu , minhang district , shanghai, shanghai china",
+"adresse": "387 shangqiulu , shanghai, shanghai china",
 "code_pays": "CN",
 "date": "2009-09-10",
 "usine": "Shanghai No. 1 Biochemical & Pharmaceutical Co., Ltd."

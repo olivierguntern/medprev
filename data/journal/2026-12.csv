@@ -2560,3 +2560,5 @@ vu_le,source,evenement,id,cle,nom,valeur,debut,publie,lien
 2026-12-18T17:57:31+01:00,voisins:Belgique,debut,J01FA10,azithromycine,J01FA10,1,,,
 2026-12-18T17:57:31+01:00,voisins:Belgique,fin,L04AD02,tacrolimus,L04AD02,1,,,
 2026-12-18T17:57:31+01:00,voisins:Belgique,debut,N03AX14,levetiracetam,N03AX14,1,,,
+2026-12-18T22:14:42+01:00,fda-liste-rouge,debut,kmpharmaceuticalcoltd|KR,,"KM PHARMACEUTICAL CO., LTD.",KR,2026-12-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-18T22:14:42+01:00,fda-liste-rouge,debut,peerpharmltd|IL,,Peer Pharm Ltd.,IL,2026-12-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
