@@ -2551,3 +2551,12 @@ vu_le,source,evenement,id,cle,nom,valeur,debut,publie,lien
 2026-12-18T13:58:35+01:00,voisins:Espagne,debut,V08CA10,gadoxetate,V08CA10,1,,,
 2026-12-18T13:58:35+01:00,voisins:Italie,debut,C01CA26,ephedrine,C01CA26,1,,,
 2026-12-18T13:58:35+01:00,voisins:Italie,debut,C10BA10,,C10BA10,1,,,
+2026-12-18T17:57:31+01:00,ansm,debut,olanzapine-20-mg-comprime-orodispersible-olanzapine,olanzapine,"Olanzapine 20 mg, comprimé orodispersible",Rupture,09/12/2026,18/12/2026,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/olanzapine-20-mg-comprime-orodispersible-olanzapine
+2026-12-18T17:57:31+01:00,ansm,change,xarelto-1-mg-ml-granules-pour-supension-buvable-flacon-de-250-ml-rivaroxaban,rivaroxaban,"Xarelto 1 mg/mL, granulés pour supension buvable – flacon de 250 ml",Tension,19/10/2026,31/08/2026,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/xarelto-1-mg-ml-granules-pour-supension-buvable-flacon-de-250-ml-rivaroxaban
+2026-12-18T17:57:31+01:00,modele,fin,chlorpromazine,chlorpromazine,"LARGACTIL 25 mg, comprimé pelliculé",0.0532,,,
+2026-12-18T17:57:31+01:00,presse:lemoniteurdespharmacies.fr,debut,https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/venlafaxine-retour-a-la-normale-attendu-au-premier-semestre-2027#venlafaxine,venlafaxine,venlafaxine,Venlafaxine : retour à la normale attendu au premier semestre 2027,2026-12-18T16:28:00+01:00,,https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/venlafaxine-retour-a-la-normale-attendu-au-premier-semestre-2027
+2026-12-18T17:57:31+01:00,voisins:Belgique,fin,A02BC01,omeprazole,A02BC01,1,,,
+2026-12-18T17:57:31+01:00,voisins:Belgique,debut,G04CA52,dutasteride+tamsulosine,G04CA52,1,,,
+2026-12-18T17:57:31+01:00,voisins:Belgique,debut,J01FA10,azithromycine,J01FA10,1,,,
+2026-12-18T17:57:31+01:00,voisins:Belgique,fin,L04AD02,tacrolimus,L04AD02,1,,,
+2026-12-18T17:57:31+01:00,voisins:Belgique,debut,N03AX14,levetiracetam,N03AX14,1,,,

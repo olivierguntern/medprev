@@ -1560,6 +1560,14 @@
 "publie": "23/11/2026",
 "valeur": "Tension"
 },
+"olanzapine-20-mg-comprime-orodispersible-olanzapine": {
+"cle": "olanzapine",
+"debut": "09/12/2026",
+"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/olanzapine-20-mg-comprime-orodispersible-olanzapine",
+"nom": "Olanzapine 20 mg, comprimé orodispersible",
+"publie": "18/12/2026",
+"valeur": "Rupture"
+},
 "oncovin-1-mg-solution-injectable-vincristine-sulfate-de": {
 "cle": "vincristine",
 "debut": "13/08/2026",
@@ -2380,9 +2388,9 @@
 "cle": "rivaroxaban",
 "debut": "19/10/2026",
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/xarelto-1-mg-ml-granules-pour-supension-buvable-flacon-de-250-ml-rivaroxaban",
-"nom": "Xarelto 1 mg/mL, granulés pour supension buvable, flacon de 250 ml",
+"nom": "Xarelto 1 mg/mL, granulés pour supension buvable – flacon de 250 ml",
 "publie": "31/08/2026",
-"valeur": "Rupture"
+"valeur": "Tension"
 },
 "xarelto-1-mg-ml-granules-pour-suspension-buvable-flacon-de-100-ml-rivaroxaban": {
 "cle": "rivaroxaban",
@@ -5717,11 +5725,6 @@
 "nom": "BURINEX 1 mg, comprimé",
 "valeur": "0.0538"
 },
-"chlorpromazine": {
-"cle": "chlorpromazine",
-"nom": "LARGACTIL 25 mg, comprimé pelliculé",
-"valeur": "0.0532"
-},
 "dinoprostone": {
 "cle": "dinoprostone",
 "nom": "PROSTINE E2 1 mg/3 g, gel vaginal",
@@ -5858,6 +5861,13 @@
 "lien": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/nozinan-en-tension-quelles-alternatives-proposer-au-comptoir",
 "nom": "nozinan",
 "valeur": "Nozinan en tension : quelles alternatives proposer au comptoir ?"
+},
+"https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/venlafaxine-retour-a-la-normale-attendu-au-premier-semestre-2027#venlafaxine": {
+"cle": "venlafaxine",
+"debut": "2026-12-18T16:28:00+01:00",
+"lien": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/venlafaxine-retour-a-la-normale-attendu-au-premier-semestre-2027",
+"nom": "venlafaxine",
+"valeur": "Venlafaxine : retour à la normale attendu au premier semestre 2027"
 },
 "https://www.lemoniteurdespharmacies.fr/therapeutique/vigilances/malocide-daraprim-les-points-a-connaitre-en-cas-de-grossesse#pyrimethamine": {
 "cle": "pyrimethamine",
@@ -6875,7 +6885,7 @@
 },
 "61179660": {
 "cle": "fibrinogene",
-"nom": "FIBRYGA 1 g, poudre et solvant pour solution injectable/pour perfusion",
+"nom": "CLOTTAFACT 1,5 g, poudre et solvant pour solution injectable",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "61189195": {
@@ -6895,7 +6905,7 @@
 },
 "61572941": {
 "cle": "erythromycine",
-"nom": "ERYTHROCINE 1 g, poudre pour solution à diluer pour perfusion",
+"nom": "ERYTHROCINE 500 mg, poudre pour solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne"
 },
 "61740809": {
@@ -6905,7 +6915,7 @@
 },
 "61855583": {
 "cle": "adenosine",
-"nom": "ADENOSINE MEDISOL 6 mg/2 ml, solution injectable",
+"nom": "ADENOSINE HIKMA 6 mg/2 mL, solution injectable",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "61962699": {
@@ -6925,7 +6935,7 @@
 },
 "62103459": {
 "cle": "pemetrexed",
-"nom": "PEMETREXED ACCORD 25 mg/mL, solution à diluer pour perfusion",
+"nom": "PEMETREXED STRAGEN 25 mg/mL, solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "62229155": {
@@ -7065,11 +7075,6 @@
 "A01AB09": {
 "cle": "miconazole",
 "nom": "A01AB09",
-"valeur": "1"
-},
-"A02BC01": {
-"cle": "omeprazole",
-"nom": "A02BC01",
 "valeur": "1"
 },
 "A02BC02": {
@@ -7687,10 +7692,15 @@
 "nom": "G04CA04",
 "valeur": "1"
 },
+"G04CA52": {
+"cle": "dutasteride+tamsulosine",
+"nom": "G04CA52",
+"valeur": "1"
+},
 "G04CA53": {
 "cle": "solifenacine+tamsulosine",
 "nom": "G04CA53",
-"valeur": "3"
+"valeur": "4"
 },
 "G04CB01": {
 "cle": "finasteride",
@@ -7807,6 +7817,11 @@
 "nom": "J01FA01",
 "valeur": "2"
 },
+"J01FA10": {
+"cle": "azithromycine",
+"nom": "J01FA10",
+"valeur": "1"
+},
 "J01FF01": {
 "cle": "clindamycine",
 "nom": "J01FF01",
@@ -7815,7 +7830,7 @@
 "J01MA02": {
 "cle": "ciprofloxacine",
 "nom": "J01MA02",
-"valeur": "2"
+"valeur": "3"
 },
 "J01MA14": {
 "cle": "moxifloxacine",
@@ -7840,12 +7855,12 @@
 "J02AC01": {
 "cle": "fluconazole",
 "nom": "J02AC01",
-"valeur": "3"
+"valeur": "4"
 },
 "J02AC02": {
 "cle": "itraconazole",
 "nom": "J02AC02",
-"valeur": "2"
+"valeur": "3"
 },
 "J02AC03": {
 "cle": "voriconazole",
@@ -8075,7 +8090,7 @@
 "L02BG04": {
 "cle": "letrozole",
 "nom": "L02BG04",
-"valeur": "4"
+"valeur": "3"
 },
 "L02BX03": {
 "cle": "abiraterone",
@@ -8127,11 +8142,6 @@
 "nom": "L04AC10",
 "valeur": "2"
 },
-"L04AD02": {
-"cle": "tacrolimus",
-"nom": "L04AD02",
-"valeur": "1"
-},
 "L04AX03": {
 "cle": "methotrexate",
 "nom": "L04AX03",
@@ -8170,7 +8180,7 @@
 "M01AH05": {
 "cle": "etoricoxib",
 "nom": "M01AH05",
-"valeur": "7"
+"valeur": "8"
 },
 "M03AC09": {
 "cle": "rocuronium",
@@ -8292,6 +8302,11 @@
 "nom": "N03AX11",
 "valeur": "1"
 },
+"N03AX14": {
+"cle": "levetiracetam",
+"nom": "N03AX14",
+"valeur": "1"
+},
 "N04BD02": {
 "cle": "rasagiline",
 "nom": "N04BD02",
@@ -8360,7 +8375,7 @@
 "N06AB04": {
 "cle": "citalopram",
 "nom": "N06AB04",
-"valeur": "1"
+"valeur": "2"
 },
 "N06AB05": {
 "cle": "paroxetine",
@@ -8370,7 +8385,7 @@
 "N06AB06": {
 "cle": "sertraline",
 "nom": "N06AB06",
-"valeur": "5"
+"valeur": "7"
 },
 "N06AB08": {
 "cle": "fluvoxamine",
@@ -8380,12 +8395,12 @@
 "N06AB10": {
 "cle": "escitalopram",
 "nom": "N06AB10",
-"valeur": "3"
+"valeur": "5"
 },
 "N06AX11": {
 "cle": "mirtazapine",
 "nom": "N06AX11",
-"valeur": "4"
+"valeur": "3"
 },
 "N06AX12": {
 "cle": "",
@@ -8505,7 +8520,7 @@
 "R06AE09": {
 "cle": "levocetirizine",
 "nom": "R06AE09",
-"valeur": "3"
+"valeur": "4"
 },
 "R06AX13": {
 "cle": "loratadine",
@@ -8867,7 +8882,7 @@
 "B01AC06": {
 "cle": "acide acetylsalicylique",
 "nom": "B01AC06",
-"valeur": "2"
+"valeur": "1"
 },
 "B01AC23": {
 "cle": "",
@@ -8922,7 +8937,7 @@
 "B03XA01": {
 "cle": "epoetine alfa",
 "nom": "B03XA01",
-"valeur": "9"
+"valeur": "8"
 },
 "B05AA01": {
 "cle": "albumine",
@@ -9162,7 +9177,7 @@
 "C09DX03": {
 "cle": "",
 "nom": "C09DX03",
-"valeur": "6"
+"valeur": "5"
 },
 "C09XA02": {
 "cle": "",
@@ -10182,7 +10197,7 @@
 "N03AX14": {
 "cle": "levetiracetam",
 "nom": "N03AX14",
-"valeur": "4"
+"valeur": "3"
 },
 "N03AX15": {
 "cle": "zonisamide",
