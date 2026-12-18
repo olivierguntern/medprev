@@ -5724,7 +5724,7 @@
 },
 "dinoprostone": {
 "cle": "dinoprostone",
-"nom": "PROSTINE E2 2 mg/3 g, gel vaginal",
+"nom": "PROSTINE E2 1 mg/3 g, gel vaginal",
 "valeur": "0.0521"
 },
 "gentamicine": {
@@ -5816,6 +5816,34 @@
 "lien": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/capvaxive-des-vaccins-italiens-arrivent-en-officine",
 "nom": "mounjaro",
 "valeur": "Capvaxive : des vaccins italiens arrivent en officine"
+},
+"https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/furosemide-pas-de-retour-a-la-normale-avant-fin-juin-2027#dexamfetamine": {
+"cle": "dexamfetamine",
+"debut": "2026-12-18T13:27:00+01:00",
+"lien": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/furosemide-pas-de-retour-a-la-normale-avant-fin-juin-2027",
+"nom": "tentin",
+"valeur": "Furosémide : pas de retour à la normale avant fin juin 2027"
+},
+"https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/furosemide-pas-de-retour-a-la-normale-avant-fin-juin-2027#dimesilate": {
+"cle": "dimesilate",
+"debut": "2026-12-18T13:27:00+01:00",
+"lien": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/furosemide-pas-de-retour-a-la-normale-avant-fin-juin-2027",
+"nom": "xurta",
+"valeur": "Furosémide : pas de retour à la normale avant fin juin 2027"
+},
+"https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/furosemide-pas-de-retour-a-la-normale-avant-fin-juin-2027#furosemide": {
+"cle": "furosemide",
+"debut": "2026-12-18T13:27:00+01:00",
+"lien": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/furosemide-pas-de-retour-a-la-normale-avant-fin-juin-2027",
+"nom": "furosemide",
+"valeur": "Furosémide : pas de retour à la normale avant fin juin 2027"
+},
+"https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/furosemide-pas-de-retour-a-la-normale-avant-fin-juin-2027#tirzepatide": {
+"cle": "tirzepatide",
+"debut": "2026-12-18T13:27:00+01:00",
+"lien": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/furosemide-pas-de-retour-a-la-normale-avant-fin-juin-2027",
+"nom": "mounjaro",
+"valeur": "Furosémide : pas de retour à la normale avant fin juin 2027"
 },
 "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/furosemide-trois-importations-pour-tenir-jusqua-fin-juin-2027#furosemide": {
 "cle": "furosemide",
@@ -6847,7 +6875,7 @@
 },
 "61179660": {
 "cle": "fibrinogene",
-"nom": "CLOTTAFACT 1,5 g, poudre et solvant pour solution injectable",
+"nom": "FIBRYGA 1 g, poudre et solvant pour solution injectable/pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "61189195": {
@@ -6867,7 +6895,7 @@
 },
 "61572941": {
 "cle": "erythromycine",
-"nom": "ERYTHROCINE 500 mg, poudre pour solution à diluer pour perfusion",
+"nom": "ERYTHROCINE 1 g, poudre pour solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne"
 },
 "61740809": {
@@ -6910,9 +6938,14 @@
 "nom": "ENGERIX B 20 microgrammes/1 mL, suspension injectable en seringue préremplie. Vaccin de l'hépatite B (ADNr), (adsorbé) (VHB)",
 "valeur": "Manque aussi en ce moment : Belgique, Italie"
 },
+"62409751": {
+"cle": "gadobutrol",
+"nom": "GADOVIST 1,0 mmol/mL, solution injectable en seringue préremplie",
+"valeur": "Manque aussi en ce moment : Espagne, Italie"
+},
 "62789435": {
 "cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
-"nom": "VINTENE, solution injectable pour perfusion",
+"nom": "PRIMENE 10 %, solution injectable pour perfusion",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "62823503": {
@@ -6973,7 +7006,17 @@
 "67179877": {
 "cle": "solifenacine+tamsulosine",
 "nom": "VECALMYS 6 mg/0,4 mg, comprimé à libération modifiée",
-"valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
+"valeur": "Manque aussi en ce moment : Belgique, Italie"
+},
+"67439093": {
+"cle": "binimetinib",
+"nom": "MEKTOVI 45 mg, comprimé pelliculé",
+"valeur": "Manque aussi en ce moment : Belgique, Espagne"
+},
+"68377082": {
+"cle": "gonadotrophine",
+"nom": "GONADOTROPHINE CHORIONIQUE IBSA 5000 UI, poudre et solvant pour solution injectable",
+"valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "69088419": {
 "cle": "acide fusidique",
@@ -7067,7 +7110,7 @@
 "A06AC01": {
 "cle": "ispaghul+ispaghul+tegument",
 "nom": "A06AC01",
-"valeur": "1"
+"valeur": "2"
 },
 "A06AD15": {
 "cle": "macrogol",
@@ -7118,11 +7161,6 @@
 "cle": "avalglucosidase",
 "nom": "A16AB22",
 "valeur": "2"
-},
-"A16AX04": {
-"cle": "nitisinone",
-"nom": "A16AX04",
-"valeur": "1"
 },
 "B01AC04": {
 "cle": "clopidogrel",
@@ -7184,6 +7222,11 @@
 "nom": "B02BD02",
 "valeur": "1"
 },
+"B02BD04": {
+"cle": "albutrepenonacog",
+"nom": "B02BD04",
+"valeur": "3"
+},
 "B02BD08": {
 "cle": "eptacog",
 "nom": "B02BD08",
@@ -7225,7 +7268,7 @@
 "valeur": "1"
 },
 "B05XA06": {
-"cle": "dipotassique phosphate",
+"cle": "monopotassique phosphate",
 "nom": "B05XA06",
 "valeur": "1"
 },
@@ -7527,12 +7570,12 @@
 "G03AA12": {
 "cle": "",
 "nom": "G03AA12",
-"valeur": "1"
+"valeur": "2"
 },
 "G03AA18": {
 "cle": "",
 "nom": "G03AA18",
-"valeur": "1"
+"valeur": "2"
 },
 "G03AC10": {
 "cle": "",
@@ -7594,6 +7637,11 @@
 "nom": "G03GB02",
 "valeur": "1"
 },
+"G03HB01": {
+"cle": "",
+"nom": "G03HB01",
+"valeur": "1"
+},
 "G04BD06": {
 "cle": "",
 "nom": "G04BD06",
@@ -7642,7 +7690,7 @@
 "G04CA53": {
 "cle": "solifenacine+tamsulosine",
 "nom": "G04CA53",
-"valeur": "4"
+"valeur": "3"
 },
 "G04CB01": {
 "cle": "finasteride",
@@ -8159,11 +8207,6 @@
 "nom": "M05BA08",
 "valeur": "3"
 },
-"N01AH06": {
-"cle": "remifentanil",
-"nom": "N01AH06",
-"valeur": "1"
-},
 "N01AX07": {
 "cle": "etomidate",
 "nom": "N01AX07",
@@ -8227,12 +8270,12 @@
 "N02BF02": {
 "cle": "pregabaline",
 "nom": "N02BF02",
-"valeur": "5"
+"valeur": "6"
 },
 "N02CC01": {
 "cle": "sumatriptan",
 "nom": "N02CC01",
-"valeur": "9"
+"valeur": "10"
 },
 "N02CC03": {
 "cle": "zolmitriptan",
@@ -8352,7 +8395,7 @@
 "N06AX16": {
 "cle": "venlafaxine",
 "nom": "N06AX16",
-"valeur": "7"
+"valeur": "8"
 },
 "N06AX21": {
 "cle": "duloxetine",
@@ -8392,7 +8435,7 @@
 "N07CA01": {
 "cle": "betahistine",
 "nom": "N07CA01",
-"valeur": "3"
+"valeur": "2"
 },
 "P01AX06": {
 "cle": "atovaquone",
@@ -8407,11 +8450,6 @@
 "R01AD59": {
 "cle": "mometasone+olopatadine",
 "nom": "R01AD59",
-"valeur": "1"
-},
-"R01BA52": {
-"cle": "",
-"nom": "R01BA52",
 "valeur": "1"
 },
 "R03AK10": {
@@ -8587,7 +8625,7 @@
 "V08AB05": {
 "cle": "iopromide",
 "nom": "V08AB05",
-"valeur": "1"
+"valeur": "3"
 },
 "V08AB07": {
 "cle": "ioversol",
@@ -8650,6 +8688,11 @@
 "cle": "omeprazole",
 "nom": "A02BC01",
 "valeur": "3"
+},
+"A02BC02": {
+"cle": "pantoprazole",
+"nom": "A02BC02",
+"valeur": "1"
 },
 "A02BC03": {
 "cle": "lansoprazole",
@@ -8766,11 +8809,6 @@
 "nom": "A10BD08",
 "valeur": "4"
 },
-"A10BF01": {
-"cle": "acarbose",
-"nom": "A10BF01",
-"valeur": "1"
-},
 "A10BH01": {
 "cle": "sitagliptine",
 "nom": "A10BH01",
@@ -8831,6 +8869,11 @@
 "nom": "B01AC06",
 "valeur": "2"
 },
+"B01AC23": {
+"cle": "",
+"nom": "B01AC23",
+"valeur": "1"
+},
 "B01AC24": {
 "cle": "ticagrelor",
 "nom": "B01AC24",
@@ -8879,7 +8922,7 @@
 "B03XA01": {
 "cle": "epoetine alfa",
 "nom": "B03XA01",
-"valeur": "7"
+"valeur": "9"
 },
 "B05AA01": {
 "cle": "albumine",
@@ -8887,7 +8930,7 @@
 "valeur": "1"
 },
 "B05BA01": {
-"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
+"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "3"
 },
@@ -8991,6 +9034,11 @@
 "nom": "C05AA01",
 "valeur": "1"
 },
+"C05AD03": {
+"cle": "",
+"nom": "C05AD03",
+"valeur": "1"
+},
 "C07AA05": {
 "cle": "propranolol",
 "nom": "C07AA05",
@@ -9004,11 +9052,6 @@
 "C07AB09": {
 "cle": "esmolol",
 "nom": "C07AB09",
-"valeur": "1"
-},
-"C07AG02": {
-"cle": "carvedilol",
-"nom": "C07AG02",
 "valeur": "1"
 },
 "C08CA06": {
@@ -9064,7 +9107,7 @@
 "C09CA06": {
 "cle": "candesartan",
 "nom": "C09CA06",
-"valeur": "8"
+"valeur": "7"
 },
 "C09CA07": {
 "cle": "telmisartan",
@@ -9139,7 +9182,7 @@
 "C10AA05": {
 "cle": "atorvastatine",
 "nom": "C10AA05",
-"valeur": "2"
+"valeur": "3"
 },
 "C10AA07": {
 "cle": "rosuvastatine",
@@ -9195,6 +9238,11 @@
 "cle": "terbinafine",
 "nom": "D01AE15",
 "valeur": "2"
+},
+"D01BA02": {
+"cle": "terbinafine",
+"nom": "D01BA02",
+"valeur": "1"
 },
 "D03BA03": {
 "cle": "",
@@ -9306,6 +9354,11 @@
 "nom": "G03FA04",
 "valeur": "2"
 },
+"G03GA01": {
+"cle": "gonadotrophine",
+"nom": "G03GA01",
+"valeur": "1"
+},
 "G03XC02": {
 "cle": "",
 "nom": "G03XC02",
@@ -9340,11 +9393,6 @@
 "cle": "tadalafil",
 "nom": "G04BE08",
 "valeur": "5"
-},
-"G04CA53": {
-"cle": "solifenacine+tamsulosine",
-"nom": "G04CA53",
-"valeur": "1"
 },
 "H01AC01": {
 "cle": "somatropine",
@@ -9479,7 +9527,7 @@
 "J01MA12": {
 "cle": "levofloxacine",
 "nom": "J01MA12",
-"valeur": "6"
+"valeur": "7"
 },
 "J01MA14": {
 "cle": "moxifloxacine",
@@ -9489,7 +9537,7 @@
 "J01XA02": {
 "cle": "teicoplanine",
 "nom": "J01XA02",
-"valeur": "2"
+"valeur": "3"
 },
 "J01XD01": {
 "cle": "metronidazole",
@@ -9761,9 +9809,19 @@
 "nom": "L01EB02",
 "valeur": "2"
 },
+"L01EC01": {
+"cle": "vemurafenib",
+"nom": "L01EC01",
+"valeur": "1"
+},
 "L01EC03": {
 "cle": "encorafenib",
 "nom": "L01EC03",
+"valeur": "1"
+},
+"L01EE03": {
+"cle": "binimetinib",
+"nom": "L01EE03",
 "valeur": "1"
 },
 "L01EF02": {
@@ -9789,7 +9847,7 @@
 "L01EX01": {
 "cle": "sunitinib",
 "nom": "L01EX01",
-"valeur": "1"
+"valeur": "2"
 },
 "L01EX03": {
 "cle": "pazopanib",
@@ -9839,7 +9897,7 @@
 "L01XX35": {
 "cle": "anagrelide",
 "nom": "L01XX35",
-"valeur": "2"
+"valeur": "1"
 },
 "L02AE01": {
 "cle": "",
@@ -9875,6 +9933,11 @@
 "cle": "filgrastim",
 "nom": "L03AA02",
 "valeur": "2"
+},
+"L03AA13": {
+"cle": "pegfilgrastim",
+"nom": "L03AA13",
+"valeur": "1"
 },
 "L03AB03": {
 "cle": "interferon gamma",
@@ -9930,6 +9993,11 @@
 "cle": "fingolimod",
 "nom": "L04AE01",
 "valeur": "6"
+},
+"L04AX03": {
+"cle": "methotrexate",
+"nom": "L04AX03",
+"valeur": "1"
 },
 "L04AX04": {
 "cle": "lenalidomide",
@@ -10049,7 +10117,7 @@
 "N02AA55": {
 "cle": "naloxone+oxycodone",
 "nom": "N02AA55",
-"valeur": "2"
+"valeur": "1"
 },
 "N02AE01": {
 "cle": "buprenorphine",
@@ -10294,7 +10362,7 @@
 "N06DA02": {
 "cle": "donepezil",
 "nom": "N06DA02",
-"valeur": "5"
+"valeur": "6"
 },
 "N06DA03": {
 "cle": "rivastigmine",
@@ -10559,6 +10627,16 @@
 "V08BA01": {
 "cle": "baryum",
 "nom": "V08BA01",
+"valeur": "1"
+},
+"V08CA09": {
+"cle": "gadobutrol",
+"nom": "V08CA09",
+"valeur": "1"
+},
+"V08CA10": {
+"cle": "gadoxetate",
+"nom": "V08CA10",
 "valeur": "1"
 },
 "V08CA12": {
@@ -10984,7 +11062,7 @@
 "valeur": "2"
 },
 "B05BA01": {
-"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
+"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "4"
 },
@@ -11097,6 +11175,11 @@
 "cle": "adrenaline",
 "nom": "C01CA24",
 "valeur": "2"
+},
+"C01CA26": {
+"cle": "ephedrine",
+"nom": "C01CA26",
+"valeur": "1"
 },
 "C01CX08": {
 "cle": "levosimendan",
@@ -11487,6 +11570,11 @@
 "cle": "ezetimibe+rosuvastatine",
 "nom": "C10BA06",
 "valeur": "3"
+},
+"C10BA10": {
+"cle": "",
+"nom": "C10BA10",
+"valeur": "1"
 },
 "C10BX05": {
 "cle": "",
