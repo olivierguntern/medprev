@@ -1,5 +1,5 @@
 {
-"lu": "2026-12-18T21:14:19+00:00",
+"lu": "2026-12-19T20:20:42+00:00",
 "usines": {
 "8046255canadainc|CA": {
 "adresse": "1360 louis-marchand st , beloeil, quebec canada",
@@ -1837,12 +1837,6 @@
 "date": "2024-10-01",
 "usine": "Originitalia SRL"
 },
-"outinfuturescorp|KR": {
-"adresse": "154 gieopdosi 1-ro , daesowon-myeon , chungju, chungcheongbuk korea (the republic of)",
-"code_pays": "KR",
-"date": "2024-08-29",
-"usine": "Outin Futures Corp"
-},
 "oxygendevelopmentcoltd|KR": {
 "adresse": "309 gieopdanji-ro , wongong-myeon , anseong, gyeonggi korea (the republic of)",
 "code_pays": "KR",
@@ -2138,7 +2132,7 @@
 "usine": "Shanghai Life-Beauty Cosmetics Co., Ltd."
 },
 "shanghaino1biochemicalpharmaceuticalcoltd|CN": {
-"adresse": "387 shangqiulu , shanghai, shanghai china",
+"adresse": "1317 jianchuanlu , minhang district , shanghai, shanghai china",
 "code_pays": "CN",
 "date": "2009-09-10",
 "usine": "Shanghai No. 1 Biochemical & Pharmaceutical Co., Ltd."
