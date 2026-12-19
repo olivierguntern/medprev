@@ -2562,3 +2562,6 @@ vu_le,source,evenement,id,cle,nom,valeur,debut,publie,lien
 2026-12-18T17:57:31+01:00,voisins:Belgique,debut,N03AX14,levetiracetam,N03AX14,1,,,
 2026-12-18T22:14:42+01:00,fda-liste-rouge,debut,kmpharmaceuticalcoltd|KR,,"KM PHARMACEUTICAL CO., LTD.",KR,2026-12-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
 2026-12-18T22:14:42+01:00,fda-liste-rouge,debut,peerpharmltd|IL,,Peer Pharm Ltd.,IL,2026-12-17,,https://www.accessdata.fda.gov/cms_ia/importalert_189.html
+2026-12-19T13:28:13+01:00,voisins:Belgique,fin,D11AH01,tacrolimus,D11AH01,1,,,
+2026-12-19T13:28:13+01:00,voisins:Belgique,fin,N05BA06,lorazepam,N05BA06,1,,,
+2026-12-19T13:28:13+01:00,voisins:Italie,fin,S02AA15,,S02AA15,1,,,
