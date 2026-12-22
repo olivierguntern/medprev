@@ -2807,3 +2807,15 @@ vu_le,source,evenement,id,cle,nom,valeur,debut,publie,lien
 2026-12-22T15:19:07+01:00,voisins:Belgique,fin,R03CC02,salbutamol,R03CC02,1,,,
 2026-12-22T15:19:07+01:00,voisins:Espagne,fin,L01BB06,clofarabine,L01BB06,1,,,
 2026-12-22T15:19:07+01:00,voisins:Italie,debut,J01FA01,erythromycine,J01FA01,2,,,
+2026-12-22T19:18:47+01:00,ansm,debut,specialites-a-base-de-bosentan-monohydrate-62-5-mg-bosentan-monohydrate,bosentan,"Spécialités à base de bosentan monohydraté 62,5 mg",Tension,,22/12/2026,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-bosentan-monohydrate-62-5-mg-bosentan-monohydrate
+2026-12-22T19:18:47+01:00,modele,debut,gentamicine,gentamicine,"GENTAMICINE PANPHARMA 40 mg, solution injectable",0.0514,,,
+2026-12-22T19:18:47+01:00,modele,debut,insuline glargine,insuline glargine,"TOUJEO 300 unités/ml DoubleStar, solution injectable en stylo prérempli",0.0502,,,
+2026-12-22T19:18:47+01:00,modele,debut,linezolide,linezolide,"ZYVOXID 100 mg/5 ml, granulés pour suspension buvable",0.0523,,,
+2026-12-22T19:18:47+01:00,presse:francebleu.fr,debut,https://www.ici.fr/provence-alpes-cote-d-azur/var-83/cancer-du-pancreas-la-varoise-valerie-paecht-porte-plainte-contre-le-gouvernement-pour-acceder-a-un-nouveau-traitement-6322335?at_medium=lien_RSS&at_locale=56#pancreas,pancreas,pancreas,Cancer du pancréas : la Varoise Valérie Paecht porte plainte contre le gouvernement pour accéder à un nouveau traitement,2026-12-22T16:25:06+01:00,,https://www.ici.fr/provence-alpes-cote-d-azur/var-83/cancer-du-pancreas-la-varoise-valerie-paecht-porte-plainte-contre-le-gouvernement-pour-acceder-a-un-nouveau-traitement-6322335?at_medium=lien_RSS&at_locale=56
+2026-12-22T19:18:47+01:00,voisins:Belgique,debut,S01XA19,,S01XA19,1,,,
+2026-12-22T19:18:47+01:00,voisins:Espagne,fin,C08CA13,lercanidipine,C08CA13,1,,,
+2026-12-22T19:18:47+01:00,voisins:Espagne,fin,C09DB02,amlodipine+olmesartan,C09DB02,1,,,
+2026-12-22T19:18:47+01:00,voisins:Espagne,fin,G03FA04,,G03FA04,2,,,
+2026-12-22T19:18:47+01:00,voisins:Espagne,debut,G04CA04,silodosine,G04CA04,1,,,
+2026-12-22T19:18:47+01:00,voisins:Espagne,fin,J01CA04,amoxicilline,J01CA04,1,,,
+2026-12-22T19:18:47+01:00,voisins:Espagne,debut,L04AD01,ciclosporine,L04AD01,1,,,

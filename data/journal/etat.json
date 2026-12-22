@@ -1984,6 +1984,14 @@
 "publie": "04/12/2024",
 "valeur": "Tension"
 },
+"specialites-a-base-de-bosentan-monohydrate-62-5-mg-bosentan-monohydrate": {
+"cle": "bosentan",
+"debut": "",
+"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-bosentan-monohydrate-62-5-mg-bosentan-monohydrate",
+"nom": "Spécialités à base de bosentan monohydraté 62,5 mg",
+"publie": "22/12/2026",
+"valeur": "Tension"
+},
 "specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine": {
 "cle": "fluoxetine",
 "debut": "22/12/2026",
@@ -2122,7 +2130,7 @@
 },
 "teralithe-lp-400-mg-comprime-secable-a-liberation-prolongee-lithium-carbonate-de": {
 "cle": "lithium",
-"debut": "10/08/2026",
+"debut": "",
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/teralithe-lp-400-mg-comprime-secable-a-liberation-prolongee-lithium-carbonate-de",
 "nom": "Téralithe LP 400 mg, comprimé sécable à libération prolongée",
 "publie": "14/08/2026",
@@ -5717,7 +5725,7 @@
 "bromocriptine": {
 "cle": "bromocriptine",
 "nom": "PARLODEL 2,5 mg, comprimé sécable",
-"valeur": "0.0509"
+"valeur": "0.0531"
 },
 "bumetanide": {
 "cle": "bumetanide",
@@ -5729,10 +5737,25 @@
 "nom": "PROSTINE E2 2 mg/3 g, gel vaginal",
 "valeur": "0.0521"
 },
+"gentamicine": {
+"cle": "gentamicine",
+"nom": "GENTAMICINE PANPHARMA 40 mg, solution injectable",
+"valeur": "0.0514"
+},
+"insuline glargine": {
+"cle": "insuline glargine",
+"nom": "TOUJEO 300 unités/ml DoubleStar, solution injectable en stylo prérempli",
+"valeur": "0.0502"
+},
+"linezolide": {
+"cle": "linezolide",
+"nom": "ZYVOXID 100 mg/5 ml, granulés pour suspension buvable",
+"valeur": "0.0523"
+},
 "nifedipine": {
 "cle": "nifedipine",
 "nom": "NIFEDIPINE VIATRIS L.P. 30 mg, comprimé pelliculé à libération prolongée",
-"valeur": "0.0527"
+"valeur": "0.0540"
 },
 "riociguat": {
 "cle": "riociguat",
@@ -5742,12 +5765,21 @@
 "ropinirole": {
 "cle": "ropinirole",
 "nom": "ROPINIROLE TEVA LP 2 mg, comprimé à libération prolongée",
-"valeur": "0.0541"
+"valeur": "0.0562"
 },
 "sotatercept": {
 "cle": "sotatercept",
 "nom": "WINREVAIR 45 mg, poudre et solvant pour solution injectable",
-"valeur": "0.0543"
+"valeur": "0.0558"
+}
+},
+"presse:francebleu.fr": {
+"https://www.ici.fr/provence-alpes-cote-d-azur/var-83/cancer-du-pancreas-la-varoise-valerie-paecht-porte-plainte-contre-le-gouvernement-pour-acceder-a-un-nouveau-traitement-6322335?at_medium=lien_RSS&at_locale=56#pancreas": {
+"cle": "pancreas",
+"debut": "2026-12-22T16:25:06+01:00",
+"lien": "https://www.ici.fr/provence-alpes-cote-d-azur/var-83/cancer-du-pancreas-la-varoise-valerie-paecht-porte-plainte-contre-le-gouvernement-pour-acceder-a-un-nouveau-traitement-6322335?at_medium=lien_RSS&at_locale=56",
+"nom": "pancreas",
+"valeur": "Cancer du pancréas : la Varoise Valérie Paecht porte plainte contre le gouvernement pour accéder à un nouveau traitement"
 }
 },
 "presse:ladepeche.fr": {
@@ -6886,7 +6918,7 @@
 },
 "61179660": {
 "cle": "fibrinogene",
-"nom": "CLOTTAFACT 1,5 g, poudre et solvant pour solution injectable",
+"nom": "FIBRYGA 1 g, poudre et solvant pour solution injectable/pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "61189195": {
@@ -6916,7 +6948,7 @@
 },
 "61855583": {
 "cle": "adenosine",
-"nom": "ADENOSINE MEDISOL 6 mg/2 ml, solution injectable",
+"nom": "ADENOSINE HIKMA 6 mg/2 mL, solution injectable",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "61962699": {
@@ -6936,7 +6968,7 @@
 },
 "62103459": {
 "cle": "pemetrexed",
-"nom": "PEMETREXED STRAGEN 25 mg/mL, solution à diluer pour perfusion",
+"nom": "PEMETREXED ACCORD 25 mg/mL, solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "62229155": {
@@ -7121,7 +7153,7 @@
 "A06AD65": {
 "cle": "bicarbonate sodium+chlorure potassium+chlorure sodium+macrogol",
 "nom": "A06AD65",
-"valeur": "5"
+"valeur": "4"
 },
 "A06AG01": {
 "cle": "",
@@ -7431,7 +7463,7 @@
 "C09DB02": {
 "cle": "amlodipine+olmesartan",
 "nom": "C09DB02",
-"valeur": "7"
+"valeur": "8"
 },
 "C09DX01": {
 "cle": "",
@@ -7481,7 +7513,7 @@
 "C10BA02": {
 "cle": "ezetimibe+simvastatine",
 "nom": "C10BA02",
-"valeur": "5"
+"valeur": "6"
 },
 "C10BA05": {
 "cle": "atorvastatine+ezetimibe",
@@ -8031,7 +8063,7 @@
 "L01DB01": {
 "cle": "doxorubicine",
 "nom": "L01DB01",
-"valeur": "2"
+"valeur": "3"
 },
 "L01DB03": {
 "cle": "epirubicine",
@@ -8271,7 +8303,7 @@
 "N02AX02": {
 "cle": "tramadol",
 "nom": "N02AX02",
-"valeur": "2"
+"valeur": "4"
 },
 "N02BA01": {
 "cle": "acide acetylsalicylique",
@@ -8593,6 +8625,11 @@
 "nom": "S01JA01",
 "valeur": "2"
 },
+"S01XA19": {
+"cle": "",
+"nom": "S01XA19",
+"valeur": "1"
+},
 "V03AB06": {
 "cle": "",
 "nom": "V03AB06",
@@ -8728,7 +8765,7 @@
 "A03FA01": {
 "cle": "metoclopramide",
 "nom": "A03FA01",
-"valeur": "5"
+"valeur": "6"
 },
 "A03FA03": {
 "cle": "domperidone",
@@ -8908,7 +8945,7 @@
 "B01AF01": {
 "cle": "rivaroxaban",
 "nom": "B01AF01",
-"valeur": "1"
+"valeur": "3"
 },
 "B01AF02": {
 "cle": "apixaban",
@@ -9090,11 +9127,6 @@
 "nom": "C08CA12",
 "valeur": "1"
 },
-"C08CA13": {
-"cle": "lercanidipine",
-"nom": "C08CA13",
-"valeur": "1"
-},
 "C08DB01": {
 "cle": "diltiazem",
 "nom": "C08DB01",
@@ -9173,11 +9205,6 @@
 "C09DB01": {
 "cle": "amlodipine+valsartan",
 "nom": "C09DB01",
-"valeur": "1"
-},
-"C09DB02": {
-"cle": "amlodipine+olmesartan",
-"nom": "C09DB02",
 "valeur": "1"
 },
 "C09DB05": {
@@ -9368,17 +9395,12 @@
 "G03CA03": {
 "cle": "estradiol",
 "nom": "G03CA03",
-"valeur": "12"
+"valeur": "13"
 },
 "G03DA02": {
 "cle": "",
 "nom": "G03DA02",
 "valeur": "1"
-},
-"G03FA04": {
-"cle": "",
-"nom": "G03FA04",
-"valeur": "2"
 },
 "G03GA01": {
 "cle": "gonadotrophine",
@@ -9418,7 +9440,12 @@
 "G04BE08": {
 "cle": "tadalafil",
 "nom": "G04BE08",
-"valeur": "4"
+"valeur": "5"
+},
+"G04CA04": {
+"cle": "silodosine",
+"nom": "G04CA04",
+"valeur": "1"
 },
 "H01AC01": {
 "cle": "somatropine",
@@ -9469,11 +9496,6 @@
 "cle": "tigecycline",
 "nom": "J01AA12",
 "valeur": "2"
-},
-"J01CA04": {
-"cle": "amoxicilline",
-"nom": "J01CA04",
-"valeur": "1"
 },
 "J01CR02": {
 "cle": "amoxicilline+clavulanate",
@@ -9793,7 +9815,7 @@
 "L01CD02": {
 "cle": "docetaxel",
 "nom": "L01CD02",
-"valeur": "3"
+"valeur": "4"
 },
 "L01CX01": {
 "cle": "trabectedine",
@@ -9953,7 +9975,7 @@
 "L03AA02": {
 "cle": "filgrastim",
 "nom": "L03AA02",
-"valeur": "2"
+"valeur": "3"
 },
 "L03AA13": {
 "cle": "pegfilgrastim",
@@ -10003,6 +10025,11 @@
 "L04AC07": {
 "cle": "tocilizumab",
 "nom": "L04AC07",
+"valeur": "1"
+},
+"L04AD01": {
+"cle": "ciclosporine",
+"nom": "L04AD01",
 "valeur": "1"
 },
 "L04AD02": {
@@ -10153,7 +10180,7 @@
 "N02BA01": {
 "cle": "acide acetylsalicylique",
 "nom": "N02BA01",
-"valeur": "1"
+"valeur": "2"
 },
 "N02BE01": {
 "cle": "paracetamol",
@@ -10263,7 +10290,7 @@
 "N05AX12": {
 "cle": "aripiprazole",
 "nom": "N05AX12",
-"valeur": "9"
+"valeur": "8"
 },
 "N05AX13": {
 "cle": "paliperidone",
@@ -10338,7 +10365,7 @@
 "N06AB05": {
 "cle": "paroxetine",
 "nom": "N06AB05",
-"valeur": "3"
+"valeur": "2"
 },
 "N06AB06": {
 "cle": "sertraline",
