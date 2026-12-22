@@ -2799,3 +2799,11 @@ vu_le,source,evenement,id,cle,nom,valeur,debut,publie,lien
 2026-12-21T21:30:57+01:00,voisins:Espagne,debut,V03AN01,oxygene,V03AN01,1,,,
 2026-12-21T21:30:57+01:00,voisins:Espagne,debut,V08AA01,amidotrizoate,V08AA01,4,,,
 2026-12-21T21:30:57+01:00,voisins:Espagne,debut,V09AA02,,V09AA02,1,,,
+2026-12-22T15:19:07+01:00,ansm,change,specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine,fluoxetine,Spécialités à base de fluoxétine 20 mg en gélule et en comprimé dispersible sécable,Remise,22/12/2026,04/09/2026,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine
+2026-12-22T15:19:07+01:00,modele,fin,gentamicine,gentamicine,"GENTAMICINE PANPHARMA 40 mg, solution injectable",0.0508,,,
+2026-12-22T15:19:07+01:00,modele,fin,linezolide,linezolide,"ZYVOXID 100 mg/5 ml, granulés pour suspension buvable",0.0516,,,
+2026-12-22T15:19:07+01:00,voisins:Belgique,debut,A06AG01,,A06AG01,1,,,
+2026-12-22T15:19:07+01:00,voisins:Belgique,debut,C10AX16,,C10AX16,1,,,
+2026-12-22T15:19:07+01:00,voisins:Belgique,fin,R03CC02,salbutamol,R03CC02,1,,,
+2026-12-22T15:19:07+01:00,voisins:Espagne,fin,L01BB06,clofarabine,L01BB06,1,,,
+2026-12-22T15:19:07+01:00,voisins:Italie,debut,J01FA01,erythromycine,J01FA01,2,,,
