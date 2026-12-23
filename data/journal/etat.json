@@ -5781,6 +5781,13 @@
 }
 },
 "presse:francebleu.fr": {
+"https://www.ici.fr/infos/sante-sciences/medicament-un-antidepresseur-concerne-par-des-difficultes-d-approvisionnement-5000400?at_medium=lien_RSS&at_locale=56#clomipramine": {
+"cle": "clomipramine",
+"debut": "2026-12-23T19:24:20+01:00",
+"lien": "https://www.ici.fr/infos/sante-sciences/medicament-un-antidepresseur-concerne-par-des-difficultes-d-approvisionnement-5000400?at_medium=lien_RSS&at_locale=56",
+"nom": "clomipramine",
+"valeur": "Médicament : un antidépresseur concerné par des difficultés d'approvisionnement"
+},
 "https://www.ici.fr/provence-alpes-cote-d-azur/var-83/cancer-du-pancreas-la-varoise-valerie-paecht-porte-plainte-contre-le-gouvernement-pour-acceder-a-un-nouveau-traitement-6322335?at_medium=lien_RSS&at_locale=56#pancreas": {
 "cle": "pancreas",
 "debut": "2026-12-22T16:25:06+01:00",
