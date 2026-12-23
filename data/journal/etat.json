@@ -4628,6 +4628,13 @@
 "nom": "Omni Lens Private Limited",
 "valeur": "IN"
 },
+"ophtapharmag|CH": {
+"cle": "",
+"debut": "2026-12-22",
+"lien": "https://www.accessdata.fda.gov/cms_ia/importalert_189.html",
+"nom": "Ophtapharm AG",
+"valeur": "CH"
+},
 "optopharmpteltd|SG": {
 "cle": "",
 "debut": "2019-05-15",
@@ -5913,6 +5920,13 @@
 "nom": "",
 "valeur": "Une réforme de la législation pharmaceutique et des mesures de lutte contre les pénuries définitivement adoptées"
 },
+"http://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/fluoxetine-20-mg-un-retour-la-normale-attendu-dans-les-prochaines-semaines#fluoxetine": {
+"cle": "fluoxetine",
+"debut": "2026-12-23T14:00:00+01:00",
+"lien": "http://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/fluoxetine-20-mg-un-retour-la-normale-attendu-dans-les-prochaines-semaines",
+"nom": "fluoxetine",
+"valeur": "Fluoxétine 20 mg : Un retour à la normale attendu « dans les prochaines semaines »"
+},
 "http://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/furosemide-en-tension-la-dispensation-lunite-autorisee#furosemide": {
 "cle": "furosemide",
 "debut": "2026-11-30T14:47:25+01:00",
@@ -6876,15 +6890,15 @@
 }
 },
 "regle-voisins": {
+"60175972": {
+"cle": "pilocarpine",
+"nom": "PILOCARPINE 2 POUR CENT FAURE, collyre en solution en récipient unidose",
+"valeur": "Manque aussi en ce moment : Belgique, Italie"
+},
 "60407463": {
 "cle": "iobitridol",
 "nom": "XENETIX 300 (300 mg d'Iode/mL), solution injectable",
 "valeur": "Manque aussi en ce moment : Belgique, Italie"
-},
-"60439525": {
-"cle": "fluvoxamine",
-"nom": "FLOXYFRAL 100 mg, comprimé pelliculé sécable",
-"valeur": "Manque aussi en ce moment : Belgique, Espagne"
 },
 "60549391": {
 "cle": "buprenorphine",
@@ -6984,7 +6998,7 @@
 "62409751": {
 "cle": "gadobutrol",
 "nom": "GADOVIST 1,0 mmol/mL, solution injectable en seringue préremplie",
-"valeur": "Manque aussi en ce moment : Espagne, Italie"
+"valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "62789435": {
 "cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
@@ -7275,11 +7289,6 @@
 "nom": "B02BD04",
 "valeur": "3"
 },
-"B02BD08": {
-"cle": "eptacog",
-"nom": "B02BD08",
-"valeur": "1"
-},
 "B03BA03": {
 "cle": "",
 "nom": "B03BA03",
@@ -7370,11 +7379,6 @@
 "nom": "C07AB02",
 "valeur": "1"
 },
-"C07AB12": {
-"cle": "nebivolol",
-"nom": "C07AB12",
-"valeur": "1"
-},
 "C07AG02": {
 "cle": "carvedilol",
 "nom": "C07AG02",
@@ -7440,11 +7444,6 @@
 "nom": "C09DA01",
 "valeur": "3"
 },
-"C09DA03": {
-"cle": "hydrochlorothiazide+valsartan",
-"nom": "C09DA03",
-"valeur": "1"
-},
 "C09DA04": {
 "cle": "hydrochlorothiazide+irbesartan",
 "nom": "C09DA04",
@@ -7458,7 +7457,7 @@
 "C09DA08": {
 "cle": "hydrochlorothiazide+olmesartan",
 "nom": "C09DA08",
-"valeur": "2"
+"valeur": "3"
 },
 "C09DB02": {
 "cle": "amlodipine+olmesartan",
@@ -7488,7 +7487,7 @@
 "C10AA05": {
 "cle": "atorvastatine",
 "nom": "C10AA05",
-"valeur": "11"
+"valeur": "12"
 },
 "C10AA07": {
 "cle": "rosuvastatine",
@@ -7513,7 +7512,7 @@
 "C10BA02": {
 "cle": "ezetimibe+simvastatine",
 "nom": "C10BA02",
-"valeur": "6"
+"valeur": "7"
 },
 "C10BA05": {
 "cle": "atorvastatine+ezetimibe",
@@ -7600,11 +7599,6 @@
 "nom": "G02AD02",
 "valeur": "2"
 },
-"G02CB03": {
-"cle": "cabergoline",
-"nom": "G02CB03",
-"valeur": "1"
-},
 "G03AA07": {
 "cle": "ethinylestradiol+levonorgestrel",
 "nom": "G03AA07",
@@ -7618,7 +7612,7 @@
 "G03AA10": {
 "cle": "",
 "nom": "G03AA10",
-"valeur": "2"
+"valeur": "3"
 },
 "G03AA12": {
 "cle": "",
@@ -8223,7 +8217,7 @@
 "M01AH05": {
 "cle": "etoricoxib",
 "nom": "M01AH05",
-"valeur": "8"
+"valeur": "7"
 },
 "M03AC09": {
 "cle": "rocuronium",
@@ -8303,7 +8297,7 @@
 "N02AX02": {
 "cle": "tramadol",
 "nom": "N02AX02",
-"valeur": "4"
+"valeur": "6"
 },
 "N02BA01": {
 "cle": "acide acetylsalicylique",
@@ -8350,11 +8344,6 @@
 "nom": "N03AX14",
 "valeur": "1"
 },
-"N04BD02": {
-"cle": "rasagiline",
-"nom": "N04BD02",
-"valeur": "1"
-},
 "N05AH03": {
 "cle": "olanzapine",
 "nom": "N05AH03",
@@ -8363,7 +8352,7 @@
 "N05AH04": {
 "cle": "quetiapine",
 "nom": "N05AH04",
-"valeur": "19"
+"valeur": "21"
 },
 "N05AL05": {
 "cle": "amisulpride",
@@ -8528,7 +8517,7 @@
 "R03DC03": {
 "cle": "montelukast",
 "nom": "R03DC03",
-"valeur": "1"
+"valeur": "2"
 },
 "R03DX10": {
 "cle": "benralizumab",
@@ -8568,7 +8557,7 @@
 "R06AX27": {
 "cle": "desloratadine",
 "nom": "R06AX27",
-"valeur": "2"
+"valeur": "1"
 },
 "S01AA12": {
 "cle": "tobramycine",
@@ -8589,6 +8578,11 @@
 "cle": "dexamethasone+oxytetracycline",
 "nom": "S01CA01",
 "valeur": "1"
+},
+"S01EB01": {
+"cle": "pilocarpine",
+"nom": "S01EB01",
+"valeur": "2"
 },
 "S01EB02": {
 "cle": "carbachol",
@@ -8705,6 +8699,11 @@
 "nom": "V08CA08",
 "valeur": "1"
 },
+"V08CA09": {
+"cle": "gadobutrol",
+"nom": "V08CA09",
+"valeur": "1"
+},
 "V08CA12": {
 "cle": "",
 "nom": "V08CA12",
@@ -8713,6 +8712,11 @@
 "V09AA02": {
 "cle": "",
 "nom": "V09AA02",
+"valeur": "1"
+},
+"V09DX01": {
+"cle": "",
+"nom": "V09DX01",
 "valeur": "1"
 },
 "V09GA01": {
@@ -8897,15 +8901,15 @@
 "nom": "A16AA07",
 "valeur": "3"
 },
-"A16AB02": {
-"cle": "imiglucerase",
-"nom": "A16AB02",
-"valeur": "1"
-},
 "A16AB07": {
 "cle": "alglucosidase",
 "nom": "A16AB07",
 "valeur": "1"
+},
+"A16AB25": {
+"cle": "olipudase",
+"nom": "A16AB25",
+"valeur": "2"
 },
 "B01AB05": {
 "cle": "enoxaparine",
@@ -8930,7 +8934,7 @@
 "B01AC23": {
 "cle": "",
 "nom": "B01AC23",
-"valeur": "1"
+"valeur": "2"
 },
 "B01AC24": {
 "cle": "ticagrelor",
@@ -9020,7 +9024,7 @@
 "B05XA02": {
 "cle": "",
 "nom": "B05XA02",
-"valeur": "2"
+"valeur": "1"
 },
 "B05XA03": {
 "cle": "chlorure sodium",
@@ -9040,6 +9044,11 @@
 "C01CA04": {
 "cle": "dopamine",
 "nom": "C01CA04",
+"valeur": "1"
+},
+"C01CA17": {
+"cle": "midodrine",
+"nom": "C01CA17",
 "valeur": "1"
 },
 "C01CX08": {
@@ -9157,6 +9166,11 @@
 "nom": "C09BB07",
 "valeur": "4"
 },
+"C09CA01": {
+"cle": "losartan",
+"nom": "C09CA01",
+"valeur": "1"
+},
 "C09CA03": {
 "cle": "valsartan",
 "nom": "C09CA03",
@@ -9207,6 +9221,11 @@
 "nom": "C09DB01",
 "valeur": "1"
 },
+"C09DB02": {
+"cle": "amlodipine+olmesartan",
+"nom": "C09DB02",
+"valeur": "1"
+},
 "C09DB05": {
 "cle": "amlodipine+irbesartan",
 "nom": "C09DB05",
@@ -9250,7 +9269,7 @@
 "C10AB05": {
 "cle": "fenofibrate",
 "nom": "C10AB05",
-"valeur": "1"
+"valeur": "2"
 },
 "C10AX09": {
 "cle": "ezetimibe",
@@ -9366,6 +9385,11 @@
 "cle": "",
 "nom": "G01AF04",
 "valeur": "1"
+},
+"G01AF12": {
+"cle": "fenticonazole",
+"nom": "G01AF12",
+"valeur": "2"
 },
 "G01AX12": {
 "cle": "",
@@ -9487,6 +9511,11 @@
 "nom": "H02AB08",
 "valeur": "1"
 },
+"H05AA02": {
+"cle": "teriparatide",
+"nom": "H05AA02",
+"valeur": "1"
+},
 "H05BX01": {
 "cle": "cinacalcet",
 "nom": "H05BX01",
@@ -9496,11 +9525,6 @@
 "cle": "tigecycline",
 "nom": "J01AA12",
 "valeur": "2"
-},
-"J01CR02": {
-"cle": "amoxicilline+clavulanate",
-"nom": "J01CR02",
-"valeur": "1"
 },
 "J01DB04": {
 "cle": "cefazoline",
@@ -9565,7 +9589,7 @@
 "J01FA10": {
 "cle": "azithromycine",
 "nom": "J01FA10",
-"valeur": "6"
+"valeur": "4"
 },
 "J01FF01": {
 "cle": "clindamycine",
@@ -9595,7 +9619,7 @@
 "J01XX01": {
 "cle": "fosfomycine",
 "nom": "J01XX01",
-"valeur": "4"
+"valeur": "5"
 },
 "J01XX08": {
 "cle": "linezolide",
@@ -9625,7 +9649,7 @@
 "J04AB02": {
 "cle": "rifampicine",
 "nom": "J04AB02",
-"valeur": "2"
+"valeur": "1"
 },
 "J04AC01": {
 "cle": "isoniazide",
@@ -9675,7 +9699,7 @@
 "J05AF10": {
 "cle": "entecavir",
 "nom": "J05AF10",
-"valeur": "5"
+"valeur": "4"
 },
 "J05AH02": {
 "cle": "oseltamivir",
@@ -9937,11 +9961,6 @@
 "nom": "L01XG01",
 "valeur": "1"
 },
-"L01XX35": {
-"cle": "anagrelide",
-"nom": "L01XX35",
-"valeur": "1"
-},
 "L02AE01": {
 "cle": "",
 "nom": "L02AE01",
@@ -9975,7 +9994,7 @@
 "L03AA02": {
 "cle": "filgrastim",
 "nom": "L03AA02",
-"valeur": "3"
+"valeur": "4"
 },
 "L03AA13": {
 "cle": "pegfilgrastim",
@@ -10006,11 +10025,6 @@
 "cle": "apremilast",
 "nom": "L04AA32",
 "valeur": "6"
-},
-"L04AB01": {
-"cle": "etanercept",
-"nom": "L04AB01",
-"valeur": "2"
 },
 "L04AB06": {
 "cle": "golimumab",
@@ -10050,7 +10064,7 @@
 "L04AX04": {
 "cle": "lenalidomide",
 "nom": "L04AX04",
-"valeur": "11"
+"valeur": "12"
 },
 "L04AX05": {
 "cle": "pirfenidone",
@@ -10197,6 +10211,11 @@
 "nom": "N02BF02",
 "valeur": "7"
 },
+"N02BG91": {
+"cle": "",
+"nom": "N02BG91",
+"valeur": "1"
+},
 "N02CC01": {
 "cle": "sumatriptan",
 "nom": "N02CC01",
@@ -10210,6 +10229,11 @@
 "N02CC06": {
 "cle": "eletriptan",
 "nom": "N02CC06",
+"valeur": "1"
+},
+"N03AA03": {
+"cle": "primidone",
+"nom": "N03AA03",
 "valeur": "1"
 },
 "N03AG01": {
@@ -10275,7 +10299,7 @@
 "N05AH03": {
 "cle": "olanzapine",
 "nom": "N05AH03",
-"valeur": "9"
+"valeur": "10"
 },
 "N05AH04": {
 "cle": "quetiapine",
@@ -10305,7 +10329,7 @@
 "N05BA05": {
 "cle": "clorazepate",
 "nom": "N05BA05",
-"valeur": "6"
+"valeur": "5"
 },
 "N05BA06": {
 "cle": "lorazepam",
@@ -10372,11 +10396,6 @@
 "nom": "N06AB06",
 "valeur": "1"
 },
-"N06AB08": {
-"cle": "fluvoxamine",
-"nom": "N06AB08",
-"valeur": "1"
-},
 "N06AB10": {
 "cle": "escitalopram",
 "nom": "N06AB10",
@@ -10420,7 +10439,7 @@
 "N06DA03": {
 "cle": "rivastigmine",
 "nom": "N06DA03",
-"valeur": "4"
+"valeur": "5"
 },
 "N06DA04": {
 "cle": "galantamine",
@@ -10430,7 +10449,7 @@
 "N06DX01": {
 "cle": "memantine",
 "nom": "N06DX01",
-"valeur": "3"
+"valeur": "2"
 },
 "N07AX01": {
 "cle": "",
@@ -10475,6 +10494,11 @@
 "R02AA20": {
 "cle": "",
 "nom": "R02AA20",
+"valeur": "1"
+},
+"R03AC18": {
+"cle": "indacaterol",
+"nom": "R03AC18",
 "valeur": "1"
 },
 "R03AK08": {
@@ -10645,7 +10669,7 @@
 "V03AC03": {
 "cle": "deferasirox",
 "nom": "V03AC03",
-"valeur": "2"
+"valeur": "3"
 },
 "V03AE04": {
 "cle": "",
@@ -11457,7 +11481,7 @@
 "C09BA04": {
 "cle": "indapamide+perindopril",
 "nom": "C09BA04",
-"valeur": "4"
+"valeur": "3"
 },
 "C09BA05": {
 "cle": "hydrochlorothiazide+ramipril",
@@ -11677,6 +11701,11 @@
 "D03BA03": {
 "cle": "",
 "nom": "D03BA03",
+"valeur": "1"
+},
+"D04AA10": {
+"cle": "",
+"nom": "D04AA10",
 "valeur": "1"
 },
 "D06AX01": {
@@ -12872,7 +12901,7 @@
 "N01AX10": {
 "cle": "propofol",
 "nom": "N01AX10",
-"valeur": "5"
+"valeur": "6"
 },
 "N01BB01": {
 "cle": "bupivacaine",

@@ -1,5 +1,5 @@
 {
-"lu": "2026-12-22T14:18:11+00:00",
+"lu": "2026-12-23T13:59:49+00:00",
 "usines": {
 "8046255canadainc|CA": {
 "adresse": "1360 louis-marchand st , beloeil, quebec canada",
@@ -1819,6 +1819,12 @@
 "date": "2024-09-27",
 "usine": "Omni Lens Private Limited"
 },
+"ophtapharmag|CH": {
+"adresse": "riethof strasse 1 , hettlingen, zurich switzerland",
+"code_pays": "CH",
+"date": "2026-12-22",
+"usine": "Ophtapharm AG"
+},
 "optopharmpteltd|SG": {
 "adresse": "13 tuas avenue 12 , singapore, singapore",
 "code_pays": "SG",
@@ -2132,7 +2138,7 @@
 "usine": "Shanghai Life-Beauty Cosmetics Co., Ltd."
 },
 "shanghaino1biochemicalpharmaceuticalcoltd|CN": {
-"adresse": "1317 jianchuanlu , minhang district , shanghai, shanghai china",
+"adresse": "387 shangqiulu , shanghai, shanghai china",
 "code_pays": "CN",
 "date": "2009-09-10",
 "usine": "Shanghai No. 1 Biochemical & Pharmaceutical Co., Ltd."
