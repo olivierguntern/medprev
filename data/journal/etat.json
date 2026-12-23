@@ -2500,10 +2500,10 @@
 "epidemie": {
 "syndromes-grippaux": {
 "cle": "",
-"debut": "2026-12-07",
+"debut": "2026-12-14",
 "lien": "https://www.sentiweb.fr",
 "nom": "Syndromes grippaux en hausse rapide",
-"valeur": "177 contre 83"
+"valeur": "209 contre 93"
 }
 },
 "fda-liste-rouge": {
@@ -6887,6 +6887,13 @@
 "lien": "https://www.vidal.fr/actualites/38728-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaine-51.html",
 "nom": "venlafaxine",
 "valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 51)"
+},
+"https://www.vidal.fr/actualites/38744-fluoxetine-orale-les-initiations-peuvent-reprendre.html#fluoxetine": {
+"cle": "fluoxetine",
+"debut": "2026-12-23T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38744-fluoxetine-orale-les-initiations-peuvent-reprendre.html",
+"nom": "fluoxetine",
+"valeur": "Fluoxétine orale : les initiations peuvent reprendre"
 }
 },
 "regle-voisins": {
@@ -6955,11 +6962,6 @@
 "nom": "ERYTHROCINE 500 mg, poudre pour solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
-"61740809": {
-"cle": "fluticasone+vilanterol",
-"nom": "RELVAR ELLIPTA 92 microgrammes/22 microgrammes, poudre pour inhalation, en récipient unidose",
-"valeur": "Manque aussi en ce moment : Belgique, Italie"
-},
 "61855583": {
 "cle": "adenosine",
 "nom": "ADENOSINE MEDISOL 6 mg/2 ml, solution injectable",
@@ -6985,11 +6987,6 @@
 "nom": "PEMETREXED ACCORD 25 mg/mL, solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
-"62229155": {
-"cle": "chlorhexidine",
-"nom": "DIASEPTYL 0,5 %, solution pour application cutanée",
-"valeur": "Manque aussi en ce moment : Belgique, Italie"
-},
 "62279329": {
 "cle": "antigene surface hepatite",
 "nom": "ENGERIX B 20 microgrammes/1 mL, suspension injectable en seringue préremplie. Vaccin de l'hépatite B (ADNr), (adsorbé) (VHB)",
@@ -6998,7 +6995,7 @@
 "62409751": {
 "cle": "gadobutrol",
 "nom": "GADOVIST 1,0 mmol/mL, solution injectable en seringue préremplie",
-"valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
+"valeur": "Manque aussi en ce moment : Belgique, Espagne"
 },
 "62789435": {
 "cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
@@ -7167,7 +7164,7 @@
 "A06AD65": {
 "cle": "bicarbonate sodium+chlorure potassium+chlorure sodium+macrogol",
 "nom": "A06AD65",
-"valeur": "4"
+"valeur": "5"
 },
 "A06AG01": {
 "cle": "",
@@ -7337,7 +7334,7 @@
 "C01BC04": {
 "cle": "flecainide",
 "nom": "C01BC04",
-"valeur": "2"
+"valeur": "1"
 },
 "C01CA03": {
 "cle": "noradrenaline",
@@ -7794,11 +7791,6 @@
 "nom": "H05BX01",
 "valeur": "3"
 },
-"J01AA02": {
-"cle": "doxycycline",
-"nom": "J01AA02",
-"valeur": "1"
-},
 "J01AA13": {
 "cle": "",
 "nom": "J01AA13",
@@ -8197,7 +8189,7 @@
 "M01AB05": {
 "cle": "diclofenac",
 "nom": "M01AB05",
-"valeur": "4"
+"valeur": "3"
 },
 "M01AE01": {
 "cle": "ibuprofene",
@@ -8472,7 +8464,7 @@
 "N06DA03": {
 "cle": "rivastigmine",
 "nom": "N06DA03",
-"valeur": "2"
+"valeur": "1"
 },
 "N07CA01": {
 "cle": "betahistine",
@@ -8504,15 +8496,15 @@
 "nom": "R03AK14",
 "valeur": "1"
 },
-"R03BA02": {
-"cle": "budesonide",
-"nom": "R03BA02",
-"valeur": "1"
-},
 "R03CA02": {
 "cle": "",
 "nom": "R03CA02",
 "valeur": "2"
+},
+"R03CC02": {
+"cle": "salbutamol",
+"nom": "R03CC02",
+"valeur": "1"
 },
 "R03DC03": {
 "cle": "montelukast",
@@ -8543,11 +8535,6 @@
 "cle": "levocetirizine",
 "nom": "R06AE09",
 "valeur": "4"
-},
-"R06AX13": {
-"cle": "loratadine",
-"nom": "R06AX13",
-"valeur": "1"
 },
 "R06AX22": {
 "cle": "ebastine",
@@ -8608,6 +8595,11 @@
 "cle": "travoprost",
 "nom": "S01EE04",
 "valeur": "3"
+},
+"S01FA06": {
+"cle": "tropicamide",
+"nom": "S01FA06",
+"valeur": "1"
 },
 "S01HA02": {
 "cle": "oxybuprocaine",
@@ -8707,7 +8699,7 @@
 "V08CA12": {
 "cle": "",
 "nom": "V08CA12",
-"valeur": "1"
+"valeur": "3"
 },
 "V09AA02": {
 "cle": "",
@@ -10836,7 +10828,7 @@
 "A04AA01": {
 "cle": "ondansetron",
 "nom": "A04AA01",
-"valeur": "6"
+"valeur": "5"
 },
 "A04AA02": {
 "cle": "granisetron",
@@ -10866,7 +10858,7 @@
 "A06AD65": {
 "cle": "bicarbonate sodium+chlorure potassium+chlorure sodium+macrogol",
 "nom": "A06AD65",
-"valeur": "6"
+"valeur": "8"
 },
 "A06AG11": {
 "cle": "",
@@ -10996,7 +10988,7 @@
 "A12AA03": {
 "cle": "",
 "nom": "A12AA03",
-"valeur": "2"
+"valeur": "1"
 },
 "A16AA01": {
 "cle": "carnitine",
@@ -11031,7 +11023,7 @@
 "B01AB02": {
 "cle": "antithrombine",
 "nom": "B01AB02",
-"valeur": "4"
+"valeur": "2"
 },
 "B01AC04": {
 "cle": "clopidogrel",
@@ -11076,7 +11068,7 @@
 "B01AE07": {
 "cle": "dabigatran",
 "nom": "B01AE07",
-"valeur": "8"
+"valeur": "7"
 },
 "B01AF01": {
 "cle": "rivaroxaban",
@@ -11096,11 +11088,6 @@
 "B02BB01": {
 "cle": "fibrinogene",
 "nom": "B02BB01",
-"valeur": "2"
-},
-"B02BD01": {
-"cle": "albutrepenonacog+facteur coagulation+facteur vii coagulation+facteur x coagulation+proteine",
-"nom": "B02BD01",
 "valeur": "2"
 },
 "B02BD02": {
@@ -11141,12 +11128,12 @@
 "B03XA01": {
 "cle": "epoetine alfa",
 "nom": "B03XA01",
-"valeur": "27"
+"valeur": "21"
 },
 "B05AA01": {
 "cle": "albumine",
 "nom": "B05AA01",
-"valeur": "16"
+"valeur": "17"
 },
 "B05AA06": {
 "cle": "chlorure magnesium+chlorure potassium+chlorure sodium+gelatine+lactate sodium",
@@ -11156,7 +11143,7 @@
 "B05BA01": {
 "cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
-"valeur": "4"
+"valeur": "5"
 },
 "B05BA02": {
 "cle": "huile olive raffinee+huile soja raffinee",
@@ -11166,17 +11153,22 @@
 "B05BA03": {
 "cle": "glucose",
 "nom": "B05BA03",
-"valeur": "9"
+"valeur": "10"
 },
 "B05BB01": {
 "cle": "bicarbonate sodium",
 "nom": "B05BB01",
-"valeur": "18"
+"valeur": "22"
 },
 "B05BB02": {
 "cle": "chlorure potassium+chlorure sodium+glucose",
 "nom": "B05BB02",
-"valeur": "4"
+"valeur": "6"
+},
+"B05BC01": {
+"cle": "mannitol",
+"nom": "B05BC01",
+"valeur": "1"
 },
 "B05CB01": {
 "cle": "",
@@ -11196,7 +11188,7 @@
 "B05XA03": {
 "cle": "chlorure sodium",
 "nom": "B05XA03",
-"valeur": "2"
+"valeur": "3"
 },
 "B05XA05": {
 "cle": "magnesium sulfate",
@@ -11341,7 +11333,7 @@
 "C03XA01": {
 "cle": "tolvaptan",
 "nom": "C03XA01",
-"valeur": "2"
+"valeur": "1"
 },
 "C04AD03": {
 "cle": "",
@@ -11352,11 +11344,6 @@
 "cle": "",
 "nom": "C05CA53",
 "valeur": "3"
-},
-"C07AA05": {
-"cle": "propranolol",
-"nom": "C07AA05",
-"valeur": "1"
 },
 "C07AA12": {
 "cle": "nadolol",
@@ -11416,12 +11403,12 @@
 "C08CA05": {
 "cle": "nifedipine",
 "nom": "C08CA05",
-"valeur": "6"
+"valeur": "5"
 },
 "C08CA09": {
 "cle": "",
 "nom": "C08CA09",
-"valeur": "4"
+"valeur": "5"
 },
 "C08CA11": {
 "cle": "manidipine",
@@ -11571,7 +11558,7 @@
 "C09DA08": {
 "cle": "hydrochlorothiazide+olmesartan",
 "nom": "C09DA08",
-"valeur": "7"
+"valeur": "6"
 },
 "C09DB01": {
 "cle": "amlodipine+valsartan",
@@ -11621,12 +11608,12 @@
 "C10AA05": {
 "cle": "atorvastatine",
 "nom": "C10AA05",
-"valeur": "14"
+"valeur": "12"
 },
 "C10AA07": {
 "cle": "rosuvastatine",
 "nom": "C10AA07",
-"valeur": "7"
+"valeur": "6"
 },
 "C10AB04": {
 "cle": "gemfibrozil",
@@ -11636,12 +11623,12 @@
 "C10AB05": {
 "cle": "fenofibrate",
 "nom": "C10AB05",
-"valeur": "1"
+"valeur": "2"
 },
 "C10AX09": {
 "cle": "ezetimibe",
 "nom": "C10AX09",
-"valeur": "3"
+"valeur": "2"
 },
 "C10AX14": {
 "cle": "alirocumab",
@@ -11678,6 +11665,11 @@
 "nom": "C10BX09",
 "valeur": "4"
 },
+"D01AC01": {
+"cle": "",
+"nom": "D01AC01",
+"valeur": "1"
+},
 "D01AC03": {
 "cle": "econazole",
 "nom": "D01AC03",
@@ -11696,6 +11688,11 @@
 "D01BA02": {
 "cle": "terbinafine",
 "nom": "D01BA02",
+"valeur": "1"
+},
+"D03AX16": {
+"cle": "",
+"nom": "D03AX16",
 "valeur": "1"
 },
 "D03BA03": {
@@ -11738,15 +11735,10 @@
 "nom": "D07CC01",
 "valeur": "2"
 },
-"D08AC02": {
-"cle": "chlorhexidine",
-"nom": "D08AC02",
-"valeur": "1"
-},
 "D08AC52": {
 "cle": "alcool+benzalkonium+chlorhexidine",
 "nom": "D08AC52",
-"valeur": "3"
+"valeur": "2"
 },
 "D08AG02": {
 "cle": "povidone",
@@ -12001,7 +11993,7 @@
 "H05BX01": {
 "cle": "cinacalcet",
 "nom": "H05BX01",
-"valeur": "4"
+"valeur": "3"
 },
 "H05BX02": {
 "cle": "",
@@ -12068,11 +12060,6 @@
 "nom": "J01DD02",
 "valeur": "5"
 },
-"J01DD08": {
-"cle": "cefixime",
-"nom": "J01DD08",
-"valeur": "1"
-},
 "J01DD14": {
 "cle": "",
 "nom": "J01DD14",
@@ -12126,7 +12113,7 @@
 "J01FF01": {
 "cle": "clindamycine",
 "nom": "J01FF01",
-"valeur": "1"
+"valeur": "2"
 },
 "J01GB01": {
 "cle": "tobramycine",
@@ -12141,7 +12128,7 @@
 "J01MA02": {
 "cle": "ciprofloxacine",
 "nom": "J01MA02",
-"valeur": "6"
+"valeur": "5"
 },
 "J01MA12": {
 "cle": "levofloxacine",
@@ -12196,7 +12183,7 @@
 "J01XX08": {
 "cle": "linezolide",
 "nom": "J01XX08",
-"valeur": "4"
+"valeur": "3"
 },
 "J01XX09": {
 "cle": "daptomycine",
@@ -12211,12 +12198,12 @@
 "J02AC01": {
 "cle": "fluconazole",
 "nom": "J02AC01",
-"valeur": "9"
+"valeur": "10"
 },
 "J02AC02": {
 "cle": "itraconazole",
 "nom": "J02AC02",
-"valeur": "3"
+"valeur": "2"
 },
 "J02AC03": {
 "cle": "voriconazole",
@@ -12251,7 +12238,7 @@
 "J05AB11": {
 "cle": "valaciclovir",
 "nom": "J05AB11",
-"valeur": "2"
+"valeur": "1"
 },
 "J05AD01": {
 "cle": "foscarnet",
@@ -12273,6 +12260,11 @@
 "nom": "J05AF10",
 "valeur": "2"
 },
+"J05AH02": {
+"cle": "oseltamivir",
+"nom": "J05AH02",
+"valeur": "1"
+},
 "J05AR02": {
 "cle": "abacavir+lamivudine",
 "nom": "J05AR02",
@@ -12283,11 +12275,6 @@
 "nom": "J05AR03",
 "valeur": "2"
 },
-"J05AR06": {
-"cle": "efavirenz+emtricitabine+tenofovir",
-"nom": "J05AR06",
-"valeur": "1"
-},
 "J05AR10": {
 "cle": "lopinavir+ritonavir",
 "nom": "J05AR10",
@@ -12296,7 +12283,7 @@
 "J06BA01": {
 "cle": "immunoglobuline normale",
 "nom": "J06BA01",
-"valeur": "15"
+"valeur": "11"
 },
 "J06BA02": {
 "cle": "immunoglobuline normale",
@@ -12406,7 +12393,7 @@
 "L01AX03": {
 "cle": "temozolomide",
 "nom": "L01AX03",
-"valeur": "13"
+"valeur": "12"
 },
 "L01BA04": {
 "cle": "pemetrexed",
@@ -12431,7 +12418,7 @@
 "L01BC06": {
 "cle": "capecitabine",
 "nom": "L01BC06",
-"valeur": "3"
+"valeur": "4"
 },
 "L01BC07": {
 "cle": "azacitidine",
@@ -12486,7 +12473,7 @@
 "L01DB01": {
 "cle": "doxorubicine",
 "nom": "L01DB01",
-"valeur": "9"
+"valeur": "7"
 },
 "L01DB03": {
 "cle": "epirubicine",
@@ -12508,9 +12495,9 @@
 "nom": "L01EA04",
 "valeur": "2"
 },
-"L01EB01": {
-"cle": "gefitinib",
-"nom": "L01EB01",
+"L01EB02": {
+"cle": "erlotinib",
+"nom": "L01EB02",
 "valeur": "1"
 },
 "L01EH01": {
@@ -12541,7 +12528,7 @@
 "L01FA01": {
 "cle": "rituximab",
 "nom": "L01FA01",
-"valeur": "3"
+"valeur": "1"
 },
 "L01FD01": {
 "cle": "trastuzumab",
@@ -12561,7 +12548,7 @@
 "L01XA02": {
 "cle": "carboplatine",
 "nom": "L01XA02",
-"valeur": "10"
+"valeur": "9"
 },
 "L01XA03": {
 "cle": "oxaliplatine",
@@ -12616,17 +12603,12 @@
 "L02BB03": {
 "cle": "bicalutamide",
 "nom": "L02BB03",
-"valeur": "5"
+"valeur": "4"
 },
 "L02BG03": {
 "cle": "anastrozole",
 "nom": "L02BG03",
 "valeur": "4"
-},
-"L02BG04": {
-"cle": "letrozole",
-"nom": "L02BG04",
-"valeur": "1"
 },
 "L02BG06": {
 "cle": "exemestane",
@@ -12646,7 +12628,7 @@
 "L04AA06": {
 "cle": "mycophenolate",
 "nom": "L04AA06",
-"valeur": "2"
+"valeur": "1"
 },
 "L04AA32": {
 "cle": "apremilast",
@@ -12716,7 +12698,7 @@
 "L04AX05": {
 "cle": "pirfenidone",
 "nom": "L04AX05",
-"valeur": "10"
+"valeur": "9"
 },
 "L04AX06": {
 "cle": "pomalidomide",
@@ -12731,7 +12713,7 @@
 "M01AB05": {
 "cle": "diclofenac",
 "nom": "M01AB05",
-"valeur": "13"
+"valeur": "15"
 },
 "M01AB16": {
 "cle": "aceclofenac",
@@ -12771,12 +12753,7 @@
 "M01AH05": {
 "cle": "etoricoxib",
 "nom": "M01AH05",
-"valeur": "8"
-},
-"M01AX17": {
-"cle": "",
-"nom": "M01AX17",
-"valeur": "1"
+"valeur": "7"
 },
 "M02AA07": {
 "cle": "",
@@ -12813,11 +12790,6 @@
 "nom": "M03AC10",
 "valeur": "2"
 },
-"M03AC11": {
-"cle": "cisatracurium",
-"nom": "M03AC11",
-"valeur": "1"
-},
 "M03AX01": {
 "cle": "toxine botulinique type",
 "nom": "M03AX01",
@@ -12826,6 +12798,11 @@
 "M03BX05": {
 "cle": "thiocolchicoside",
 "nom": "M03BX05",
+"valeur": "1"
+},
+"M03BX09": {
+"cle": "",
+"nom": "M03BX09",
 "valeur": "1"
 },
 "M03CA01": {
@@ -12846,7 +12823,7 @@
 "M05BA02": {
 "cle": "clodronate",
 "nom": "M05BA02",
-"valeur": "2"
+"valeur": "3"
 },
 "M05BA04": {
 "cle": "alendronate",
@@ -12901,7 +12878,7 @@
 "N01AX10": {
 "cle": "propofol",
 "nom": "N01AX10",
-"valeur": "6"
+"valeur": "5"
 },
 "N01BB01": {
 "cle": "bupivacaine",
@@ -12921,12 +12898,12 @@
 "N01BB09": {
 "cle": "ropivacaine",
 "nom": "N01BB09",
-"valeur": "2"
+"valeur": "1"
 },
 "N01BB10": {
 "cle": "levobupivacaine",
 "nom": "N01BB10",
-"valeur": "2"
+"valeur": "1"
 },
 "N01BB51": {
 "cle": "",
@@ -12966,7 +12943,7 @@
 "N02BA01": {
 "cle": "acide acetylsalicylique",
 "nom": "N02BA01",
-"valeur": "1"
+"valeur": "2"
 },
 "N02BA51": {
 "cle": "acide acetylsalicylique+acide ascorbique",
@@ -12976,7 +12953,7 @@
 "N02BE01": {
 "cle": "paracetamol",
 "nom": "N02BE01",
-"valeur": "12"
+"valeur": "11"
 },
 "N02BE51": {
 "cle": "cafeine+paracetamol",
@@ -13006,7 +12983,7 @@
 "N02CC04": {
 "cle": "rizatriptan",
 "nom": "N02CC04",
-"valeur": "5"
+"valeur": "6"
 },
 "N02CC05": {
 "cle": "almotriptan",
@@ -13056,7 +13033,7 @@
 "N03AX11": {
 "cle": "topiramate",
 "nom": "N03AX11",
-"valeur": "8"
+"valeur": "7"
 },
 "N03AX14": {
 "cle": "levetiracetam",
@@ -13111,7 +13088,7 @@
 "N05AH04": {
 "cle": "quetiapine",
 "nom": "N05AH04",
-"valeur": "50"
+"valeur": "49"
 },
 "N05AL05": {
 "cle": "amisulpride",
@@ -13158,11 +13135,6 @@
 "nom": "N05BA10",
 "valeur": "2"
 },
-"N05BA11": {
-"cle": "prazepam",
-"nom": "N05BA11",
-"valeur": "1"
-},
 "N05BA12": {
 "cle": "alprazolam",
 "nom": "N05BA12",
@@ -13176,7 +13148,7 @@
 "N05CD08": {
 "cle": "midazolam",
 "nom": "N05CD08",
-"valeur": "2"
+"valeur": "1"
 },
 "N05CF02": {
 "cle": "zolpidem",
@@ -13192,6 +13164,11 @@
 "cle": "dexmedetomidine",
 "nom": "N05CM18",
 "valeur": "1"
+},
+"N06AA04": {
+"cle": "clomipramine",
+"nom": "N06AA04",
+"valeur": "2"
 },
 "N06AA06": {
 "cle": "trimipramine",
@@ -13276,12 +13253,12 @@
 "N06DA04": {
 "cle": "galantamine",
 "nom": "N06DA04",
-"valeur": "2"
+"valeur": "1"
 },
 "N06DX01": {
 "cle": "memantine",
 "nom": "N06DX01",
-"valeur": "6"
+"valeur": "7"
 },
 "N07BB04": {
 "cle": "naltrexone",
@@ -13368,11 +13345,6 @@
 "nom": "R03AK08",
 "valeur": "3"
 },
-"R03AK10": {
-"cle": "fluticasone+vilanterol",
-"nom": "R03AK10",
-"valeur": "1"
-},
 "R03DA05": {
 "cle": "aminophylline",
 "nom": "R03DA05",
@@ -13453,6 +13425,11 @@
 "nom": "R07AX30",
 "valeur": "1"
 },
+"S01AA12": {
+"cle": "tobramycine",
+"nom": "S01AA12",
+"valeur": "1"
+},
 "S01AA23": {
 "cle": "",
 "nom": "S01AA23",
@@ -13506,7 +13483,7 @@
 "S01CA05": {
 "cle": "",
 "nom": "S01CA05",
-"valeur": "1"
+"valeur": "2"
 },
 "S01EA03": {
 "cle": "apraclonidine",
@@ -13521,7 +13498,7 @@
 "S01EB01": {
 "cle": "pilocarpine",
 "nom": "S01EB01",
-"valeur": "1"
+"valeur": "2"
 },
 "S01ED01": {
 "cle": "timolol",
@@ -13546,7 +13523,7 @@
 "S01EE04": {
 "cle": "travoprost",
 "nom": "S01EE04",
-"valeur": "3"
+"valeur": "4"
 },
 "S01EX02": {
 "cle": "",
@@ -13593,10 +13570,15 @@
 "nom": "S01XA18",
 "valeur": "2"
 },
+"S01XA19": {
+"cle": "",
+"nom": "S01XA19",
+"valeur": "1"
+},
 "S01XA20": {
 "cle": "carbomere",
 "nom": "S01XA20",
-"valeur": "2"
+"valeur": "3"
 },
 "S03BA01": {
 "cle": "",
@@ -13606,6 +13588,11 @@
 "V03AB17": {
 "cle": "methylthioninium",
 "nom": "V03AB17",
+"valeur": "1"
+},
+"V03AB33": {
+"cle": "hydroxocobalamine",
+"nom": "V03AB33",
 "valeur": "1"
 },
 "V03AB35": {
@@ -13672,11 +13659,6 @@
 "cle": "dota+gadolinium",
 "nom": "V08CA02",
 "valeur": "8"
-},
-"V08CA09": {
-"cle": "gadobutrol",
-"nom": "V08CA09",
-"valeur": "1"
 },
 "V08CA12": {
 "cle": "",

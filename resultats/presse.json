@@ -953,5 +953,18 @@
 "site": "vidal.fr",
 "titre": "Disponibilité des médicaments en ville et à l’hôpital (semaine 51)",
 "vu": "2026-12-17T18:21:15+01:00"
+},
+"https://www.vidal.fr/actualites/38744-fluoxetine-orale-les-initiations-peuvent-reprendre.html": {
+"cles": [
+[
+"fluoxetine",
+"fluoxetine"
+]
+],
+"date": "2026-12-23T00:00:00+01:00",
+"lu": true,
+"site": "vidal.fr",
+"titre": "Fluoxétine orale : les initiations peuvent reprendre",
+"vu": "2026-12-23T19:14:19+01:00"
 }
 }
