@@ -5927,6 +5927,13 @@
 "nom": "",
 "valeur": "Une réforme de la législation pharmaceutique et des mesures de lutte contre les pénuries définitivement adoptées"
 },
+"http://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/alerte-sur-des-tensions-en-clomipramine#clomipramine": {
+"cle": "clomipramine",
+"debut": "2026-12-24T15:00:00+01:00",
+"lien": "http://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/alerte-sur-des-tensions-en-clomipramine",
+"nom": "clomipramine",
+"valeur": "Alerte sur des tensions en clomipramine"
+},
 "http://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/fluoxetine-20-mg-un-retour-la-normale-attendu-dans-les-prochaines-semaines#fluoxetine": {
 "cle": "fluoxetine",
 "debut": "2026-12-23T14:00:00+01:00",
@@ -7383,6 +7390,11 @@
 "nom": "C07AB02",
 "valeur": "1"
 },
+"C07AG01": {
+"cle": "labetalol",
+"nom": "C07AG01",
+"valeur": "1"
+},
 "C07AG02": {
 "cle": "carvedilol",
 "nom": "C07AG02",
@@ -7711,7 +7723,7 @@
 "G04BD11": {
 "cle": "fesoterodine",
 "nom": "G04BD11",
-"valeur": "3"
+"valeur": "4"
 },
 "G04BE03": {
 "cle": "sildenafil",
@@ -8218,6 +8230,11 @@
 "nom": "M01AH05",
 "valeur": "7"
 },
+"M01AX05": {
+"cle": "glucosamine",
+"nom": "M01AX05",
+"valeur": "1"
+},
 "M03AC09": {
 "cle": "rocuronium",
 "nom": "M03AC09",
@@ -8316,7 +8333,7 @@
 "N02BF02": {
 "cle": "pregabaline",
 "nom": "N02BF02",
-"valeur": "5"
+"valeur": "6"
 },
 "N02CC01": {
 "cle": "sumatriptan",
@@ -8528,11 +8545,6 @@
 "nom": "R05DA09",
 "valeur": "1"
 },
-"R06AB54": {
-"cle": "",
-"nom": "R06AB54",
-"valeur": "1"
-},
 "R06AE07": {
 "cle": "cetirizine",
 "nom": "R06AE07",
@@ -8676,12 +8688,12 @@
 "V08AB07": {
 "cle": "ioversol",
 "nom": "V08AB07",
-"valeur": "3"
+"valeur": "2"
 },
 "V08AB11": {
 "cle": "iobitridol",
 "nom": "V08AB11",
-"valeur": "4"
+"valeur": "3"
 },
 "V08CA02": {
 "cle": "dota+gadolinium",
@@ -12721,6 +12733,11 @@
 "cle": "diclofenac",
 "nom": "M01AB05",
 "valeur": "15"
+},
+"M01AB15": {
+"cle": "",
+"nom": "M01AB15",
+"valeur": "1"
 },
 "M01AB16": {
 "cle": "aceclofenac",

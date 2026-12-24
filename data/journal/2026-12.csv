@@ -2877,3 +2877,8 @@ vu_le,source,evenement,id,cle,nom,valeur,debut,publie,lien
 2026-12-23T19:14:40+01:00,voisins:Italie,debut,V03AB33,hydroxocobalamine,V03AB33,1,,,
 2026-12-23T19:14:40+01:00,voisins:Italie,fin,V08CA09,gadobutrol,V08CA09,1,,,
 2026-12-23T23:00:34+01:00,presse:francebleu.fr,debut,https://www.ici.fr/infos/sante-sciences/medicament-un-antidepresseur-concerne-par-des-difficultes-d-approvisionnement-5000400?at_medium=lien_RSS&at_locale=56#clomipramine,clomipramine,clomipramine,Médicament : un antidépresseur concerné par des difficultés d'approvisionnement,2026-12-23T19:24:20+01:00,,https://www.ici.fr/infos/sante-sciences/medicament-un-antidepresseur-concerne-par-des-difficultes-d-approvisionnement-5000400?at_medium=lien_RSS&at_locale=56
+2026-12-24T15:03:58+01:00,presse:lequotidiendupharmacien.fr,debut,http://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/alerte-sur-des-tensions-en-clomipramine#clomipramine,clomipramine,clomipramine,Alerte sur des tensions en clomipramine,2026-12-24T15:00:00+01:00,,http://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/alerte-sur-des-tensions-en-clomipramine
+2026-12-24T15:03:58+01:00,voisins:Belgique,debut,C07AG01,labetalol,C07AG01,1,,,
+2026-12-24T15:03:58+01:00,voisins:Belgique,debut,M01AX05,glucosamine,M01AX05,1,,,
+2026-12-24T15:03:58+01:00,voisins:Belgique,fin,R06AB54,,R06AB54,1,,,
+2026-12-24T15:03:58+01:00,voisins:Italie,debut,M01AB15,,M01AB15,1,,,
