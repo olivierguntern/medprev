@@ -464,14 +464,6 @@
 "publie": "28/11/2025",
 "valeur": "Remise"
 },
-"cyanokit-5-g-poudre-pour-solution-pour-perfusion-hydroxocobalamine": {
-"cle": "hydroxocobalamine",
-"debut": "12/05/2026",
-"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/cyanokit-5-g-poudre-pour-solution-pour-perfusion-hydroxocobalamine",
-"nom": "Cyanokit 5 g, poudre pour solution pour perfusion",
-"publie": "18/10/2024",
-"valeur": "Remise"
-},
 "cynomel-0-025-mg-comprime-secable-liothyronine-sodique": {
 "cle": "liothyronine",
 "debut": "31/10/2025",
@@ -671,14 +663,6 @@
 "nom": "Eskazole 400 mg, comprimé",
 "publie": "26/05/2026",
 "valeur": "Rupture"
-},
-"etopophos-100-mg-lyophilisat-pour-usage-parenteral-etoposide": {
-"cle": "etoposide",
-"debut": "26/05/2026",
-"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/etopophos-100-mg-lyophilisat-pour-usage-parenteral-etoposide",
-"nom": "Etopophos 100 mg, lyophilisat pour usage parentéral",
-"publie": "09/04/2026",
-"valeur": "Remise"
 },
 "eurobiol-40-000-u-gelule-gastro-resistante-poudre-de-pancreas": {
 "cle": "pancreas",
@@ -1640,20 +1624,20 @@
 "publie": "23/10/2026",
 "valeur": "Tension"
 },
+"paxlovid-150-mg-100-mg-comprime-pellicule-nirmatrelvir-ritonavir": {
+"cle": "nirmatrelvir+ritonavir",
+"debut": "",
+"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/paxlovid-150-mg-100-mg-comprime-pellicule-nirmatrelvir-ritonavir",
+"nom": "Paxlovid 150 mg + 100 mg, comprimé pelliculé",
+"publie": "24/12/2026",
+"valeur": "Tension"
+},
 "pediaven-ap-hp-g15-solution-pour-perfusion-acide-glutamique-magnesium-lactate-de": {
 "cle": "acide glutamique",
 "debut": "10/11/2026",
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/pediaven-ap-hp-g15-solution-pour-perfusion-acide-glutamique-magnesium-lactate-de",
 "nom": "Pediaven AP-HP G15, solution pour perfusion",
 "publie": "23/10/2026",
-"valeur": "Remise"
-},
-"pegasys-90-microgrammes-135-microgrammes-et-180-microgrammes-solution-injectable-en-seringue-preremplie-peginterferon-alfa-2a": {
-"cle": "peginterferon",
-"debut": "06/10/2025",
-"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/pegasys-90-microgrammes-135-microgrammes-et-180-microgrammes-solution-injectable-en-seringue-preremplie-peginterferon-alfa-2a",
-"nom": "Pegasys 90 microgrammes, 135 microgrammes et 180 microgrammes solution injectable en seringue préremplie",
-"publie": "23/11/2023",
 "valeur": "Remise"
 },
 "pentasa-1-g-et-2-g-granules-en-sachet-et-pentasa-1-g-suppositoire-mesalazine": {
@@ -1815,6 +1799,14 @@
 "nom": "Repevax, suspension injectable en seringue préremplie. Vaccin diphtérique, tétanique, coquelucheux (acellulaire, multicomposé) et poliomyélitique (inactivé),",
 "publie": "09/10/2024",
 "valeur": "Remise"
+},
+"revatio-10-mg-ml-poudre-pour-suspension-buvable-sildenafil-citrate-de": {
+"cle": "sildenafil",
+"debut": "",
+"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/revatio-10-mg-ml-poudre-pour-suspension-buvable-sildenafil-citrate-de",
+"nom": "Revatio 10 mg/ml, poudre pour suspension buvable",
+"publie": "24/12/2026",
+"valeur": "Tension"
 },
 "ribarivine-biogaran-200-mg-400-mg-comprime-pellicule-ribavirine": {
 "cle": "ribavirine",
@@ -2256,14 +2248,6 @@
 "publie": "09/12/2026",
 "valeur": "Tension"
 },
-"vancomycine-viatris-125-mg-poudre-pour-solution-a-diluer-pour-perfusion-vancomycine-chlorhydrate-de": {
-"cle": "",
-"debut": "07/05/2026",
-"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/vancomycine-viatris-125-mg-poudre-pour-solution-a-diluer-pour-perfusion-vancomycine-chlorhydrate-de",
-"nom": "Vancomycine Viatris 125 mg, poudre pour solution à diluer pour perfusion-vancomycine",
-"publie": "18/03/2025",
-"valeur": "Remise"
-},
 "varilrix-poudre-et-solvant-pour-solution-injectable-en-seringue-preremplie-vaccin-varicelleux-vivant-virus-de-la-varicelle-souche-oka-vivant-attenue-mammiferes-humain-cellules-diploides-mrc-5": {
 "cle": "virus varicelle souche",
 "debut": "02/09/2026",
@@ -2478,22 +2462,6 @@
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/zypadhera-210-mg-poudre-et-solvant-pour-suspension-injectable-a-liberation-prolongee-olanzapine-pamoate-d-monohydrate",
 "nom": "Zypadhera 210 mg, poudre et solvant pour suspension injectable à libération prolongée",
 "publie": "28/08/2026",
-"valeur": "Remise"
-},
-"zypadhera-300-mg-poudre-et-solvant-pour-suspension-injectable-a-liberation-prolongee-olanzapine-pamoate-d-monohydrate": {
-"cle": "olanzapine",
-"debut": "24/06/2026",
-"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/zypadhera-300-mg-poudre-et-solvant-pour-suspension-injectable-a-liberation-prolongee-olanzapine-pamoate-d-monohydrate",
-"nom": "Zypadhera 300 mg, poudre et solvant pour suspension injectable à libération prolongée",
-"publie": "18/07/2024",
-"valeur": "Remise"
-},
-"zyvoxid-100-mg-5-ml-granules-pour-suspension-buvable-linezolide": {
-"cle": "linezolide",
-"debut": "24/06/2026",
-"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/zyvoxid-100-mg-5-ml-granules-pour-suspension-buvable-linezolide",
-"nom": "Zyvoxid 100 mg/5 ml, granulés pour suspension buvable",
-"publie": "26/05/2026",
 "valeur": "Remise"
 }
 },
@@ -5741,7 +5709,7 @@
 },
 "dinoprostone": {
 "cle": "dinoprostone",
-"nom": "PROSTINE E2 2 mg/3 g, gel vaginal",
+"nom": "PROSTINE E2 1 mg/3 g, gel vaginal",
 "valeur": "0.0521"
 },
 "gentamicine": {
@@ -5903,6 +5871,27 @@
 "lien": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/nozinan-en-tension-quelles-alternatives-proposer-au-comptoir",
 "nom": "nozinan",
 "valeur": "Nozinan en tension : quelles alternatives proposer au comptoir ?"
+},
+"https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/teralithe-lp-400-mg-un-lithium-importe-du-royaume-uni-prend-le-relais#furosemide": {
+"cle": "furosemide",
+"debut": "2026-12-24T12:41:00+01:00",
+"lien": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/teralithe-lp-400-mg-un-lithium-importe-du-royaume-uni-prend-le-relais",
+"nom": "furosemide",
+"valeur": "Teralithe LP 400 mg : un lithium importé du Royaume-Uni prend le relais"
+},
+"https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/teralithe-lp-400-mg-un-lithium-importe-du-royaume-uni-prend-le-relais#lithium": {
+"cle": "lithium",
+"debut": "2026-12-24T12:41:00+01:00",
+"lien": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/teralithe-lp-400-mg-un-lithium-importe-du-royaume-uni-prend-le-relais",
+"nom": "teralithe",
+"valeur": "Teralithe LP 400 mg : un lithium importé du Royaume-Uni prend le relais"
+},
+"https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/teralithe-lp-400-mg-un-lithium-importe-du-royaume-uni-prend-le-relais#tirzepatide": {
+"cle": "tirzepatide",
+"debut": "2026-12-24T12:41:00+01:00",
+"lien": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/teralithe-lp-400-mg-un-lithium-importe-du-royaume-uni-prend-le-relais",
+"nom": "mounjaro",
+"valeur": "Teralithe LP 400 mg : un lithium importé du Royaume-Uni prend le relais"
 },
 "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/venlafaxine-retour-a-la-normale-attendu-au-premier-semestre-2027#venlafaxine": {
 "cle": "venlafaxine",
@@ -6902,6 +6891,76 @@
 "nom": "venlafaxine",
 "valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaine 51)"
 },
+"https://www.vidal.fr/actualites/38741-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-51-et-52.html#acebutolol": {
+"cle": "acebutolol",
+"debut": "2026-12-24T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38741-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-51-et-52.html",
+"nom": "sectral",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 51 et 52)"
+},
+"https://www.vidal.fr/actualites/38741-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-51-et-52.html#bosentan": {
+"cle": "bosentan",
+"debut": "2026-12-24T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38741-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-51-et-52.html",
+"nom": "bosentan",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 51 et 52)"
+},
+"https://www.vidal.fr/actualites/38741-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-51-et-52.html#clomipramine": {
+"cle": "clomipramine",
+"debut": "2026-12-24T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38741-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-51-et-52.html",
+"nom": "clomipramine",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 51 et 52)"
+},
+"https://www.vidal.fr/actualites/38741-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-51-et-52.html#fluorouracile": {
+"cle": "fluorouracile",
+"debut": "2026-12-24T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38741-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-51-et-52.html",
+"nom": "fluorouracile",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 51 et 52)"
+},
+"https://www.vidal.fr/actualites/38741-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-51-et-52.html#fluoxetine": {
+"cle": "fluoxetine",
+"debut": "2026-12-24T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38741-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-51-et-52.html",
+"nom": "fluoxetine",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 51 et 52)"
+},
+"https://www.vidal.fr/actualites/38741-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-51-et-52.html#insuline glulisine": {
+"cle": "insuline glulisine",
+"debut": "2026-12-24T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38741-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-51-et-52.html",
+"nom": "insuline glulisine",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 51 et 52)"
+},
+"https://www.vidal.fr/actualites/38741-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-51-et-52.html#lithium": {
+"cle": "lithium",
+"debut": "2026-12-24T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38741-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-51-et-52.html",
+"nom": "teralithe",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 51 et 52)"
+},
+"https://www.vidal.fr/actualites/38741-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-51-et-52.html#olanzapine": {
+"cle": "olanzapine",
+"debut": "2026-12-24T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38741-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-51-et-52.html",
+"nom": "olanzapine",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 51 et 52)"
+},
+"https://www.vidal.fr/actualites/38741-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-51-et-52.html#oseltamivir": {
+"cle": "oseltamivir",
+"debut": "2026-12-24T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38741-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-51-et-52.html",
+"nom": "tamiflu",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 51 et 52)"
+},
+"https://www.vidal.fr/actualites/38741-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-51-et-52.html#rivaroxaban": {
+"cle": "rivaroxaban",
+"debut": "2026-12-24T00:00:00+01:00",
+"lien": "https://www.vidal.fr/actualites/38741-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-51-et-52.html",
+"nom": "xarelto",
+"valeur": "Disponibilité des médicaments en ville et à l’hôpital (semaines 51 et 52)"
+},
 "https://www.vidal.fr/actualites/38744-fluoxetine-orale-les-initiations-peuvent-reprendre.html#fluoxetine": {
 "cle": "fluoxetine",
 "debut": "2026-12-23T00:00:00+01:00",
@@ -6915,6 +6974,11 @@
 "cle": "pilocarpine",
 "nom": "PILOCARPINE 2 POUR CENT FAURE, collyre en solution en récipient unidose",
 "valeur": "Manque aussi en ce moment : Belgique, Italie"
+},
+"60232334": {
+"cle": "hydroxocobalamine",
+"nom": "CYANOKIT 5 g, poudre pour solution pour perfusion",
+"valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "60407463": {
 "cle": "iobitridol",
@@ -6973,7 +7037,7 @@
 },
 "61572941": {
 "cle": "erythromycine",
-"nom": "ERYTHROCINE 500 mg, poudre pour solution à diluer pour perfusion",
+"nom": "ERYTHROCINE 1 g, poudre pour solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "61855583": {
@@ -6998,7 +7062,7 @@
 },
 "62103459": {
 "cle": "pemetrexed",
-"nom": "PEMETREXED ACCORD 25 mg/mL, solution à diluer pour perfusion",
+"nom": "PEMETREXED STRAGEN 25 mg/mL, solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "62279329": {
@@ -7013,7 +7077,7 @@
 },
 "62789435": {
 "cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
-"nom": "PRIMENE 10 %, solution injectable pour perfusion",
+"nom": "VINTENE, solution injectable pour perfusion",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "62823503": {
@@ -7263,7 +7327,7 @@
 "B01AE07": {
 "cle": "dabigatran",
 "nom": "B01AE07",
-"valeur": "4"
+"valeur": "3"
 },
 "B01AF01": {
 "cle": "rivaroxaban",
@@ -7384,11 +7448,6 @@
 "cle": "propranolol",
 "nom": "C07AA05",
 "valeur": "2"
-},
-"C07AB02": {
-"cle": "metoprolol",
-"nom": "C07AB02",
-"valeur": "1"
 },
 "C07AG01": {
 "cle": "labetalol",
@@ -8293,7 +8352,7 @@
 "N01BB09": {
 "cle": "ropivacaine",
 "nom": "N01BB09",
-"valeur": "3"
+"valeur": "4"
 },
 "N02AB02": {
 "cle": "",
@@ -8688,12 +8747,12 @@
 "V08AB07": {
 "cle": "ioversol",
 "nom": "V08AB07",
-"valeur": "2"
+"valeur": "3"
 },
 "V08AB11": {
 "cle": "iobitridol",
 "nom": "V08AB11",
-"valeur": "3"
+"valeur": "4"
 },
 "V08CA02": {
 "cle": "dota+gadolinium",
@@ -9003,7 +9062,7 @@
 "valeur": "1"
 },
 "B05BA01": {
-"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
+"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "3"
 },
@@ -11160,7 +11219,7 @@
 "valeur": "2"
 },
 "B05BA01": {
-"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
+"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "5"
 },

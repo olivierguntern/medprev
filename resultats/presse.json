@@ -242,6 +242,27 @@
 "titre": "Nozinan en tension : quelles alternatives proposer au comptoir ?",
 "vu": "2026-12-08T19:42:49+01:00"
 },
+"https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/teralithe-lp-400-mg-un-lithium-importe-du-royaume-uni-prend-le-relais": {
+"cles": [
+[
+"furosemide",
+"furosemide"
+],
+[
+"lithium",
+"teralithe"
+],
+[
+"tirzepatide",
+"mounjaro"
+]
+],
+"date": "2026-12-24T12:41:00+01:00",
+"lu": true,
+"site": "lemoniteurdespharmacies.fr",
+"titre": "Teralithe LP 400 mg : un lithium importé du Royaume-Uni prend le relais",
+"vu": "2026-12-24T18:56:49+01:00"
+},
 "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/venlafaxine-retour-a-la-normale-attendu-au-premier-semestre-2027": {
 "cles": [
 [
@@ -979,6 +1000,55 @@
 "site": "vidal.fr",
 "titre": "Disponibilité des médicaments en ville et à l’hôpital (semaine 51)",
 "vu": "2026-12-17T18:21:15+01:00"
+},
+"https://www.vidal.fr/actualites/38741-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-51-et-52.html": {
+"cles": [
+[
+"acebutolol",
+"sectral"
+],
+[
+"bosentan",
+"bosentan"
+],
+[
+"clomipramine",
+"clomipramine"
+],
+[
+"fluorouracile",
+"fluorouracile"
+],
+[
+"fluoxetine",
+"fluoxetine"
+],
+[
+"insuline glulisine",
+"insuline glulisine"
+],
+[
+"lithium",
+"teralithe"
+],
+[
+"olanzapine",
+"olanzapine"
+],
+[
+"oseltamivir",
+"tamiflu"
+],
+[
+"rivaroxaban",
+"xarelto"
+]
+],
+"date": "2026-12-24T00:00:00+01:00",
+"lu": true,
+"site": "vidal.fr",
+"titre": "Disponibilité des médicaments en ville et à l’hôpital (semaines 51 et 52)",
+"vu": "2026-12-24T18:56:49+01:00"
 },
 "https://www.vidal.fr/actualites/38744-fluoxetine-orale-les-initiations-peuvent-reprendre.html": {
 "cles": [
