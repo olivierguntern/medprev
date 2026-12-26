@@ -7696,7 +7696,7 @@
 "G03AA10": {
 "cle": "",
 "nom": "G03AA10",
-"valeur": "3"
+"valeur": "2"
 },
 "G03AA12": {
 "cle": "",
@@ -8772,11 +8772,6 @@
 "cle": "gadoteridol",
 "nom": "V08CA04",
 "valeur": "2"
-},
-"V08CA08": {
-"cle": "gadobenate",
-"nom": "V08CA08",
-"valeur": "1"
 },
 "V08CA09": {
 "cle": "gadobutrol",
