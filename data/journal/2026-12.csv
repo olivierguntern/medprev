@@ -2907,3 +2907,14 @@ vu_le,source,evenement,id,cle,nom,valeur,debut,publie,lien
 2026-12-24T18:57:38+01:00,voisins:Belgique,fin,C07AB02,metoprolol,C07AB02,1,,,
 2026-12-25T22:59:29+01:00,presse:bfmtv.com,debut,https://www.bfmtv.com/sante/le-plus-beau-jour-de-ma-vie-valerie-paecht-atteinte-d-un-cancer-du-pancreas-salue-l-acces-accelere-au-medicament-rasaonque-en-france_AD-202612250224.html#pancreas,pancreas,pancreas,"""Le plus beau jour de ma vie"": Valérie Paecht, atteinte d'un cancer du pancréas, salue l'accès accéléré au médicament Rasonque en France",2026-12-25T15:43:30+01:00,,https://www.bfmtv.com/sante/le-plus-beau-jour-de-ma-vie-valerie-paecht-atteinte-d-un-cancer-du-pancreas-salue-l-acces-accelere-au-medicament-rasaonque-en-france_AD-202612250224.html
 2026-12-26T14:24:09+01:00,voisins:Belgique,fin,V08CA08,gadobenate,V08CA08,1,,,
+2026-12-28T17:55:01+01:00,ansm,change,valproate-de-sodium-aguettant-400-mg-4-ml-solution-injectable-sodium-valproate-de,valproate,"Valproate de sodium Aguettant 400 mg/4 ml, solution injectable",Remise,,09/12/2026,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/valproate-de-sodium-aguettant-400-mg-4-ml-solution-injectable-sodium-valproate-de
+2026-12-28T17:55:01+01:00,regle-voisins,debut,61428656,sacubitril,"ENTRESTO 24 mg/26 mg, comprimé pelliculé","Manque aussi en ce moment : Belgique, Italie",,,
+2026-12-28T17:55:01+01:00,regle-voisins,debut,62386427,iloprost,"ILOPROST ZENTIVA 100 microgrammes/mL, solution à diluer pour perfusion","Manque aussi en ce moment : Espagne, Italie",,,
+2026-12-28T17:55:01+01:00,voisins:Belgique,debut,C09DX04,sacubitril,C09DX04,1,,,
+2026-12-28T17:55:01+01:00,voisins:Belgique,fin,J01DD01,cefotaxime,J01DD01,1,,,
+2026-12-28T17:55:01+01:00,voisins:Espagne,debut,B01AC11,iloprost,B01AC11,1,,,
+2026-12-28T17:55:01+01:00,voisins:Espagne,debut,J01CR05,piperacilline+tazobactam,J01CR05,1,,,
+2026-12-28T17:55:01+01:00,voisins:Espagne,fin,L01EF02,ribociclib,L01EF02,1,,,
+2026-12-28T17:55:01+01:00,voisins:Espagne,fin,S01CA01,dexamethasone+oxytetracycline,S01CA01,1,,,
+2026-12-28T17:55:01+01:00,voisins:Italie,debut,A06AX01,,A06AX01,1,,,
+2026-12-28T17:55:01+01:00,voisins:Italie,debut,J01DD04,ceftriaxone,J01DD04,1,,,

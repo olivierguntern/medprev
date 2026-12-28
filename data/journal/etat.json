@@ -2242,11 +2242,11 @@
 },
 "valproate-de-sodium-aguettant-400-mg-4-ml-solution-injectable-sodium-valproate-de": {
 "cle": "valproate",
-"debut": "01/12/2026",
+"debut": "",
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/valproate-de-sodium-aguettant-400-mg-4-ml-solution-injectable-sodium-valproate-de",
 "nom": "Valproate de sodium Aguettant 400 mg/4 ml, solution injectable",
 "publie": "09/12/2026",
-"valeur": "Tension"
+"valeur": "Remise"
 },
 "varilrix-poudre-et-solvant-pour-solution-injectable-en-seringue-preremplie-vaccin-varicelleux-vivant-virus-de-la-varicelle-souche-oka-vivant-attenue-mammiferes-humain-cellules-diploides-mrc-5": {
 "cle": "virus varicelle souche",
@@ -7039,6 +7039,11 @@
 "nom": "BONDRONAT 6 mg, solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
+"61428656": {
+"cle": "sacubitril",
+"nom": "ENTRESTO 24 mg/26 mg, comprimé pelliculé",
+"valeur": "Manque aussi en ce moment : Belgique, Italie"
+},
 "61467730": {
 "cle": "ispaghul+ispaghul+tegument",
 "nom": "SPAGULAX SANS SUCRE, poudre effervescente pour suspension buvable en sachet-dose",
@@ -7051,7 +7056,7 @@
 },
 "61855583": {
 "cle": "adenosine",
-"nom": "ADENOSINE MEDISOL 6 mg/2 ml, solution injectable",
+"nom": "ADENOSINE HIKMA 6 mg/2 mL, solution injectable",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "61962699": {
@@ -7078,6 +7083,11 @@
 "cle": "antigene surface hepatite",
 "nom": "ENGERIX B 20 microgrammes/1 mL, suspension injectable en seringue préremplie. Vaccin de l'hépatite B (ADNr), (adsorbé) (VHB)",
 "valeur": "Manque aussi en ce moment : Belgique, Italie"
+},
+"62386427": {
+"cle": "iloprost",
+"nom": "ILOPROST ZENTIVA 100 microgrammes/mL, solution à diluer pour perfusion",
+"valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "62409751": {
 "cle": "gadobutrol",
@@ -7189,7 +7199,7 @@
 "67756752": {
 "cle": "dexamethasone+neomycine",
 "nom": "CHIBRO CADRON, collyre en flacon",
-"valeur": "Ventes en France : 1 500 boîtes par mois d'avril à juin 2026, contre 30 817 d'habitude ; Manque aussi en ce moment : Belgique, Espagne, Italie"
+"valeur": "Ventes en France : 1 500 boîtes par mois d'avril à juin 2026, contre 30 817 d'habitude ; Manque aussi en ce moment : Belgique, Italie"
 }
 },
 "voisins:Belgique": {
@@ -7321,7 +7331,7 @@
 "B01AC06": {
 "cle": "acide acetylsalicylique",
 "nom": "B01AC06",
-"valeur": "1"
+"valeur": "2"
 },
 "B01AC17": {
 "cle": "tirofiban",
@@ -7557,6 +7567,11 @@
 "cle": "",
 "nom": "C09DX03",
 "valeur": "6"
+},
+"C09DX04": {
+"cle": "sacubitril",
+"nom": "C09DX04",
+"valeur": "1"
 },
 "C10AA01": {
 "cle": "simvastatine",
@@ -7911,11 +7926,6 @@
 "J01DC02": {
 "cle": "cefuroxime",
 "nom": "J01DC02",
-"valeur": "1"
-},
-"J01DD01": {
-"cle": "cefotaxime",
-"nom": "J01DD01",
 "valeur": "1"
 },
 "J01DD02": {
@@ -8933,7 +8943,7 @@
 "A10BB12": {
 "cle": "glimepiride",
 "nom": "A10BB12",
-"valeur": "4"
+"valeur": "5"
 },
 "A10BD06": {
 "cle": "",
@@ -8998,11 +9008,16 @@
 "B01AC04": {
 "cle": "clopidogrel",
 "nom": "B01AC04",
-"valeur": "6"
+"valeur": "7"
 },
 "B01AC06": {
 "cle": "acide acetylsalicylique",
 "nom": "B01AC06",
+"valeur": "1"
+},
+"B01AC11": {
+"cle": "iloprost",
+"nom": "B01AC11",
 "valeur": "1"
 },
 "B01AC23": {
@@ -9138,7 +9153,7 @@
 "C01EB10": {
 "cle": "adenosine",
 "nom": "C01EB10",
-"valeur": "2"
+"valeur": "1"
 },
 "C01EB17": {
 "cle": "ivabradine",
@@ -9528,7 +9543,7 @@
 "G04BD11": {
 "cle": "fesoterodine",
 "nom": "G04BD11",
-"valeur": "1"
+"valeur": "2"
 },
 "G04BE03": {
 "cle": "sildenafil",
@@ -9599,6 +9614,11 @@
 "cle": "tigecycline",
 "nom": "J01AA12",
 "valeur": "2"
+},
+"J01CR05": {
+"cle": "piperacilline+tazobactam",
+"nom": "J01CR05",
+"valeur": "1"
 },
 "J01DB04": {
 "cle": "cefazoline",
@@ -9693,7 +9713,7 @@
 "J01XX01": {
 "cle": "fosfomycine",
 "nom": "J01XX01",
-"valeur": "5"
+"valeur": "4"
 },
 "J01XX08": {
 "cle": "linezolide",
@@ -9965,11 +9985,6 @@
 "nom": "L01EE03",
 "valeur": "1"
 },
-"L01EF02": {
-"cle": "ribociclib",
-"nom": "L01EF02",
-"valeur": "1"
-},
 "L01EG02": {
 "cle": "everolimus",
 "nom": "L01EG02",
@@ -10098,7 +10113,7 @@
 "L04AA32": {
 "cle": "apremilast",
 "nom": "L04AA32",
-"valeur": "6"
+"valeur": "5"
 },
 "L04AB06": {
 "cle": "golimumab",
@@ -10383,7 +10398,7 @@
 "N05AX08": {
 "cle": "risperidone",
 "nom": "N05AX08",
-"valeur": "13"
+"valeur": "14"
 },
 "N05AX12": {
 "cle": "aripiprazole",
@@ -10650,11 +10665,6 @@
 "nom": "S01BC03",
 "valeur": "4"
 },
-"S01CA01": {
-"cle": "dexamethasone+oxytetracycline",
-"nom": "S01CA01",
-"valeur": "1"
-},
 "S01ED01": {
 "cle": "timolol",
 "nom": "S01ED01",
@@ -10855,7 +10865,7 @@
 "A02BC01": {
 "cle": "omeprazole",
 "nom": "A02BC01",
-"valeur": "11"
+"valeur": "12"
 },
 "A02BC02": {
 "cle": "pantoprazole",
@@ -10895,7 +10905,7 @@
 "A03BA01": {
 "cle": "atropine",
 "nom": "A03BA01",
-"valeur": "1"
+"valeur": "2"
 },
 "A03BB01": {
 "cle": "butylbromure",
@@ -10950,6 +10960,11 @@
 "A06AH01": {
 "cle": "methylnaltrexone",
 "nom": "A06AH01",
+"valeur": "1"
+},
+"A06AX01": {
+"cle": "",
+"nom": "A06AX01",
 "valeur": "1"
 },
 "A07DA03": {
@@ -11240,7 +11255,7 @@
 "B05BB01": {
 "cle": "bicarbonate sodium",
 "nom": "B05BB01",
-"valeur": "22"
+"valeur": "23"
 },
 "B05BB02": {
 "cle": "chlorure potassium+chlorure sodium+glucose",
@@ -11445,7 +11460,7 @@
 "C07AB07": {
 "cle": "bisoprolol",
 "nom": "C07AB07",
-"valeur": "6"
+"valeur": "7"
 },
 "C07AB09": {
 "cle": "esmolol",
@@ -12135,12 +12150,17 @@
 "J01DD01": {
 "cle": "cefotaxime",
 "nom": "J01DD01",
-"valeur": "2"
+"valeur": "3"
 },
 "J01DD02": {
 "cle": "ceftazidime",
 "nom": "J01DD02",
 "valeur": "5"
+},
+"J01DD04": {
+"cle": "ceftriaxone",
+"nom": "J01DD04",
+"valeur": "1"
 },
 "J01DD14": {
 "cle": "",
@@ -13005,7 +13025,7 @@
 "N02AA01": {
 "cle": "morphine",
 "nom": "N02AA01",
-"valeur": "1"
+"valeur": "2"
 },
 "N02AA05": {
 "cle": "oxycodone",
@@ -13035,7 +13055,7 @@
 "N02BA51": {
 "cle": "acide acetylsalicylique+acide ascorbique",
 "nom": "N02BA51",
-"valeur": "3"
+"valeur": "4"
 },
 "N02BE01": {
 "cle": "paracetamol",
