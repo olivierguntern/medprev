@@ -360,6 +360,14 @@
 "publie": "09/12/2026",
 "valeur": "Tension"
 },
+"clomipramine-viatris-25-mg-comprime-pellicule-clomipramine-chlorhydrate-de": {
+"cle": "clomipramine",
+"debut": "",
+"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/clomipramine-viatris-25-mg-comprime-pellicule-clomipramine-chlorhydrate-de",
+"nom": "Clomipramine 25 mg, comprimé pelliculé",
+"publie": "11/07/2025",
+"valeur": "Tension"
+},
 "clopidogrel-75-mg-comprime-pellicule-clopidogrel-hydrogenosulfate-de": {
 "cle": "clopidogrel",
 "debut": "07/09/2026",
@@ -838,14 +846,6 @@
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/holoxan-1000-mg-poudre-pour-solution-injectable-et-2000-mg-poudre-pour-usage-parenteral-ifosfamide",
 "nom": "Holoxan 1000 mg, poudre pour solution injectable et 2000 mg, poudre pour usage parentéral",
 "publie": "08/12/2025",
-"valeur": "Tension"
-},
-"https-ansm-sante-fr-disponibilites-des-produits-de-sante-medicaments-clomipramine-viatris-25-mg-comprime-pellicule-clomipramine-chlorhydrate-de": {
-"cle": "clomipramine",
-"debut": "04/07/2025",
-"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/https-ansm-sante-fr-disponibilites-des-produits-de-sante-medicaments-clomipramine-viatris-25-mg-comprime-pellicule-clomipramine-chlorhydrate-de",
-"nom": "Clomipramine 25 mg, comprimé pelliculé",
-"publie": "11/07/2025",
 "valeur": "Tension"
 },
 "hydrocortisone-substipharm-100-mg-lyophilisat-flacon-et-solution-pour-usage-parenteral-hydrocortisone-hydrogenosuccinate-d": {
@@ -1648,6 +1648,14 @@
 "publie": "31/10/2025",
 "valeur": "Tension"
 },
+"phelinun-200-mg-poudre-et-solvant-pour-solution-a-diluer-pour-perfusion-melphalan-chlorhydrate-de": {
+"cle": "melphalan",
+"debut": "",
+"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/phelinun-200-mg-poudre-et-solvant-pour-solution-a-diluer-pour-perfusion-melphalan-chlorhydrate-de",
+"nom": "Phelinun 200 mg, poudre et solvant pour solution à diluer pour perfusion",
+"publie": "29/12/2026",
+"valeur": "Rupture"
+},
 "piperacilline-panpharma-4-g-poudre-pour-solution-injectable-i-m-i-v-piperacilline-sodique": {
 "cle": "piperacilline",
 "debut": "13/08/2025",
@@ -1982,6 +1990,14 @@
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-bosentan-monohydrate-62-5-mg-bosentan-monohydrate",
 "nom": "Spécialités à base de bosentan monohydraté 62,5 mg",
 "publie": "22/12/2026",
+"valeur": "Tension"
+},
+"specialites-a-base-de-cefixime-enfants-100-mg-5-ml-poudre-pour-suspension-buvable-en-flacon-cefixime": {
+"cle": "cefixime",
+"debut": "",
+"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-cefixime-enfants-100-mg-5-ml-poudre-pour-suspension-buvable-en-flacon-cefixime",
+"nom": "Spécialités à base de céfixime enfants 100 mg/5 ml, poudre pour suspension buvable en flacon",
+"publie": "29/12/2026",
 "valeur": "Tension"
 },
 "specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine": {
@@ -2402,7 +2418,7 @@
 },
 "xurta-20-mg-et-40-mg-gelule-lisdexamfetamine-dimesilate-de": {
 "cle": "lisdexamfetamine",
-"debut": "23/11/2026",
+"debut": "",
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/xurta-20-mg-et-40-mg-gelule-lisdexamfetamine-dimesilate-de",
 "nom": "Xurta 20 mg et 40 mg, gélule",
 "publie": "10/12/2026",
@@ -5709,7 +5725,7 @@
 },
 "dinoprostone": {
 "cle": "dinoprostone",
-"nom": "PROSTINE E2 1 mg/3 g, gel vaginal",
+"nom": "PROSTINE E2 2 mg/3 g, gel vaginal",
 "valeur": "0.0521"
 },
 "gentamicine": {
@@ -5908,6 +5924,20 @@
 "lien": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/venlafaxine-retour-a-la-normale-attendu-au-premier-semestre-2027",
 "nom": "venlafaxine",
 "valeur": "Venlafaxine : retour à la normale attendu au premier semestre 2027"
+},
+"https://www.lemoniteurdespharmacies.fr/therapeutique/vigilances/cefixime-pediatrique-tension-en-ville-jusquen-mars-2027#cefixime": {
+"cle": "cefixime",
+"debut": "2026-12-29T16:19:00+01:00",
+"lien": "https://www.lemoniteurdespharmacies.fr/therapeutique/vigilances/cefixime-pediatrique-tension-en-ville-jusquen-mars-2027",
+"nom": "cefixime",
+"valeur": "Céfixime pédiatrique : tension en ville jusqu’en mars 2027"
+},
+"https://www.lemoniteurdespharmacies.fr/therapeutique/vigilances/cefixime-pediatrique-tension-en-ville-jusquen-mars-2027#furosemide": {
+"cle": "furosemide",
+"debut": "2026-12-29T16:19:00+01:00",
+"lien": "https://www.lemoniteurdespharmacies.fr/therapeutique/vigilances/cefixime-pediatrique-tension-en-ville-jusquen-mars-2027",
+"nom": "furosemide",
+"valeur": "Céfixime pédiatrique : tension en ville jusqu’en mars 2027"
 },
 "https://www.lemoniteurdespharmacies.fr/therapeutique/vigilances/malocide-daraprim-les-points-a-connaitre-en-cas-de-grossesse#pyrimethamine": {
 "cle": "pyrimethamine",
@@ -7051,7 +7081,7 @@
 },
 "61572941": {
 "cle": "erythromycine",
-"nom": "ERYTHROCINE 1 g, poudre pour solution à diluer pour perfusion",
+"nom": "ERYTHROCINE 500 mg, poudre pour solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "61855583": {
@@ -7076,7 +7106,7 @@
 },
 "62103459": {
 "cle": "pemetrexed",
-"nom": "PEMETREXED STRAGEN 25 mg/mL, solution à diluer pour perfusion",
+"nom": "PEMETREXED ACCORD 25 mg/mL, solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "62279329": {
@@ -7263,11 +7293,6 @@
 "nom": "A06AD65",
 "valeur": "5"
 },
-"A06AG01": {
-"cle": "",
-"nom": "A06AG01",
-"valeur": "1"
-},
 "A07BA01": {
 "cle": "",
 "nom": "A07BA01",
@@ -7291,7 +7316,7 @@
 "A10BB09": {
 "cle": "gliclazide",
 "nom": "A10BB09",
-"valeur": "1"
+"valeur": "2"
 },
 "A10BJ05": {
 "cle": "dulaglutide",
@@ -8283,11 +8308,6 @@
 "nom": "M01AB05",
 "valeur": "3"
 },
-"M01AE17": {
-"cle": "",
-"nom": "M01AE17",
-"valeur": "1"
-},
 "M01AH01": {
 "cle": "celecoxib",
 "nom": "M01AH01",
@@ -9175,11 +9195,6 @@
 "nom": "C03CA02",
 "valeur": "1"
 },
-"C03DA01": {
-"cle": "spironolactone",
-"nom": "C03DA01",
-"valeur": "1"
-},
 "C04AD03": {
 "cle": "",
 "nom": "C04AD03",
@@ -9515,11 +9530,6 @@
 "nom": "G03GA01",
 "valeur": "1"
 },
-"G03XC02": {
-"cle": "",
-"nom": "G03XC02",
-"valeur": "1"
-},
 "G04BD04": {
 "cle": "oxybutynine",
 "nom": "G04BD04",
@@ -9548,7 +9558,7 @@
 "G04BE08": {
 "cle": "tadalafil",
 "nom": "G04BE08",
-"valeur": "5"
+"valeur": "4"
 },
 "G04CA04": {
 "cle": "silodosine",
@@ -9853,7 +9863,7 @@
 "L01AA09": {
 "cle": "bendamustine",
 "nom": "L01AA09",
-"valeur": "9"
+"valeur": "10"
 },
 "L01AC01": {
 "cle": "thiotepa",
@@ -9923,7 +9933,7 @@
 "L01CD01": {
 "cle": "paclitaxel",
 "nom": "L01CD01",
-"valeur": "2"
+"valeur": "4"
 },
 "L01CD02": {
 "cle": "docetaxel",
@@ -9954,11 +9964,6 @@
 "cle": "mitomycine",
 "nom": "L01DC03",
 "valeur": "2"
-},
-"L01EA01": {
-"cle": "imatinib",
-"nom": "L01EA01",
-"valeur": "1"
 },
 "L01EB02": {
 "cle": "erlotinib",
@@ -10303,7 +10308,7 @@
 "N02CC01": {
 "cle": "sumatriptan",
 "nom": "N02CC01",
-"valeur": "2"
+"valeur": "1"
 },
 "N02CC04": {
 "cle": "rizatriptan",
@@ -10483,7 +10488,7 @@
 "N06AB10": {
 "cle": "escitalopram",
 "nom": "N06AB10",
-"valeur": "6"
+"valeur": "4"
 },
 "N06AX05": {
 "cle": "",
@@ -10508,7 +10513,7 @@
 "N06BA09": {
 "cle": "",
 "nom": "N06BA09",
-"valeur": "4"
+"valeur": "5"
 },
 "N06BX06": {
 "cle": "",
@@ -10793,7 +10798,7 @@
 "V08AB10": {
 "cle": "iomeprol",
 "nom": "V08AB10",
-"valeur": "14"
+"valeur": "2"
 },
 "V08BA01": {
 "cle": "baryum",
@@ -10962,6 +10967,11 @@
 "nom": "A06AX01",
 "valeur": "1"
 },
+"A06AX04": {
+"cle": "",
+"nom": "A06AX04",
+"valeur": "1"
+},
 "A07DA03": {
 "cle": "loperamide",
 "nom": "A07DA03",
@@ -11050,7 +11060,7 @@
 "A10BH02": {
 "cle": "vildagliptine",
 "nom": "A10BH02",
-"valeur": "1"
+"valeur": "2"
 },
 "A10BX02": {
 "cle": "repaglinide",
@@ -11220,7 +11230,7 @@
 "B03XA01": {
 "cle": "epoetine alfa",
 "nom": "B03XA01",
-"valeur": "21"
+"valeur": "15"
 },
 "B05AA01": {
 "cle": "albumine",
@@ -11246,6 +11256,11 @@
 "cle": "glucose",
 "nom": "B05BA03",
 "valeur": "10"
+},
+"B05BA10": {
+"cle": "acetate magnesium+acetate potassium+acetate sodium+acide aspartique+acide glutamique+alanine+arginine+calcium chlorure+chlorure sodium+glucose+glycine+histidine+huile soja raffinee+hydroxyde sodium+isoleucine+leucine+lysine+methionine+monosodique phosphate+phenylalanine+proline+serine+threonine+triglycerides+tryptophane+valine+zinc",
+"nom": "B05BA10",
+"valeur": "1"
 },
 "B05BB01": {
 "cle": "bicarbonate sodium",
@@ -11275,7 +11290,7 @@
 "B05XA02": {
 "cle": "",
 "nom": "B05XA02",
-"valeur": "2"
+"valeur": "1"
 },
 "B05XA03": {
 "cle": "chlorure sodium",
@@ -11365,7 +11380,7 @@
 "C01DA02": {
 "cle": "trinitrine",
 "nom": "C01DA02",
-"valeur": "3"
+"valeur": "1"
 },
 "C01DA14": {
 "cle": "",
@@ -12490,7 +12505,7 @@
 "L01AX03": {
 "cle": "temozolomide",
 "nom": "L01AX03",
-"valeur": "12"
+"valeur": "17"
 },
 "L01BA04": {
 "cle": "pemetrexed",
@@ -12500,7 +12515,7 @@
 "L01BC01": {
 "cle": "cytarabine",
 "nom": "L01BC01",
-"valeur": "2"
+"valeur": "3"
 },
 "L01BC02": {
 "cle": "fluorouracile",
@@ -12540,17 +12555,17 @@
 "L01CA04": {
 "cle": "vinorelbine",
 "nom": "L01CA04",
-"valeur": "1"
+"valeur": "3"
 },
 "L01CB01": {
 "cle": "etoposide",
 "nom": "L01CB01",
-"valeur": "3"
+"valeur": "4"
 },
 "L01CD01": {
 "cle": "paclitaxel",
 "nom": "L01CD01",
-"valeur": "6"
+"valeur": "7"
 },
 "L01CD02": {
 "cle": "docetaxel",
@@ -12620,7 +12635,7 @@
 "L01EX03": {
 "cle": "pazopanib",
 "nom": "L01EX03",
-"valeur": "1"
+"valeur": "3"
 },
 "L01EX09": {
 "cle": "esilate",
@@ -12805,7 +12820,7 @@
 "L04AX06": {
 "cle": "pomalidomide",
 "nom": "L04AX06",
-"valeur": "7"
+"valeur": "8"
 },
 "L04AX07": {
 "cle": "dimethyle",
@@ -13080,7 +13095,7 @@
 "N02BF02": {
 "cle": "pregabaline",
 "nom": "N02BF02",
-"valeur": "22"
+"valeur": "23"
 },
 "N02CC01": {
 "cle": "sumatriptan",
@@ -13687,6 +13702,11 @@
 "nom": "S01XA20",
 "valeur": "3"
 },
+"S02AA15": {
+"cle": "",
+"nom": "S02AA15",
+"valeur": "1"
+},
 "S03BA01": {
 "cle": "",
 "nom": "S03BA01",
@@ -13715,7 +13735,7 @@
 "V03AC03": {
 "cle": "deferasirox",
 "nom": "V03AC03",
-"valeur": "5"
+"valeur": "6"
 },
 "V03AE01": {
 "cle": "polystyrene",
