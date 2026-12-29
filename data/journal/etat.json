@@ -7291,7 +7291,7 @@
 "A10BB09": {
 "cle": "gliclazide",
 "nom": "A10BB09",
-"valeur": "2"
+"valeur": "1"
 },
 "A10BJ05": {
 "cle": "dulaglutide",
@@ -7722,11 +7722,6 @@
 "cle": "",
 "nom": "G03AA18",
 "valeur": "2"
-},
-"G03AC10": {
-"cle": "",
-"nom": "G03AC10",
-"valeur": "1"
 },
 "G03BA03": {
 "cle": "testosterone",
@@ -8288,11 +8283,6 @@
 "nom": "M01AB05",
 "valeur": "3"
 },
-"M01AE01": {
-"cle": "ibuprofene",
-"nom": "M01AE01",
-"valeur": "1"
-},
 "M01AE17": {
 "cle": "",
 "nom": "M01AE17",
@@ -8581,7 +8571,7 @@
 "P01BB51": {
 "cle": "atovaquone+proguanil",
 "nom": "P01BB51",
-"valeur": "8"
+"valeur": "5"
 },
 "R01AD59": {
 "cle": "mometasone+olopatadine",
@@ -8731,6 +8721,11 @@
 "V03AB17": {
 "cle": "methylthioninium",
 "nom": "V03AB17",
+"valeur": "1"
+},
+"V03AB35": {
+"cle": "sugammadex",
+"nom": "V03AB35",
 "valeur": "1"
 },
 "V03AC03": {
@@ -12532,6 +12527,11 @@
 "nom": "L01CA01",
 "valeur": "1"
 },
+"L01CA02": {
+"cle": "vincristine",
+"nom": "L01CA02",
+"valeur": "1"
+},
 "L01CA03": {
 "cle": "vindesine",
 "nom": "L01CA03",
@@ -12795,7 +12795,7 @@
 "L04AX04": {
 "cle": "lenalidomide",
 "nom": "L04AX04",
-"valeur": "18"
+"valeur": "21"
 },
 "L04AX05": {
 "cle": "pirfenidone",
