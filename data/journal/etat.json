@@ -210,7 +210,7 @@
 },
 "bosentan-125-mg-comprime-pellicule-bosentan-monohydrate": {
 "cle": "bosentan",
-"debut": "17/03/2026",
+"debut": "",
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/bosentan-125-mg-comprime-pellicule-bosentan-monohydrate",
 "nom": "Bosentan 125 mg, comprimé pelliculé",
 "publie": "16/04/2026",
@@ -530,7 +530,7 @@
 },
 "diamox-500-mg-poudre-et-solvant-pour-preparation-injectable-acetazolamide": {
 "cle": "acetazolamide",
-"debut": "24/11/2026",
+"debut": "",
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/diamox-500-mg-poudre-et-solvant-pour-preparation-injectable-acetazolamide",
 "nom": "Diamox 500 mg, poudre et solvant pour préparation injectable",
 "publie": "02/12/2026",
@@ -1470,6 +1470,14 @@
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/neosynephrine-5-faure-collyre-en-solution-phenylephrine",
 "nom": "Néosynéphrine 5 % Faure, collyre en solution",
 "publie": "19/11/2025",
+"valeur": "Tension"
+},
+"neuleptil-4-pour-cent-solution-buvable-propericiazine": {
+"cle": "propericiazine",
+"debut": "",
+"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/neuleptil-4-pour-cent-solution-buvable-propericiazine",
+"nom": "Neuleptil 4 pour cent, solution buvable",
+"publie": "29/12/2026",
 "valeur": "Tension"
 },
 "nevirapine-teva-lp-400-mg-comprime-a-liberation-prolongee-nevirapine": {
@@ -5716,7 +5724,7 @@
 "bromocriptine": {
 "cle": "bromocriptine",
 "nom": "PARLODEL 2,5 mg, comprimé sécable",
-"valeur": "0.0531"
+"valeur": "0.0520"
 },
 "bumetanide": {
 "cle": "bumetanide",
@@ -5731,22 +5739,17 @@
 "gentamicine": {
 "cle": "gentamicine",
 "nom": "GENTAMICINE PANPHARMA 40 mg, solution injectable",
-"valeur": "0.0514"
-},
-"insuline glargine": {
-"cle": "insuline glargine",
-"nom": "TOUJEO 300 unités/ml DoubleStar, solution injectable en stylo prérempli",
-"valeur": "0.0502"
+"valeur": "0.0500"
 },
 "linezolide": {
 "cle": "linezolide",
 "nom": "ZYVOXID 100 mg/5 ml, granulés pour suspension buvable",
-"valeur": "0.0523"
+"valeur": "0.0516"
 },
 "nifedipine": {
 "cle": "nifedipine",
 "nom": "NIFEDIPINE VIATRIS L.P. 30 mg, comprimé pelliculé à libération prolongée",
-"valeur": "0.0540"
+"valeur": "0.0530"
 },
 "riociguat": {
 "cle": "riociguat",
@@ -5756,12 +5759,12 @@
 "ropinirole": {
 "cle": "ropinirole",
 "nom": "ROPINIROLE TEVA LP 2 mg, comprimé à libération prolongée",
-"valeur": "0.0562"
+"valeur": "0.0554"
 },
 "sotatercept": {
 "cle": "sotatercept",
 "nom": "WINREVAIR 45 mg, poudre et solvant pour solution injectable",
-"valeur": "0.0558"
+"valeur": "0.0549"
 }
 },
 "presse:bfmtv.com": {
@@ -7081,7 +7084,7 @@
 },
 "61572941": {
 "cle": "erythromycine",
-"nom": "ERYTHROCINE 500 mg, poudre pour solution à diluer pour perfusion",
+"nom": "ERYTHROCINE 1 g, poudre pour solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "61855583": {
@@ -7116,7 +7119,7 @@
 },
 "62386427": {
 "cle": "iloprost",
-"nom": "ILOPROST ZENTIVA 100 microgrammes/mL, solution à diluer pour perfusion",
+"nom": "ILOPROST TEVA 100 microgrammes/mL, solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "62409751": {
@@ -7126,7 +7129,7 @@
 },
 "62789435": {
 "cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
-"nom": "VINTENE, solution injectable pour perfusion",
+"nom": "PRIMENE 10 %, solution injectable pour perfusion",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "62823503": {
@@ -7444,7 +7447,7 @@
 "valeur": "1"
 },
 "B05XA06": {
-"cle": "monopotassique phosphate",
+"cle": "dipotassique phosphate",
 "nom": "B05XA06",
 "valeur": "1"
 },
@@ -9096,7 +9099,7 @@
 "valeur": "1"
 },
 "B05BA01": {
-"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
+"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "3"
 },
@@ -11243,7 +11246,7 @@
 "valeur": "2"
 },
 "B05BA01": {
-"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
+"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "5"
 },

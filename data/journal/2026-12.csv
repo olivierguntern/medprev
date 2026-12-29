@@ -2936,3 +2936,5 @@ vu_le,source,evenement,id,cle,nom,valeur,debut,publie,lien
 2026-12-29T16:12:03+01:00,voisins:Italie,debut,A06AX04,,A06AX04,1,,,
 2026-12-29T16:12:03+01:00,voisins:Italie,debut,B05BA10,acetate magnesium+acetate potassium+acetate sodium+acide aspartique+acide glutamique+alanine+arginine+calcium chlorure+chlorure sodium+glucose+glycine+histidine+huile soja raffinee+hydroxyde sodium+isoleucine+leucine+lysine+methionine+monosodique phosphate+phenylalanine+proline+serine+threonine+triglycerides+tryptophane+valine+zinc,B05BA10,1,,,
 2026-12-29T16:12:03+01:00,voisins:Italie,debut,S02AA15,,S02AA15,1,,,
+2026-12-29T20:11:31+01:00,ansm,debut,neuleptil-4-pour-cent-solution-buvable-propericiazine,propericiazine,"Neuleptil 4 pour cent, solution buvable",Tension,,29/12/2026,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/neuleptil-4-pour-cent-solution-buvable-propericiazine
+2026-12-29T20:11:31+01:00,modele,fin,insuline glargine,insuline glargine,"TOUJEO 300 unités/ml DoubleStar, solution injectable en stylo prérempli",0.0502,,,
