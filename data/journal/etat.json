@@ -10271,6 +10271,11 @@
 "nom": "N01BX04",
 "valeur": "1"
 },
+"N02AA01": {
+"cle": "morphine",
+"nom": "N02AA01",
+"valeur": "1"
+},
 "N02AA05": {
 "cle": "oxycodone",
 "nom": "N02AA05",
