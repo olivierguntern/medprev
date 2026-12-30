@@ -2938,3 +2938,9 @@ vu_le,source,evenement,id,cle,nom,valeur,debut,publie,lien
 2026-12-29T16:12:03+01:00,voisins:Italie,debut,S02AA15,,S02AA15,1,,,
 2026-12-29T20:11:31+01:00,ansm,debut,neuleptil-4-pour-cent-solution-buvable-propericiazine,propericiazine,"Neuleptil 4 pour cent, solution buvable",Tension,,29/12/2026,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/neuleptil-4-pour-cent-solution-buvable-propericiazine
 2026-12-29T20:11:31+01:00,modele,fin,insuline glargine,insuline glargine,"TOUJEO 300 unités/ml DoubleStar, solution injectable en stylo prérempli",0.0502,,,
+2026-12-30T15:31:15+01:00,ansm,debut,kytril-2-mg-comprime-pellicule-granisetron-chlorhydrate-de,granisetron,"Kytril 2 mg, comprimé pelliculé",Tension,,30/12/2026,https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/kytril-2-mg-comprime-pellicule-granisetron-chlorhydrate-de
+2026-12-30T15:31:15+01:00,voisins:Belgique,debut,V08AB09,iodixanol,V08AB09,1,,,
+2026-12-30T15:31:15+01:00,voisins:Espagne,debut,A10BG03,,A10BG03,1,,,
+2026-12-30T15:31:15+01:00,voisins:Espagne,fin,L01EX14,,L01EX14,1,,,
+2026-12-30T15:31:15+01:00,voisins:Espagne,debut,N03AA02,phenobarbital,N03AA02,1,,,
+2026-12-30T15:31:15+01:00,voisins:Espagne,fin,N04BA03,carbidopa+entacapone+levodopa,N04BA03,1,,,

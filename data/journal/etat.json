@@ -1008,6 +1008,14 @@
 "publie": "28/09/2026",
 "valeur": "Tension"
 },
+"kytril-2-mg-comprime-pellicule-granisetron-chlorhydrate-de": {
+"cle": "granisetron",
+"debut": "",
+"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/kytril-2-mg-comprime-pellicule-granisetron-chlorhydrate-de",
+"nom": "Kytril 2 mg, comprimé pelliculé",
+"publie": "30/12/2026",
+"valeur": "Tension"
+},
 "kytril-3-mg-3-ml-solution-injectable-1-ampoule-s-en-verre-de-3-ml-granisetron-chlorhydrate-de": {
 "cle": "granisetron",
 "debut": "04/11/2026",
@@ -5733,7 +5741,7 @@
 },
 "dinoprostone": {
 "cle": "dinoprostone",
-"nom": "PROSTINE E2 1 mg/3 g, gel vaginal",
+"nom": "PROSTINE E2 2 mg/3 g, gel vaginal",
 "valeur": "0.0521"
 },
 "gentamicine": {
@@ -7059,7 +7067,7 @@
 },
 "61179660": {
 "cle": "fibrinogene",
-"nom": "FIBRYGA 1 g, poudre et solvant pour solution injectable/pour perfusion",
+"nom": "CLOTTAFACT 1,5 g, poudre et solvant pour solution injectable",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "61189195": {
@@ -7109,7 +7117,7 @@
 },
 "62103459": {
 "cle": "pemetrexed",
-"nom": "PEMETREXED STRAGEN 25 mg/mL, solution à diluer pour perfusion",
+"nom": "PEMETREXED ACCORD 25 mg/mL, solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "62279329": {
@@ -7119,7 +7127,7 @@
 },
 "62386427": {
 "cle": "iloprost",
-"nom": "ILOPROST TEVA 100 microgrammes/mL, solution à diluer pour perfusion",
+"nom": "ILOPROST ZENTIVA 100 microgrammes/mL, solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "62409751": {
@@ -7129,7 +7137,7 @@
 },
 "62789435": {
 "cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
-"nom": "VINTENE, solution injectable pour perfusion",
+"nom": "PRIMENE 10 %, solution injectable pour perfusion",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "62823503": {
@@ -7594,7 +7602,7 @@
 "C09DX03": {
 "cle": "",
 "nom": "C09DX03",
-"valeur": "6"
+"valeur": "7"
 },
 "C09DX04": {
 "cle": "sacubitril",
@@ -7739,7 +7747,7 @@
 "G03AA10": {
 "cle": "",
 "nom": "G03AA10",
-"valeur": "2"
+"valeur": "3"
 },
 "G03AA12": {
 "cle": "",
@@ -7774,7 +7782,7 @@
 "G03DA04": {
 "cle": "progesterone",
 "nom": "G03DA04",
-"valeur": "1"
+"valeur": "3"
 },
 "G03FA04": {
 "cle": "",
@@ -8786,6 +8794,11 @@
 "nom": "V08AB07",
 "valeur": "3"
 },
+"V08AB09": {
+"cle": "iodixanol",
+"nom": "V08AB09",
+"valeur": "1"
+},
 "V08AB11": {
 "cle": "iobitridol",
 "nom": "V08AB11",
@@ -8921,7 +8934,7 @@
 "A06AD65": {
 "cle": "bicarbonate sodium+chlorure potassium+chlorure sodium+macrogol",
 "nom": "A06AD65",
-"valeur": "8"
+"valeur": "10"
 },
 "A06AX01": {
 "cle": "",
@@ -8972,6 +8985,11 @@
 "cle": "metformine+vildagliptine",
 "nom": "A10BD08",
 "valeur": "4"
+},
+"A10BG03": {
+"cle": "",
+"nom": "A10BG03",
+"valeur": "1"
 },
 "A10BH01": {
 "cle": "sitagliptine",
@@ -9091,7 +9109,7 @@
 "B03XA01": {
 "cle": "epoetine alfa",
 "nom": "B03XA01",
-"valeur": "6"
+"valeur": "5"
 },
 "B05AA01": {
 "cle": "albumine",
@@ -9099,7 +9117,7 @@
 "valeur": "1"
 },
 "B05BA01": {
-"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
+"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "3"
 },
@@ -9246,7 +9264,7 @@
 "C09AA02": {
 "cle": "enalapril",
 "nom": "C09AA02",
-"valeur": "6"
+"valeur": "7"
 },
 "C09AA05": {
 "cle": "ramipril",
@@ -9556,7 +9574,7 @@
 "G04BE03": {
 "cle": "sildenafil",
 "nom": "G04BE03",
-"valeur": "8"
+"valeur": "10"
 },
 "G04BE08": {
 "cle": "tadalafil",
@@ -9941,7 +9959,7 @@
 "L01CD02": {
 "cle": "docetaxel",
 "nom": "L01CD02",
-"valeur": "4"
+"valeur": "7"
 },
 "L01CX01": {
 "cle": "trabectedine",
@@ -10018,11 +10036,6 @@
 "nom": "L01EX09",
 "valeur": "5"
 },
-"L01EX14": {
-"cle": "",
-"nom": "L01EX14",
-"valeur": "1"
-},
 "L01FA01": {
 "cle": "rituximab",
 "nom": "L01FA01",
@@ -10051,7 +10064,7 @@
 "L01XG01": {
 "cle": "ester",
 "nom": "L01XG01",
-"valeur": "1"
+"valeur": "2"
 },
 "L02AE01": {
 "cle": "",
@@ -10323,6 +10336,11 @@
 "nom": "N02CC06",
 "valeur": "1"
 },
+"N03AA02": {
+"cle": "phenobarbital",
+"nom": "N03AA02",
+"valeur": "1"
+},
 "N03AA03": {
 "cle": "primidone",
 "nom": "N03AA03",
@@ -10357,11 +10375,6 @@
 "cle": "brivaracetam",
 "nom": "N03AX23",
 "valeur": "2"
-},
-"N04BA03": {
-"cle": "carbidopa+entacapone+levodopa",
-"nom": "N04BA03",
-"valeur": "1"
 },
 "N04BC04": {
 "cle": "ropinirole",
@@ -10511,7 +10524,7 @@
 "N06AX21": {
 "cle": "duloxetine",
 "nom": "N06AX21",
-"valeur": "7"
+"valeur": "8"
 },
 "N06BA09": {
 "cle": "",
@@ -11246,7 +11259,7 @@
 "valeur": "2"
 },
 "B05BA01": {
-"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
+"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "5"
 },
@@ -12568,7 +12581,7 @@
 "L01CD01": {
 "cle": "paclitaxel",
 "nom": "L01CD01",
-"valeur": "7"
+"valeur": "8"
 },
 "L01CD02": {
 "cle": "docetaxel",
