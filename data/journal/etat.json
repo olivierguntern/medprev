@@ -5749,7 +5749,7 @@
 },
 "dinoprostone": {
 "cle": "dinoprostone",
-"nom": "PROSTINE E2 1 mg/3 g, gel vaginal",
+"nom": "PROSTINE E2 2 mg/3 g, gel vaginal",
 "valeur": "0.0521"
 },
 "gentamicine": {
@@ -7100,7 +7100,7 @@
 },
 "61572941": {
 "cle": "erythromycine",
-"nom": "ERYTHROCINE 1 g, poudre pour solution à diluer pour perfusion",
+"nom": "ERYTHROCINE 500 mg, poudre pour solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "61855583": {
@@ -7125,7 +7125,7 @@
 },
 "62103459": {
 "cle": "pemetrexed",
-"nom": "PEMETREXED ACCORD 25 mg/mL, solution à diluer pour perfusion",
+"nom": "PEMETREXED STRAGEN 25 mg/mL, solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "62279329": {
@@ -7135,7 +7135,7 @@
 },
 "62386427": {
 "cle": "iloprost",
-"nom": "ILOPROST ZENTIVA 100 microgrammes/mL, solution à diluer pour perfusion",
+"nom": "ILOPROST TEVA 100 microgrammes/mL, solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "62409751": {
@@ -7145,7 +7145,7 @@
 },
 "62789435": {
 "cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
-"nom": "VINTENE, solution injectable pour perfusion",
+"nom": "PRIMENE 10 %, solution injectable pour perfusion",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "62823503": {
@@ -9115,7 +9115,7 @@
 "valeur": "1"
 },
 "B05BA01": {
-"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
+"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "3"
 },
@@ -11267,7 +11267,7 @@
 "valeur": "2"
 },
 "B05BA01": {
-"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
+"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "5"
 },
