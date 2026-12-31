@@ -192,6 +192,14 @@
 "publie": "08/04/2026",
 "valeur": "Tension"
 },
+"bexarotene-cipla-75-mg-capsule-molle-bexarotene": {
+"cle": "bexarotene",
+"debut": "",
+"lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/bexarotene-cipla-75-mg-capsule-molle-bexarotene",
+"nom": "Bexarotène Cipla 75 mg, capsule molle",
+"publie": "31/12/2026",
+"valeur": "Rupture"
+},
 "bicafres-1000-mg-comprime-gastro-resistant-sodium-bicarbonate-de": {
 "cle": "bicarbonate sodium",
 "debut": "22/06/2026",
@@ -306,11 +314,11 @@
 },
 "cidermex-pommade-ophtalmique-neomycine-sulfate-de-triamcinolone-acetonide-de": {
 "cle": "neomycine+triamcinolone",
-"debut": "22/05/2024",
+"debut": "",
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/cidermex-pommade-ophtalmique-neomycine-sulfate-de-triamcinolone-acetonide-de",
 "nom": "Cidermex, pommade ophtalmique",
 "publie": "24/05/2024",
-"valeur": "Tension"
+"valeur": "Arrêt"
 },
 "cimzia-200-mg-solution-injectable-en-stylo-prerempli-certolizumab-pegol": {
 "cle": "certolizumab",
@@ -1290,7 +1298,7 @@
 },
 "microval-comprime-enrobe-levonorgestrel": {
 "cle": "levonorgestrel",
-"debut": "07/10/2026",
+"debut": "",
 "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/microval-comprime-enrobe-levonorgestrel",
 "nom": "Microval, comprimé enrobé",
 "publie": "19/10/2026",
@@ -5741,7 +5749,7 @@
 },
 "dinoprostone": {
 "cle": "dinoprostone",
-"nom": "PROSTINE E2 2 mg/3 g, gel vaginal",
+"nom": "PROSTINE E2 1 mg/3 g, gel vaginal",
 "valeur": "0.0521"
 },
 "gentamicine": {
@@ -7092,12 +7100,12 @@
 },
 "61572941": {
 "cle": "erythromycine",
-"nom": "ERYTHROCINE 500 mg, poudre pour solution à diluer pour perfusion",
+"nom": "ERYTHROCINE 1 g, poudre pour solution à diluer pour perfusion",
 "valeur": "Manque aussi en ce moment : Belgique, Espagne, Italie"
 },
 "61855583": {
 "cle": "adenosine",
-"nom": "ADENOSINE HIKMA 6 mg/2 mL, solution injectable",
+"nom": "ADENOSINE MEDISOL 6 mg/2 ml, solution injectable",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "61962699": {
@@ -7137,7 +7145,7 @@
 },
 "62789435": {
 "cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
-"nom": "PRIMENE 10 %, solution injectable pour perfusion",
+"nom": "VINTENE, solution injectable pour perfusion",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
 "62823503": {
@@ -8369,11 +8377,6 @@
 "nom": "M05BA08",
 "valeur": "3"
 },
-"N01AX07": {
-"cle": "etomidate",
-"nom": "N01AX07",
-"valeur": "1"
-},
 "N01AX10": {
 "cle": "propofol",
 "nom": "N01AX10",
@@ -8448,11 +8451,6 @@
 "cle": "phenobarbital",
 "nom": "N03AA02",
 "valeur": "3"
-},
-"N03AX11": {
-"cle": "topiramate",
-"nom": "N03AX11",
-"valeur": "1"
 },
 "N03AX14": {
 "cle": "levetiracetam",
@@ -9117,7 +9115,7 @@
 "valeur": "1"
 },
 "B05BA01": {
-"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
+"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "3"
 },
@@ -10971,7 +10969,7 @@
 "A06AD65": {
 "cle": "bicarbonate sodium+chlorure potassium+chlorure sodium+macrogol",
 "nom": "A06AD65",
-"valeur": "8"
+"valeur": "9"
 },
 "A06AG11": {
 "cle": "",
@@ -11076,7 +11074,7 @@
 "A10BH01": {
 "cle": "sitagliptine",
 "nom": "A10BH01",
-"valeur": "5"
+"valeur": "6"
 },
 "A10BH02": {
 "cle": "vildagliptine",
@@ -11181,7 +11179,7 @@
 "B01AC30": {
 "cle": "acide acetylsalicylique+clopidogrel",
 "nom": "B01AC30",
-"valeur": "1"
+"valeur": "2"
 },
 "B01AD04": {
 "cle": "urokinase",
@@ -11222,6 +11220,11 @@
 "cle": "albutrepenonacog",
 "nom": "B02BD04",
 "valeur": "3"
+},
+"B02BD06": {
+"cle": "octocog+vonicog",
+"nom": "B02BD06",
+"valeur": "2"
 },
 "B02BD13": {
 "cle": "facteur x coagulation",
@@ -11264,7 +11267,7 @@
 "valeur": "2"
 },
 "B05BA01": {
-"cle": "acide aspartique+acide glutamique+alanine+arginine+cysteine+glycine+histidine+isoleucine+leucine+lysine+methionine+ornithine+phenylalanine+proline+serine+taurine+threonine+tryptophane+tyrosine+valine",
+"cle": "acetique+alanine+arginine+aspartique+citrique+cysteine+glutamique+glycine+histidine+isoleucine+leucine+lysine+malique+methionine+ornithine+phenylalanine+proline+serine+threonine+tryptophane+tyrosine+valine",
 "nom": "B05BA01",
 "valeur": "5"
 },
@@ -11441,7 +11444,7 @@
 "C02KX02": {
 "cle": "ambrisentan",
 "nom": "C02KX02",
-"valeur": "2"
+"valeur": "3"
 },
 "C03CA01": {
 "cle": "furosemide",
@@ -11731,7 +11734,7 @@
 "C10AA04": {
 "cle": "fluvastatine",
 "nom": "C10AA04",
-"valeur": "1"
+"valeur": "2"
 },
 "C10AA05": {
 "cle": "atorvastatine",
@@ -11908,11 +11911,6 @@
 "nom": "G02AB01",
 "valeur": "1"
 },
-"G02AD02": {
-"cle": "dinoprostone",
-"nom": "G02AD02",
-"valeur": "1"
-},
 "G02CB03": {
 "cle": "cabergoline",
 "nom": "G02CB03",
@@ -11926,7 +11924,7 @@
 "G03AA12": {
 "cle": "",
 "nom": "G03AA12",
-"valeur": "1"
+"valeur": "2"
 },
 "G03AC08": {
 "cle": "etonogestrel",
@@ -12371,7 +12369,7 @@
 "J05AB11": {
 "cle": "valaciclovir",
 "nom": "J05AB11",
-"valeur": "1"
+"valeur": "2"
 },
 "J05AD01": {
 "cle": "foscarnet",
@@ -12416,7 +12414,7 @@
 "J06BA01": {
 "cle": "immunoglobuline normale",
 "nom": "J06BA01",
-"valeur": "11"
+"valeur": "12"
 },
 "J06BA02": {
 "cle": "immunoglobuline normale",
@@ -12518,6 +12516,11 @@
 "nom": "L01AA09",
 "valeur": "5"
 },
+"L01AB01": {
+"cle": "busulfan",
+"nom": "L01AB01",
+"valeur": "1"
+},
 "L01AC01": {
 "cle": "thiotepa",
 "nom": "L01AC01",
@@ -12601,7 +12604,7 @@
 "L01CE02": {
 "cle": "irinotecan",
 "nom": "L01CE02",
-"valeur": "1"
+"valeur": "2"
 },
 "L01CX01": {
 "cle": "trabectedine",
@@ -12611,7 +12614,7 @@
 "L01DB01": {
 "cle": "doxorubicine",
 "nom": "L01DB01",
-"valeur": "7"
+"valeur": "8"
 },
 "L01DB03": {
 "cle": "epirubicine",
@@ -12981,7 +12984,7 @@
 "M05BA07": {
 "cle": "risedronate",
 "nom": "M05BA07",
-"valeur": "6"
+"valeur": "7"
 },
 "M05BA08": {
 "cle": "acide zoledronique",
@@ -13336,7 +13339,7 @@
 "N06AB05": {
 "cle": "paroxetine",
 "nom": "N06AB05",
-"valeur": "5"
+"valeur": "6"
 },
 "N06AB06": {
 "cle": "sertraline",
@@ -13443,6 +13446,11 @@
 "nom": "N07XX06",
 "valeur": "2"
 },
+"P01BA02": {
+"cle": "",
+"nom": "P01BA02",
+"valeur": "1"
+},
 "P01BB51": {
 "cle": "atovaquone+proguanil",
 "nom": "P01BB51",
@@ -13481,7 +13489,7 @@
 "R03AK06": {
 "cle": "fluticasone+salmeterol",
 "nom": "R03AK06",
-"valeur": "8"
+"valeur": "9"
 },
 "R03AK08": {
 "cle": "beclometasone+formoterol",
@@ -13502,6 +13510,11 @@
 "cle": "omalizumab",
 "nom": "R03DX05",
 "valeur": "2"
+},
+"R05CA03": {
+"cle": "",
+"nom": "R05CA03",
+"valeur": "1"
 },
 "R05CB01": {
 "cle": "acetylcysteine",
@@ -13642,6 +13655,11 @@
 "cle": "pilocarpine",
 "nom": "S01EB01",
 "valeur": "2"
+},
+"S01EC03": {
+"cle": "dorzolamide",
+"nom": "S01EC03",
+"valeur": "1"
 },
 "S01ED01": {
 "cle": "timolol",
