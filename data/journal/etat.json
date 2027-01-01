@@ -8902,7 +8902,7 @@
 "B01AC04": {
 "cle": "clopidogrel",
 "nom": "B01AC04",
-"valeur": "7"
+"valeur": "6"
 },
 "B01AC06": {
 "cle": "acide acetylsalicylique",
@@ -8967,7 +8967,7 @@
 "B03XA01": {
 "cle": "epoetine alfa",
 "nom": "B03XA01",
-"valeur": "5"
+"valeur": "4"
 },
 "B05AA01": {
 "cle": "albumine",
@@ -9687,7 +9687,7 @@
 "J05AJ01": {
 "cle": "raltegravir",
 "nom": "J05AJ01",
-"valeur": "2"
+"valeur": "1"
 },
 "J05AR02": {
 "cle": "abacavir+lamivudine",
@@ -9849,11 +9849,6 @@
 "nom": "L01EB02",
 "valeur": "2"
 },
-"L01EC01": {
-"cle": "vemurafenib",
-"nom": "L01EC01",
-"valeur": "1"
-},
 "L01EC03": {
 "cle": "encorafenib",
 "nom": "L01EC03",
@@ -9942,11 +9937,6 @@
 "L02BG03": {
 "cle": "anastrozole",
 "nom": "L02BG03",
-"valeur": "1"
-},
-"L02BG04": {
-"cle": "letrozole",
-"nom": "L02BG04",
 "valeur": "1"
 },
 "L02BG06": {
@@ -10407,7 +10397,7 @@
 "N06DA03": {
 "cle": "rivastigmine",
 "nom": "N06DA03",
-"valeur": "5"
+"valeur": "4"
 },
 "N06DA04": {
 "cle": "galantamine",
