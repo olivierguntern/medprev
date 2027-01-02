@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<title>MedPrev : ruptures de médicaments</title>
+<meta name="description" content="Médicaments qui manquent en France, pénuries possibles non déclarées et prévisions à 3 mois.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icone-192.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0b4257">
+<link rel="alternate" type="application/rss+xml" title="Nouvelles pénuries" href="flux.xml">
+</head>
+<body>
+<aside class="avis" aria-label="Avertissement"><div class="dedans">
+  <p><strong>MedPrev n'est pas une source officielle.</strong> Prévoir les stocks de médicaments est très difficile. Nous analysons de grandes quantités de données publiques pour compléter les informations officielles, parfois incomplètes. Nos résultats peuvent être faux.</p>
+  <p>Ne changez jamais un traitement sans l'avis de votre médecin ou de votre pharmacien.</p>
+  <p id="perime" role="alert" hidden></p>
+</div></aside>
+<header class="bande">
+  <div class="dedans">
+    <div class="haut">
+    <div class="marque">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#ffffff" fill-opacity=".14"/><g transform="rotate(-45 32 32)"><rect x="10" y="21" width="44" height="22" rx="11" fill="#ffffff"/><path d="M32 21h11a11 11 0 0 1 0 22H32z" fill="#f2b84b"/></g></svg>
+      <div><h1>MedPrev</h1><p id="date">Chargement des données…</p></div>
+    </div>
+    <a class="guide" href="mode-d-emploi.html">Mode d'emploi</a>
+    </div>
+    <div class="recherche">
+      <label for="q">Quel médicament cherchez-vous ?</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Doliprane, propranolol, Ventoline…">
+    </div>
+    <nav class="onglets" id="onglets" aria-label="Rubriques"></nav>
+  </div>
+</header>
+<main class="dedans">
+  <section id="epidemie" class="epidemie" aria-labelledby="epi-titre" hidden>
+    <h2 id="epi-titre">Épidémie : les syndromes grippaux montent vite</h2>
+    <p id="epi-texte"></p>
+  </section>
+  <section id="resultats" aria-live="polite" hidden>
+    <p id="r-note"></p>
+    <h2 id="r-off-titre">Sur la liste de l'ANSM</h2>
+    <ul id="r-off"></ul>
+    <button class="plus" id="r-off-plus" hidden></button>
+    <h2 id="r-titre"></h2>
+    <p class="doux" id="r-moyenne"></p>
+    <ul id="r-liste"></ul>
+    <button class="plus" id="r-plus" hidden></button>
+    <h2 id="r-autour-titre">Même molécule ou même famille, sur la liste de l'ANSM</h2>
+    <ul id="r-autour"></ul>
+  </section>
+  <section data-o="manquent">
+    <h2>Médicaments qui manquent</h2>
+    <p class="doux">Ruptures, tensions et arrêts déjà déclarés. Source : ANSM, l'agence du médicament.</p>
+    <div class="filtres" id="filtres"></div>
+    <ul id="a-liste"></ul>
+    <button class="plus" id="a-plus" hidden></button>
+  </section>
+  <section data-o="possibles" hidden>
+    <h2>Pénuries possibles, non déclarées</h2>
+    <p class="doux">Liste expérimentale, pas encore validée. L'ANSM n'en dit rien, mais les ventes ont chuté en France ou le médicament manque dans des pays voisins. Quand un médicament peu remplaçable manque dans au moins deux de ces pays (Belgique, Espagne, Italie), il manque aussi en France environ une fois sur trois. À vérifier auprès de votre pharmacie.</p>
+    <ul id="po-liste"></ul>
+    <button class="plus" id="po-plus" hidden></button>
+  </section>
+  <section data-o="risque" hidden>
+    <h2>Médicaments qui pourraient manquer</h2>
+    <p class="doux" id="p-note"></p>
+    <ul id="p-liste"></ul>
+    <button class="plus" id="p-plus" hidden></button>
+  </section>
+  <section data-o="pharmacies" id="pharmacies" hidden>
+    <h2>Trouver une pharmacie</h2>
+    <p class="doux">Appelez avant de vous déplacer.</p>
+    <div class="carte">
+      <div class="ajout">
+        <label for="ph-q">Ville ou code postal</label>
+        <input id="ph-q" type="search" autocomplete="off" placeholder="Nantes, 44000…">
+        <p class="doux" id="ph-note" aria-live="polite"></p>
+      </div>
+    </div>
+    <ul id="ph-liste" hidden></ul>
+    <button class="plus" id="ph-plus" hidden></button>
+  </section>
+  <section data-o="patients" id="patients" hidden>
+    <h2 id="pa-titre">Patients</h2>
+    <p class="doux" id="pa-intro">Ajoutez un patient puis ses médicaments : la page montre lesquels manquent ou risquent de manquer. Ces listes restent dans ce navigateur. Le site ne les reçoit jamais. Préférez des initiales ou un surnom à un nom complet.</p>
+    <div id="pa-accueil" class="carte accueil" hidden>
+      <h3>Bienvenue</h3>
+      <p>MedPrev vous prévient quand l'un de vos médicaments manque en France, ou risque de manquer dans les trois mois.</p>
+      <ol>
+        <li>Ajoutez les médicaments que vous prenez.</li>
+        <li>Plusieurs fois par jour, MedPrev croise la liste publiée par l'ANSM avec les ventes de médicaments et les pénuries en Belgique, en Espagne et en Italie, puis recalcule le risque de chacun.</li>
+        <li>Activez les alertes pour être prévenu quand l'un d'eux vient à manquer.</li>
+      </ol>
+      <p class="doux">Vos médicaments restent sur cet appareil : il n'y a ni compte ni envoi. MedPrev n'est pas une source officielle. Avant de changer un traitement, parlez-en à votre pharmacien ou à votre médecin.</p>
+      <button id="pa-commencer" class="principal" type="button">Ajouter mes médicaments</button>
+    </div>
+    <div id="pa-liste"></div>
+    <div id="pa-alertes" class="carte ajout" hidden>
+      <p>Recevoir une alerte quand l'un de vos médicaments vient à manquer.</p>
+      <button id="pa-notif" class="principal" type="button">Activer les alertes</button>
+    </div>
+    <form id="pa-form" class="ajout carte">
+      <label for="pa-nom">Nouveau patient</label>
+      <input id="pa-nom" maxlength="60" autocomplete="off" placeholder="Initiales ou surnom">
+      <button class="principal">Ajouter le patient</button>
+    </form>
+    <p class="doux" id="pa-erreur" role="alert"></p>
+    <div class="effacer">
+      <button type="button" id="pa-effacer">Effacer mes données</button>
+      <p class="doux" id="pa-efface" role="status">Efface de ce navigateur les patients, leurs médicaments et vos réglages d'alertes.</p>
+    </div>
+  </section>
+  <section data-o="alertes" hidden>
+    <h2>Alertes</h2>
+    <p class="doux" id="al-texte"></p>
+    <ul id="al-liste"></ul>
+    <button class="plus" id="al-lu" hidden>Tout marquer comme lu</button>
+    <div class="carte ajout">
+      <h3>Être prévenu</h3>
+      <label class="coche"><input type="checkbox" id="al-tout"><span>Toutes les nouvelles pénuries, en plus de celles de mes patients</span></label>
+      <p class="doux" id="al-etat" role="status"></p>
+      <button id="al-notif" class="principal" type="button">Activer les notifications</button>
+    </div>
+  </section>
+</main>
+<footer class="doux"><div class="dedans">
+  <p><span id="fiabilite"></span> Un risque faible ne garantit pas que le médicament sera disponible.</p>
+  <p><a href="mode-d-emploi.html">Mode d'emploi</a> · <a href="methode.html">Méthode et fiabilité</a> · <a href="flux.xml">Suivre les nouvelles pénuries (RSS)</a> · <a href="mentions-legales.html">Mentions légales</a></p>
+  <p>Sources : ANSM, base publique des médicaments, Medic'AM, agences du médicament belge (AFMPS), espagnole (AEMPS) et italienne (AIFA), FINESS, © les contributeurs d'OpenStreetMap. Calcul statistique, sans LLM.</p>
+</div></footer>
+<script src="alertes.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

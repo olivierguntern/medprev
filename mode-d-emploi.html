@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Mode d'emploi - MedPrev</title>
+<meta name="description" content="Comment utiliser MedPrev, puis comment le système fonctionne : sources, détection des pénuries non déclarées, prévisions et fiabilité.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+</head>
+<body>
+<aside class="avis" aria-label="Avertissement"><div class="dedans">
+  <p><strong>MedPrev n'est pas une source officielle.</strong> Prévoir les stocks de médicaments est très difficile. Nous analysons de grandes quantités de données publiques pour compléter les informations officielles, parfois incomplètes. Nos résultats peuvent être faux.</p>
+  <p>Ne changez jamais un traitement sans l'avis de votre médecin ou de votre pharmacien.</p>
+</div></aside>
+<header class="bande simple"><div class="dedans haut"><a href="index.html">MedPrev</a><a class="guide" href="mode-d-emploi.html" aria-current="page">Mode d'emploi</a></div></header>
+<main class="dedans texte">
+<h1>Mode d'emploi</h1>
+<p>MedPrev montre les médicaments qui manquent en France, signale des pénuries possibles que personne n'a encore déclarées et estime le risque qu'un médicament manque dans les trois prochains mois. La première partie explique comment vous en servir, la seconde comment le système fonctionne.</p>
+
+<nav class="sommaire" aria-label="Sommaire">
+  <div>
+    <h2><a href="#partie-1">1. Se servir de MedPrev</a></h2>
+    <ol>
+      <li><a href="#chercher">Chercher un médicament</a></li>
+      <li><a href="#etiquettes">Lire les étiquettes</a></li>
+      <li><a href="#rubriques">Les six rubriques</a></li>
+      <li><a href="#notifications">Être prévenu</a></li>
+      <li><a href="#installer">Installer MedPrev</a></li>
+      <li><a href="#donnees">Vos données</a></li>
+      <li><a href="#doute">En cas de doute</a></li>
+    </ol>
+  </div>
+  <div>
+    <h2><a href="#partie-2">2. Comment fonctionne MedPrev</a></h2>
+    <ol>
+      <li><a href="#passages">Ce qui se passe chaque jour</a></li>
+      <li><a href="#sources">Les sources</a></li>
+      <li><a href="#detecteur">Repérer les pénuries non déclarées</a></li>
+      <li><a href="#prevision">Calculer le risque</a></li>
+      <li><a href="#fiabilite">Fiabilité mesurée</a></li>
+      <li><a href="#essais">Ce que nous avons écarté</a></li>
+      <li><a href="#limites">Limites</a></li>
+      <li><a href="#vie-privee">Pourquoi vos listes restent chez vous</a></li>
+    </ol>
+  </div>
+</nav>
+
+<h2 class="partie" id="partie-1">Partie 1. Se servir de MedPrev</h2>
+
+<h3 id="chercher">1. Chercher un médicament</h3>
+<p>Tapez au moins trois lettres dans le champ « Quel médicament cherchez-vous ? », en haut de la page d'accueil. Vous pouvez écrire le nom de marque (Levothyrox), la molécule (lévothyroxine) ou ajouter le dosage (Concerta 18). Les accents et les majuscules ne comptent pas. Si le nom est mal écrit, le site cherche le nom le plus proche et le dit : « levotyrox » n'existe pas, voici « levothyrox ».</p>
+<p>Les résultats tiennent en trois blocs :</p>
+<ul>
+  <li>Sur la liste de l'ANSM : les boîtes déclarées en rupture, en tension, arrêtées ou de retour. Cliquez sur un nom pour ouvrir la fiche de l'ANSM.</li>
+  <li>Risque de manquer : chaque médicament trouvé, avec son risque d'entrer sur la liste de l'ANSM dans les trois prochains mois. Un médicament déjà déclaré affiche sa situation officielle à la place.</li>
+  <li>Même molécule ou même famille : les médicaments proches déjà sur la liste. Ils aident à préparer une question pour votre pharmacien ou votre médecin.</li>
+</ul>
+<p>Effacez le champ pour revenir aux rubriques.</p>
+
+<h3 id="etiquettes">2. Lire les étiquettes</h3>
+<div class="large"><table>
+<thead><tr><th>Étiquette</th><th>Ce qu'elle veut dire</th></tr></thead>
+<tbody>
+  <tr><td><span class="etat rouge">Rupture : introuvable ou presque</span></td><td>Déclaré en rupture à l'ANSM : le médicament ne peut plus être livré normalement. Votre pharmacie risque de ne pas pouvoir vous le donner.</td></tr>
+  <tr><td><span class="etat ambre">Difficile à trouver</span></td><td>Déclaré en tension à l'ANSM : le laboratoire livre moins que d'habitude. On le trouve encore, mais pas partout.</td></tr>
+  <tr><td><span class="etat gris">Arrêt de vente</span></td><td>Le laboratoire arrête, ou a arrêté, de vendre ce médicament en France.</td></tr>
+  <tr><td><span class="etat vert">De nouveau disponible</span></td><td>L'ANSM a levé la rupture ou la tension.</td></tr>
+  <tr><td><span class="etat rouge">Peut-être difficile à trouver</span></td><td>Rien n'est déclaré à l'ANSM, mais un indice fait penser à une pénurie : les ventes remboursées ont été divisées par deux ou plus (étiquette rouge), ou le médicament manque dans au moins deux pays parmi la Belgique, l'Espagne et l'Italie, et peu de médicaments peuvent le remplacer en France (étiquette orange).</td></tr>
+  <tr><td><span class="etat ambre">Risque de manquer dans les 3 mois</span></td><td>Le calcul donne à ce médicament au moins 3 fois plus de risque que la moyenne d'entrer sur la liste de l'ANSM dans les trois mois. La ligne « Calcul » donne ce risque en clair, par exemple « environ 1 chance sur 17 ».</td></tr>
+  <tr><td><span class="etat gris">À surveiller</span></td><td>Entre 1,2 et 3 fois le risque moyen, ou médicament respiratoire pendant une alerte épidémie.</td></tr>
+  <tr><td><span class="etat gris">Aucun problème connu</span></td><td>Rien sur la liste de l'ANSM, aucun indice de pénurie, et un risque proche ou en dessous de la moyenne. Cela ne garantit pas que votre pharmacie l'a en stock.</td></tr>
+  <tr><td><span class="etat gris">Sans prévision</span></td><td>Pas de calcul pour ce médicament en ce moment.</td></tr>
+</tbody>
+</table></div>
+
+<h3 id="rubriques">3. Les six rubriques</h3>
+<p>Les onglets sous le champ de recherche ouvrent une rubrique à la fois. Le chiffre à côté du nom donne le nombre de cas.</p>
+
+<h4>Manquent</h4>
+<p>La liste publiée par l'ANSM : ruptures, tensions et arrêts. Les boutons Tout, Ruptures, Difficiles à trouver, Arrêts de vente et De retour filtrent la liste. Chaque fiche donne, quand l'ANSM les publie, l'usage du médicament, la date de retour prévue par le laboratoire, l'endroit où il manque (en pharmacie, à l'hôpital), la cause, la date de début et la date de publication. Quand l'ANSM a publié une pénurie plus d'une semaine après son début, le retard s'affiche, par exemple « 112 jours plus tard ».</p>
+
+<h4>Non déclarés</h4>
+<p>Des indices de pénurie que l'ANSM n'a pas publiés : l'étiquette « Peut-être difficile à trouver » décrite plus haut. Cette liste est expérimentale. Demandez à votre pharmacie avant d'en tirer une conclusion.</p>
+
+<h4>À risque</h4>
+<p>Les molécules dont le risque d'entrer sur la liste de l'ANSM dans les trois mois dépasse un seuil, indiqué en tête de la rubrique (1 chance sur 20 en décembre 2026). Le risque est recalculé à chaque mise à jour de la liste, à l'heure indiquée en tête de la rubrique. La ligne « Pourquoi » donne les raisons principales, par exemple d'autres marques de la même molécule déjà en rupture. Ce calcul se trompe souvent. Un risque élevé reste le plus souvent sans suite, et un risque faible ne garantit rien. Ne faites pas de réserves : elles aggravent les pénuries.</p>
+
+<h4>Pharmacies</h4>
+<p>Tapez une ville ou un code postal. Si la ville compte moins de 15 pharmacies, le site ajoute les plus proches dans un rayon de 30 km, avec leur distance à vol d'oiseau. Chaque fiche donne l'adresse, le téléphone, les horaires et le site web quand ils sont connus. Sur un téléphone, touchez le numéro pour appeler. Appelez avant de vous déplacer. Sous chaque médicament en rupture ou en tension, le lien « Appeler une pharmacie près de chez moi » mène directement à cette rubrique.</p>
+
+<h4>Patients</h4>
+<ol>
+  <li>Dans « Nouveau patient », écrivez des initiales ou un surnom, puis « Ajouter le patient ».</li>
+  <li>Dans « Ajouter un médicament », tapez au moins trois lettres et choisissez la bonne boîte dans la liste proposée.</li>
+  <li>Chaque médicament affiche sa situation (sur la liste de l'ANSM, pénurie possible ou risque à trois mois), puis les boîtes de la même molécule qui sont sur la liste.</li>
+</ol>
+<p>Exemple : un patient « M. D. » avec Kardegic 75 et Levothyrox 50. Si une boîte d'aspirine ou de lévothyroxine entre sur la liste, quelle que soit sa marque, la page le montre et la rubrique Alertes vous prévient. « Retirer » enlève un médicament. « Supprimer » puis « Confirmer la suppression » efface le patient.</p>
+
+<h4>Alertes</h4>
+<p>Le site compare la liste du jour aux médicaments de vos patients. La première fois, la situation du moment sert de point de départ. Ensuite, chaque changement pour la même molécule donne une alerte : une entrée sur la liste de l'ANSM, un retour, une pénurie possible. L'alerte indique les patients concernés. « Tout marquer comme lu » vide la liste. Cochez « Toutes les nouvelles pénuries » pour être prévenu aussi pour les médicaments que vous ne suivez pas.</p>
+
+<h3 id="notifications">4. Être prévenu</h3>
+<p>Dans la rubrique Alertes, le bouton « Activer les notifications » demande l'autorisation du navigateur, puis envoie une notification d'essai. Ce qui se passe ensuite dépend du navigateur :</p>
+<div class="large"><table>
+<thead><tr><th>Navigateur</th><th>Quand la notification arrive</th></tr></thead>
+<tbody>
+  <tr><td>Chrome ou Edge, avec MedPrev installé</td><td>Même site fermé : le navigateur vérifie de lui-même, au plus deux fois par jour, quand il le décide.</td></tr>
+  <tr><td>Autres navigateurs, ou site non installé</td><td>Seulement tant que le site reste ouvert dans un onglet, avec une vérification toutes les 6 heures.</td></tr>
+  <tr><td>Sans notification</td><td>Les alertes s'affichent dans la rubrique Alertes à votre prochaine visite.</td></tr>
+</tbody>
+</table></div>
+<p>Vous pouvez aussi suivre les nouvelles pénuries dans un lecteur de flux, avec le lien « Suivre les nouvelles pénuries (RSS) » en bas de la page d'accueil.</p>
+
+<h3 id="installer">5. Installer MedPrev</h3>
+<p>MedPrev peut s'installer comme une application, sans passer par un magasin d'applications :</p>
+<ul>
+  <li>téléphone Android, avec Chrome : menu ⋮ puis « Installer l'application » ou « Ajouter à l'écran d'accueil » ;</li>
+  <li>ordinateur, avec Chrome ou Edge : icône d'installation au bout de la barre d'adresse ;</li>
+  <li>iPhone, avec Safari : bouton de partage puis « Sur l'écran d'accueil ».</li>
+</ul>
+<p>Installé, MedPrev s'ouvre sur « Vos médicaments à surveiller ». La première fois, il explique son fonctionnement et vous propose d'ajouter vos médicaments, puis d'activer les alertes.</p>
+<p>Après une première visite, MedPrev s'ouvre aussi sans connexion. Il affiche alors la dernière liste téléchargée, avec la date du relevé et la mention « Hors connexion ». La rubrique Pharmacies marche sans connexion si vous y avez déjà cherché une ville.</p>
+
+<h3 id="donnees">6. Vos données</h3>
+<ul>
+  <li>Le site ne demande ni compte ni adresse e-mail. Il ne dépose aucun cookie et ne mesure pas l'audience.</li>
+  <li>Vos patients, leurs médicaments et vos réglages d'alertes sont enregistrés dans ce navigateur, sur cet appareil. Le site ne les reçoit jamais. Ils ne passent pas d'un appareil à l'autre.</li>
+  <li>Pour tout effacer, utilisez le bouton « Effacer mes données » en bas de la rubrique Patients. L'autorisation des notifications se retire ensuite dans les réglages du navigateur.</li>
+  <li>Préférez des initiales ou un surnom à un nom complet.</li>
+  <li>Sur un ordinateur partagé, effacez vos données avant de partir.</li>
+  <li>Une notification affiche le nom du médicament, jamais celui du patient. Elle peut apparaître sur l'écran verrouillé de votre téléphone : vous pouvez le régler dans les paramètres du téléphone.</li>
+</ul>
+<p>Le détail figure dans les <a href="mentions-legales.html#donnees">mentions légales</a>.</p>
+
+<h3 id="doute">7. En cas de doute</h3>
+<p>Avant de changer quoi que ce soit à un traitement, parlez-en à votre pharmacien ou à votre médecin. Pour nous signaler une erreur, utilisez la <a href="https://github.com/olivierguntern/medprev/issues">page des signalements</a>. Elle est publique : n'y écrivez rien sur votre santé.</p>
+
+<h2 class="partie" id="partie-2">Partie 2. Comment fonctionne MedPrev</h2>
+
+<h3 id="passages">1. Ce qui se passe chaque jour</h3>
+<p>Plusieurs fois par jour, un programme tourne sur les serveurs de GitHub, sans intervention humaine. Il fait quatre choses :</p>
+<ol class="etapes">
+  <li><span class="titre-etape">Lire</span><span>La liste de l'ANSM, la fiche de chaque médicament qui y figure, et les listes de la Belgique, de l'Espagne et de l'Italie.</span></li>
+  <li><span class="titre-etape">Relier</span><span>Chaque ligne est rattachée au bon médicament grâce aux codes officiels des médicaments et des boîtes.</span></li>
+  <li><span class="titre-etape">Comparer</span><span>Repérer les nouvelles entrées, les retours et les pénuries possibles non déclarées, puis recalculer le risque de chaque médicament.</span></li>
+  <li><span class="titre-etape">Publier</span><span>Refaire le site et le mettre en ligne. L'heure de la dernière lecture s'affiche en haut de la page d'accueil.</span></li>
+</ol>
+<p>Une fois par mois, il télécharge aussi le catalogue des médicaments et les ventes remboursées, puis réapprend sur l'historique. Si la liste de l'ANSM n'a pas pu être lue depuis deux jours ou plus, un message rouge le signale en haut de la page d'accueil. Le <a href="https://github.com/olivierguntern/medprev">code du programme</a> est public. Tout est calculé avec des règles et des statistiques vérifiables, sans intelligence artificielle générative.</p>
+
+<h3 id="sources">2. Les sources</h3>
+<div class="large"><table>
+<thead><tr><th>Source</th><th>Ce qu'elle apporte</th><th>Fréquence</th></tr></thead>
+<tbody>
+  <tr><td>ANSM, disponibilité des médicaments</td><td>Ruptures, tensions, arrêts et retours, avec dates, cause et retour prévu</td><td>Plusieurs fois par jour</td></tr>
+  <tr><td>Base de données publique des médicaments</td><td>Noms, molécules, codes, génériques, médicaments d'intérêt thérapeutique majeur, usage tiré de la notice</td><td>Chaque mois</td></tr>
+  <tr><td>Assurance maladie, Medic'AM</td><td>Boîtes remboursées chaque mois en pharmacie de ville</td><td>Publiées avec plusieurs mois de retard</td></tr>
+  <tr><td>Réseau Sentinelles (Inserm, Sorbonne Université)</td><td>Syndromes grippaux vus en médecine générale, pour l'alerte épidémie</td><td>Chaque semaine</td></tr>
+  <tr><td>AFMPS (Belgique), AEMPS (Espagne) et AIFA (Italie)</td><td>Médicaments qui manquent chez nos voisins</td><td>Chaque jour</td></tr>
+  <tr><td>FINESS et OpenStreetMap</td><td>Adresses des pharmacies, avec horaires et site web quand ils sont connus</td><td>De temps en temps</td></tr>
+  <tr><td>Internet Archive</td><td>92 anciennes copies de la liste de l'ANSM, depuis avril 2021, pour apprendre sur le passé</td><td>Une fois</td></tr>
+</tbody>
+</table></div>
+
+<h3 id="detecteur">3. Repérer les pénuries non déclarées</h3>
+<p>La loi oblige les laboratoires à déclarer les ruptures des médicaments d'intérêt thérapeutique majeur. Les autres peuvent manquer sans apparaître sur la liste. Deux règles simples cherchent ces cas :</p>
+<ul>
+  <li>Ventes en chute : les boîtes remboursées dans toute la France, toutes marques réunies, ont été divisées par deux ou plus par rapport à l'année d'avant. La règle ne regarde que les médicaments vendus à au moins 500 boîtes par mois en temps normal. Elle écarte les vaccins, les antiviraux et les anticorps, dont les ventes suivent les épidémies, ainsi que les arrêts de vente et les changements de remboursement.</li>
+  <li>Voisins : la molécule manque en ce moment dans au moins deux pays parmi la Belgique, l'Espagne et l'Italie, et la France n'a que 5 médicaments ou moins pour la remplacer. Dans ce cas, elle manque aussi en France environ une fois sur trois.</li>
+</ul>
+<p>Exemple : en 2022, les ventes de Ponstyl sont passées de 21 600 boîtes par mois à 2 000, puis sont revenues, sans que le médicament figure sur la liste de l'ANSM.</p>
+
+<h3 id="prevision">4. Calculer le risque</h3>
+<p>La question posée est simple : ce médicament va-t-il entrer sur la liste de l'ANSM dans les trois prochains mois ? Pour y répondre, le programme apprend sur l'historique de la liste depuis 2021. Il construit quelques centaines de petits arbres de décision (méthode LightGBM). Chaque arbre pose quelques questions, par exemple « une autre marque de la même molécule est-elle sur la liste ? » puis « les ventes ont-elles baissé depuis un an ? », et donne une note. Le risque affiché combine ces notes.</p>
+<p>Le programme réapprend une fois par mois, car il ne peut tirer de leçon d'un mois qu'une fois celui-ci terminé. Le risque, lui, est recalculé à chaque passage avec la liste du jour. Exemple : quand une marque entre sur la liste, le risque des autres marques de la même molécule monte presque toujours dès le passage qui la découvre. Dans nos simulations, il était multiplié par 4 en moyenne, et par plus de 7 quand la molécule n'a que 2 à 4 marques.</p>
+<p>Les indices utilisés :</p>
+<ul>
+  <li>le passé du médicament sur la liste : déjà présent, depuis quand, entrées récentes ;</li>
+  <li>les autres marques de la même molécule, les médicaments de la même famille et les autres médicaments du même laboratoire déjà sur la liste ;</li>
+  <li>les ventes remboursées : niveau, évolution sur un an et sur les derniers mois ;</li>
+  <li>la forme injectable ou non, et la grande classe du médicament (cœur, système nerveux, infections, etc.) ;</li>
+  <li>le mois de l'année.</li>
+</ul>
+<p>Le nombre de laboratoires qui vendent la molécule, le statut de générique ou de médicament d'intérêt thérapeutique majeur et l'ancienneté de l'autorisation ne servent pas. Nous ne les connaissons qu'à la date d'aujourd'hui. Pour tester l'année 2023, le programme aurait vu le marché de 2026, où manquent déjà les laboratoires partis entre-temps, et les résultats étaient trop flatteurs.</p>
+<p>Les pourcentages sont calés sur trois années de test. Exemple : parmi les médicaments notés entre 3 et 5 %, environ 4 sur 100 sont bien entrés sur la liste dans les trois mois. Sur le site, ce risque s'écrit « environ 1 chance sur N » : 5 % donne 1 chance sur 20. Le risque plafonne vers 6 % : lors de ces tests, même les médicaments les mieux notés ne sont entrés sur la liste qu'environ une fois sur vingt.</p>
+
+<p id="epidemie">Alerte épidémie. Quand les syndromes grippaux (grippe, Covid et autres virus respiratoires) montent vite en France, un encadré orange s'affiche en haut de la page d'accueil. La règle : d'après le réseau Sentinelles, les 4 dernières semaines comptent au moins une fois et demie plus de cas que les 4 précédentes, au-dessus du niveau habituel. Lors de ces hausses, depuis 2021, 1 médicament respiratoire sur 20 est entré sur la liste de l'ANSM dans les trois mois suivants, contre 1 sur 90 le reste du temps. Pour les autres médicaments, l'écart est très faible : 1 sur 126 contre 1 sur 144. Les médicaments concernés (antibiotiques courants, Tamiflu, paracétamol, ibuprofène, Ventoline et Bricanyl, sirops contre la toux, cortisone par la bouche) passent alors au moins « À surveiller ». Le calcul du risque, lui, ne tient pas compte de l'épidémie : l'ajouter n'a pas amélioré ses 200 premiers.</p>
+
+<h3 id="fiabilite">5. Fiabilité mesurée</h3>
+<p>Pour chaque année de test, le programme n'apprend que sur ce qui était connu avant. Il classe ensuite les médicaments du plus au moins risqué, et on regarde combien des 200 premiers sont vraiment entrés sur la liste dans les trois mois.</p>
+<div class="large"><table>
+<thead><tr><th>Période testée</th><th>Sur 200 médicaments jugés à risque, entrés sur la liste</th><th>Au hasard</th><th>Part des entrées vues à l'avance</th></tr></thead>
+<tbody id="qualite"><tr><td colspan="4">Chargement…</td></tr></tbody>
+</table></div>
+<p>Les prévisions font mieux que le hasard, mais elles manquent la plupart des ruptures. Ces mesures sont refaites chaque mois. Le détail est sur la page <a href="methode.html">Méthode et fiabilité</a>.</p>
+
+<h3 id="essais">6. Ce que nous avons écarté</h3>
+<p>Chaque idée est testée sur les trois mêmes années avant d'entrer dans le calcul. N'ont rien amélioré : les prix, le pays des fabricants de principe actif (Inde, Chine), les ruptures passées en Italie, les rappels de lots en France et aux États-Unis, les pénuries aux États-Unis, les importations de principes actifs, les usines déclarées non conformes en Europe ou bloquées par les États-Unis, les arrêts de vente des concurrents, les usines communes à plusieurs médicaments et les déclarations annuelles des laboratoires, publiées avec un an de retard. Le <a href="https://github.com/olivierguntern/medprev/blob/main/docs/RECHERCHES.md">journal de nos essais</a> donne les chiffres.</p>
+
+<h3 id="limites">7. Limites</h3>
+<ul>
+  <li>Aucune source publique ne donne le stock des pharmacies. Une pénurie récente que personne n'a déclarée peut nous échapper.</li>
+  <li>Les ventes sont publiées avec plusieurs mois de retard.</li>
+  <li>La liste de l'ANSM est publiée en retard : sur 158 pénuries en cours en décembre 2026, 28 % l'ont été plus d'un mois après leur début.</li>
+  <li>Le rattachement des lignes de l'ANSM aux médicaments peut se tromper : lors de notre dernier contrôle, 95 % des liens étaient justes.</li>
+</ul>
+
+<h3 id="vie-privee">8. Pourquoi vos listes restent chez vous</h3>
+<p>Une liste de médicaments en dit long sur la santé d'une personne. MedPrev ne fait donc que publier des fichiers, les mêmes pour tout le monde. Votre navigateur télécharge la liste du jour et la compare lui-même à vos médicaments. Rien ne repart vers le site : il n'a ni base de données ni compte, et aucun formulaire n'envoie quoi que ce soit. Une règle de sécurité inscrite dans chaque page interdit d'ailleurs à ses scripts de contacter un autre site.</p>
+</main>
+<footer class="doux"><div class="dedans">
+  <p><a href="index.html">Accueil</a> · <a href="methode.html">Méthode et fiabilité</a> · <a href="mentions-legales.html">Mentions légales</a></p>
+</div></footer>
+<script src="methode.js"></script>
+</body>
+</html>
