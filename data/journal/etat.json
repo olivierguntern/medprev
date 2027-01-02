@@ -7068,11 +7068,6 @@
 "nom": "PREMINOR 5 mg/5 mg, gélule",
 "valeur": "Manque aussi en ce moment : Espagne, Italie"
 },
-"61035382": {
-"cle": "magnesium sulfate",
-"nom": "SPASMAG INJECTABLE, solution injectable (IV) en ampoule",
-"valeur": "Manque aussi en ce moment : Belgique, Italie"
-},
 "61179660": {
 "cle": "fibrinogene",
 "nom": "CLOTTAFACT 1,5 g, poudre et solvant pour solution injectable",
@@ -7415,7 +7410,7 @@
 "B05BA03": {
 "cle": "glucose",
 "nom": "B05BA03",
-"valeur": "2"
+"valeur": "1"
 },
 "B05XA01": {
 "cle": "chlorure potassium",
@@ -7426,11 +7421,6 @@
 "cle": "chlorure sodium",
 "nom": "B05XA03",
 "valeur": "2"
-},
-"B05XA05": {
-"cle": "magnesium sulfate",
-"nom": "B05XA05",
-"valeur": "1"
 },
 "B05XA06": {
 "cle": "monopotassique phosphate",
@@ -7540,7 +7530,7 @@
 "C09CA08": {
 "cle": "olmesartan",
 "nom": "C09CA08",
-"valeur": "7"
+"valeur": "6"
 },
 "C09DA01": {
 "cle": "hydrochlorothiazide+losartan",
@@ -7635,11 +7625,6 @@
 "C10BA10": {
 "cle": "",
 "nom": "C10BA10",
-"valeur": "1"
-},
-"D01AC09": {
-"cle": "",
-"nom": "D01AC09",
 "valeur": "1"
 },
 "D01BA02": {
@@ -8195,7 +8180,7 @@
 "L04AB02": {
 "cle": "infliximab",
 "nom": "L04AB02",
-"valeur": "3"
+"valeur": "1"
 },
 "L04AC05": {
 "cle": "ustekinumab",
@@ -8575,7 +8560,7 @@
 "S01ED51": {
 "cle": "dorzolamide+timolol",
 "nom": "S01ED51",
-"valeur": "5"
+"valeur": "4"
 },
 "S01EE03": {
 "cle": "bimatoprost",
@@ -11316,11 +11301,6 @@
 "nom": "C03XA01",
 "valeur": "1"
 },
-"C04AD03": {
-"cle": "",
-"nom": "C04AD03",
-"valeur": "1"
-},
 "C05CA53": {
 "cle": "",
 "nom": "C05CA53",
@@ -11414,7 +11394,7 @@
 "C09AA02": {
 "cle": "enalapril",
 "nom": "C09AA02",
-"valeur": "6"
+"valeur": "7"
 },
 "C09AA03": {
 "cle": "lisinopril",
@@ -11519,7 +11499,7 @@
 "C09DA03": {
 "cle": "hydrochlorothiazide+valsartan",
 "nom": "C09DA03",
-"valeur": "11"
+"valeur": "12"
 },
 "C09DA04": {
 "cle": "hydrochlorothiazide+irbesartan",
@@ -11699,7 +11679,7 @@
 "D06BB03": {
 "cle": "aciclovir",
 "nom": "D06BB03",
-"valeur": "2"
+"valeur": "3"
 },
 "D07AB02": {
 "cle": "hydrocortisone",
@@ -11839,7 +11819,7 @@
 "G04BE08": {
 "cle": "tadalafil",
 "nom": "G04BE08",
-"valeur": "27"
+"valeur": "28"
 },
 "G04BE09": {
 "cle": "",
@@ -11849,7 +11829,7 @@
 "G04CA01": {
 "cle": "alfuzosine",
 "nom": "G04CA01",
-"valeur": "1"
+"valeur": "2"
 },
 "G04CA02": {
 "cle": "tamsulosine",
@@ -12779,7 +12759,7 @@
 "M03AC10": {
 "cle": "mivacurium",
 "nom": "M03AC10",
-"valeur": "2"
+"valeur": "1"
 },
 "M03AX01": {
 "cle": "toxine botulinique type",
